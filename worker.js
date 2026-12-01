@@ -1,77 +1,64 @@
-// Cloudflare Worker — 용산 영어책 탐색기 대출 확인 프록시
-// 환경변수: DATA4LIB_KEY = 정보나루 API 인증키
+// DATA4LIB_KEY is configured on Cloudflare.
+let libraries;
+let expires = 0;
 
-let cachedLibs = null;
+function json(data, status = 200) {
+  return Response.json(data, {
+    status,
+    headers: { 'Access-Control-Allow-Origin': '*', 'Cache-Control': 'no-store' },
+  });
+}
+
+async function query(name, params, key) {
+  const url = new URL('https://www.data4library.kr/api/' + name);
+  url.search = new URLSearchParams({ ...params, authKey: key, format: 'json' });
+  const response = await fetch(url, { signal: AbortSignal.timeout(10000) });
+  if (!response.ok) throw new Error();
+  const { response: body } = await response.json();
+  if (!body || body.error) throw new Error();
+  return body;
+}
+
+async function getLibraries(key) {
+  if (libraries && Date.now() < expires) return libraries;
+  const params = { region: '11', dtl_region: '11030', pageSize: '50' };
+  const body = await query('libSrch', params, key);
+  // The entire Yongsan district must fit in this request.
+  if (!Array.isArray(body.libs) || !body.libs.length || Number(body.numFound) > body.libs.length) throw new Error();
+  const list = body.libs.map(({ lib }) => ({ code: lib.libCode, name: lib.libName }));
+  if (list.some(lib => !lib.code || !lib.name)) throw new Error();
+  libraries = list;
+  expires = Date.now() + 3600000;
+  return libraries;
+}
 
 export default {
   async fetch(request, env) {
-    if (request.method === 'OPTIONS') {
-      return new Response(null, {
-        headers: {
-          'Access-Control-Allow-Origin': '*',
-          'Access-Control-Allow-Methods': 'GET',
-          'Access-Control-Allow-Headers': 'Content-Type',
-        },
-      });
-    }
-
-    const url = new URL(request.url);
-    const isbn = url.searchParams.get('isbn');
-    const debug = url.searchParams.get('debug');
-    const apiKey = env.DATA4LIB_KEY;
-
-    if (!apiKey) {
-      return jsonResponse({ error: 'API key not configured' }, 500);
-    }
-
+    if (request.method === 'OPTIONS') return json(null);
+    const params = new URL(request.url).searchParams;
+    const isbn = params.get('isbn');
+    if (!params.has('debug') && !/^97[89]\d{10}$/.test(isbn || '')) return json({ error: 'Invalid ISBN-13' }, 400);
+    if (!env.DATA4LIB_KEY) return json({ error: 'Service unavailable' }, 503);
     try {
-      if (!cachedLibs) {
-        const libUrl = `http://data4library.kr/api/libSrch?authKey=${apiKey}&region=11&dtl_region=11030&pageSize=50&format=json`;
-        const resp = await fetch(libUrl);
-        const data = await resp.json();
-        cachedLibs = (data.response?.libs || []).map(l => ({
-          code: l.lib.libCode,
-          name: l.lib.libName,
-        }));
-      }
-
-      if (debug !== null) {
-        return jsonResponse({ count: cachedLibs.length, libraries: cachedLibs });
-      }
-
-      if (!isbn) {
-        return jsonResponse({ error: 'isbn parameter required' }, 400);
-      }
-
-      const checks = await Promise.all(
-        cachedLibs.map(async (lib) => {
-          const checkUrl = `http://data4library.kr/api/bookExist?authKey=${apiKey}&isbn13=${isbn}&libCode=${lib.code}&format=json`;
-          const resp = await fetch(checkUrl);
-          const data = await resp.json();
-          const result = data.response?.result || {};
-          return {
-            name: lib.name,
-            code: lib.code,
-            hasBook: result.hasBook === 'Y',
-            loanAvailable: result.loanAvailable === 'Y',
-          };
-        })
-      );
-
-      const results = checks.filter(r => r.hasBook);
-      return jsonResponse({ isbn, results });
-    } catch (e) {
-      return jsonResponse({ error: e.message }, 500);
+      const libs = await getLibraries(env.DATA4LIB_KEY);
+      if (params.has('debug')) return json({ count: libs.length, libraries: libs });
+      const checks = await Promise.all(libs.map(async lib => {
+        try {
+          const { result } = await query('bookExist', { isbn13: isbn, libCode: lib.code }, env.DATA4LIB_KEY);
+          if (result?.hasBook === 'N') return { ...lib, status: 'not-held' };
+          if (result?.hasBook !== 'Y') throw new Error();
+          const flag = result.loanAvailable;
+          return { ...lib, hasBook: true, loanAvailable: flag === 'Y' ? true : flag === 'N' ? false : null,
+            status: flag === 'Y' ? 'available' : flag === 'N' ? 'unavailable' : 'unknown' };
+        } catch {
+          return { ...lib, status: 'failed' };
+        }
+      }));
+      const failedCount = checks.filter(r => r.status === 'failed').length;
+      if (checks.length === failedCount) return json({ error: 'Library lookup failed' }, 502);
+      return json({ isbn, results: checks.filter(r => r.hasBook), failedCount, coverageComplete: failedCount === 0 });
+    } catch {
+      return json({ error: 'Library service unavailable' }, 502);
     }
   },
 };
-
-function jsonResponse(data, status = 200) {
-  return new Response(JSON.stringify(data), {
-    status,
-    headers: {
-      'Content-Type': 'application/json',
-      'Access-Control-Allow-Origin': '*',
-    },
-  });
-}

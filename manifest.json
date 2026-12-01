@@ -1,7 +1,7 @@
 {
   "name": "용산 영어책 탐색기",
   "short_name": "영어책탐색기",
-  "description": "용산구 6개 도서관 영어책 52,810권 탐색 — by Gaon Daddy",
+  "description": "용산구 도서관의 영어책을 제목·ISBN·AR로 찾고 소장처를 확인하세요. — by Gaon Daddy",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#2C3E6B",

@@ -1,0 +1,39 @@
+[
+  {
+    "isbn": "9780241692295",
+    "title": "Bluey: Daddy Putdown",
+    "author": "Bluey",
+    "language": "eng",
+    "call_number": "LIL100-B658-19",
+    "holding_source": "https://www.yslibrary.or.kr/small/menu/10179/program/30076/searchNewResultList.do?searchType=NEW&searchCategory=ALL&searchLibrary=YT&searchKdc=ALL&searchPeriod=3M",
+    "bibliography_source": "https://www.theworks.co.uk/p/picture-books/bluey-daddy-putdown/9780241692295.html"
+  },
+  {
+    "isbn": "9780241692301",
+    "title": "Bluey: Baby Race",
+    "author": "Bluey",
+    "language": "eng",
+    "call_number": "LIL100-B658-20",
+    "holding_source": "https://www.yslibrary.or.kr/small/menu/10179/program/30076/searchNewResultList.do?searchType=NEW&searchCategory=ALL&searchLibrary=YT&searchKdc=ALL&searchPeriod=3M",
+    "bibliography_source": "https://www.theworks.co.uk/p/picture-books/bluey-baby-race/9780241692301.html"
+  },
+  {
+    "isbn": "9780545110297",
+    "title": "Fly Guy Meets Fly Girl!",
+    "author": "Tedd Arnold",
+    "language": "eng",
+    "call_number": "CH400-F648-18",
+    "holding_source": "https://www.yslibrary.or.kr/small/menu/10179/program/30076/searchNewResultList.do?searchType=NEW&searchCategory=ALL&searchLibrary=YT&searchKdc=ALL&searchPeriod=3M",
+    "bibliography_source": "https://www.scholastic.ca/our-books/book/fly-guy-8-fly-guy-meets-fly-girl-9780545110297",
+    "language_source": "https://library.bmcc.nsw.gov.au/client/en_AU/default/search/detailnonmodal/ent%3A%24002f%24002fSD_ILS%24002f0%24002fSD_ILS%3A375847/one"
+  },
+  {
+    "isbn": "9780545312868",
+    "title": "Fly Guy Vs. the Flyswatter!",
+    "author": "Tedd Arnold",
+    "language": "eng",
+    "call_number": "CH400-F648-20",
+    "holding_source": "https://www.yslibrary.or.kr/small/menu/10179/program/30076/searchNewResultList.do?searchType=NEW&searchCategory=ALL&searchLibrary=YT&searchKdc=ALL&searchPeriod=3M",
+    "bibliography_source": "https://catalog.wake.gov/Record/621761"
+  }
+]
