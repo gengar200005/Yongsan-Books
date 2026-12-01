@@ -15,6 +15,8 @@ for path in ('libDataL','openDataL'):
   base='https://www.data4library.kr/'+path
   html=client.open(base,timeout=30).read().decode('utf-8')
   p=Inputs();p.feed(html)
+  m=re.search(r'function detailView[\s\S]{0,600}',html)
+  if m: print('DETAIL_FUNCTION',path,m.group(0))
   params={'region':'11','dtl_region':'11030','libType':'','srchLib':'','srchText':'','pageNo':'1','pageSize':'20'}
   if '_csrf' in p.inputs:params['_csrf']=p.inputs['_csrf']
   r=client.open(Request(base+'/search',data=urlencode(params).encode(),headers={'Referer':base}),timeout=30)
@@ -22,3 +24,9 @@ for path in ('libDataL','openDataL'):
   body=re.sub(r'<input[^>]*>', '',body,flags=re.I)
   print('RESULT',path,body[:45000])
  except Exception as e:print('BLOCKED',path,type(e).__name__)
+
+try:
+ r=client.open('https://www.data4library.kr/openDataV?libcode=26302',timeout=30)
+ body=re.sub(r'<input[^>]*>', '',r.read().decode('utf-8'),flags=re.I)
+ print('DETAIL_SAMPLE',body[:50000])
+except Exception as e:print('DETAIL_BLOCKED',type(e).__name__)
