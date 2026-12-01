@@ -22,11 +22,12 @@ for path in ('libDataL','openDataL'):
   r=client.open(Request(base+'/search',data=urlencode(params).encode(),headers={'Referer':base}),timeout=30)
   body=r.read().decode('utf-8')
   body=re.sub(r'<input[^>]*>', '',body,flags=re.I)
-  print('RESULT',path,body[:45000])
+  print('RESULT',path,'bytes',len(body))
  except Exception as e:print('BLOCKED',path,type(e).__name__)
 
 try:
- r=client.open('https://www.data4library.kr/openDataV?libcode=26302',timeout=30)
+ params['libcode']='26302'
+ r=client.open(Request('https://www.data4library.kr/openDataV',data=urlencode(params).encode(),headers={'Referer':'https://www.data4library.kr/openDataL'}),timeout=30)
  body=re.sub(r'<input[^>]*>', '',r.read().decode('utf-8'),flags=re.I)
  print('DETAIL_SAMPLE',body[:50000])
 except Exception as e:print('DETAIL_BLOCKED',type(e).__name__)
