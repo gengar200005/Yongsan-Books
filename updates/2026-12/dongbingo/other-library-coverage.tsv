@@ -1,0 +1,6 @@
+code	library_name	catalog_alias	source_month	source_rows	valid_isbn_distinct	no_valid_isbn_rows	baseline_holdings	verified_catalog_holdings	held_isbn	excluded_isbn	source_url
+711650	용마루어린이도서관		2026-11	14134	13704	53	0	0	13699	5	https://www.data4library.kr/comn/fileDownload?cn=396463
+711400	원효로제2동 작은도서관	원효로제2동 작은도서관 두드림	2026-11	9669	9069	0	0	0	9067	2	https://www.data4library.kr/comn/fileDownload?cn=396381
+111364	작은도서관 꿈꾸는책마을	작은도서관 꿈꾸는책마을(보광동)	2026-11	6378	5334	22	0	0	5331	3	https://www.data4library.kr/comn/fileDownload?cn=396231
+111409	해다올 작은도서관	해다올 작은도서관(용산2가동)	2026-11	8298	7902	6	0	0	7900	2	https://www.data4library.kr/comn/fileDownload?cn=395551
+711023	효창동 작은도서관		2026-11	13224	12492	8	0	0	12479	13	https://www.data4library.kr/comn/fileDownload?cn=395409
