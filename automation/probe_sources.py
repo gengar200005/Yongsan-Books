@@ -17,7 +17,8 @@ for path in ('libDataL','openDataL'):
             u=urljoin(url,src)
             if urlsplit(u).hostname not in ('data4library.kr','www.data4library.kr'):
                 continue
-            if any(k in src.lower() for k in ('libdata','opendata')):
+            print('SCRIPT_SRC',u)
+            if any(k in src.lower() for k in ('libdata','opendata','common-data')):
                 with urlopen(u,timeout=30) as r: print('SCRIPT',u,r.read(100000).decode('utf-8'))
     except Exception as e:
         print('BLOCKED',path,type(e).__name__)
