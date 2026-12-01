@@ -34,7 +34,8 @@ EVIDENCE = [
     UPDATE / "lookup-edition-evidence.csv",
     UPDATE / "marc/public-catalog-supplement-evidence.csv",
 ]
-PRIOR_CANDIDATES = UPDATE / "prior-all-candidates.csv"
+# The reviewed report tracks the original Cheongpa and Yongam queues (535 entries).
+PRIOR_CANDIDATES = UPDATE / "prior-priority-candidates.csv"
 OUTPUT_FILES = (
     "books.json", "holdings-patch.json", "validation-report.json", "priority-decisions.csv",
 )
