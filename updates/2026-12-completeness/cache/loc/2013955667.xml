@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?><record xmlns="http://www.loc.gov/MARC21/slim" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse">
+  <leader>02289cam a22004937i 4500</leader>
+  <controlfield tag="001">17945979</controlfield>
+  <controlfield tag="005">20250607055303.0</controlfield>
+  <controlfield tag="008">131118t20142013maua   j      000 1 eng d</controlfield>
+  <datafield ind1=" " ind2=" " tag="035">
+    <subfield code="a">17945979</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="906">
+    <subfield code="a">7</subfield>
+    <subfield code="b">cbc</subfield>
+    <subfield code="c">copycat</subfield>
+    <subfield code="d">2</subfield>
+    <subfield code="e">ncip</subfield>
+    <subfield code="f">20</subfield>
+    <subfield code="g">y-gencatlg</subfield>
+  </datafield>
+  <datafield ind1="0" ind2=" " tag="925">
+    <subfield code="a">acquire</subfield>
+    <subfield code="b">1 shelf copy</subfield>
+    <subfield code="x">Sel/rjc, 2014-09-17</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="955">
+    <subfield code="a">pc22 2013-11-18</subfield>
+    <subfield code="a">xn08 2014-10-28 1 copy rec'd., to USPRLL</subfield>
+    <subfield code="b">xk07 2014-11-04 z-processor</subfield>
+    <subfield code="i">xk07 2014-11-04 c.1 to CALM</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="955">
+    <subfield code="a">LCAP batch update 2025-06-02-04:00: LCAPM-893</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="010">
+    <subfield code="a">  2013955667</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="020">
+    <subfield code="a">9780763667795</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="020">
+    <subfield code="a">076366779X</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="035">
+    <subfield code="a">(OCoLC)870285281</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="040">
+    <subfield code="a">BTCTA</subfield>
+    <subfield code="b">eng</subfield>
+    <subfield code="c">BTCTA</subfield>
+    <subfield code="d">BDX</subfield>
+    <subfield code="d">YDXCP</subfield>
+    <subfield code="e">rda</subfield>
+    <subfield code="d">NYP</subfield>
+    <subfield code="d">IH7</subfield>
+    <subfield code="d">SRC</subfield>
+    <subfield code="d">UPZ</subfield>
+    <subfield code="d">DLC</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="042">
+    <subfield code="a">lccopycat</subfield>
+  </datafield>
+  <datafield ind1="0" ind2="0" tag="050">
+    <subfield code="a">PZ7.H7803</subfield>
+    <subfield code="b">Ti 2014</subfield>
+  </datafield>
+  <datafield ind1="0" ind2="4" tag="082">
+    <subfield code="a">[E]</subfield>
+    <subfield code="2">23</subfield>
+  </datafield>
+  <datafield ind1="1" ind2=" " tag="100">
+    <subfield code="a">Horáček, Petr,</subfield>
+    <subfield code="e">author,</subfield>
+    <subfield code="e">illustrator.</subfield>
+  </datafield>
+  <datafield ind1="1" ind2="0" tag="245">
+    <subfield code="a">Time for bed :</subfield>
+    <subfield code="b">flip-flap fun /</subfield>
+    <subfield code="c">Petr Horáček.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="250">
+    <subfield code="a">First U.S. edition.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="1" tag="264">
+    <subfield code="a">Somerville, Massachusetts :</subfield>
+    <subfield code="b">Candlewick Press,</subfield>
+    <subfield code="c">2014.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="4" tag="264">
+    <subfield code="c">©2013</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="300">
+    <subfield code="a">1 volume (unpaged) :</subfield>
+    <subfield code="b">color illustrations ;</subfield>
+    <subfield code="c">18 cm</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="336">
+    <subfield code="a">text</subfield>
+    <subfield code="b">txt</subfield>
+    <subfield code="2">rdacontent</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="336">
+    <subfield code="a">still image</subfield>
+    <subfield code="b">sti</subfield>
+    <subfield code="2">rdacontent</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="337">
+    <subfield code="a">unmediated</subfield>
+    <subfield code="b">n</subfield>
+    <subfield code="2">rdamedia</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="338">
+    <subfield code="a">volume</subfield>
+    <subfield code="b">nc</subfield>
+    <subfield code="2">rdacarrier</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="500">
+    <subfield code="a">Cover title.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="520">
+    <subfield code="a">"After playtime is over, it's time for supper, taking a bath, brushing your teeth, and listening to a story. But what comes next? In Petr Horáček,s clever board book for very young children, each turn of a shaped page creates a picture that is revealed only at the end, leaving little ones happy to settle into their beds and say good night."--</subfield>
+    <subfield code="c">Provided by publisher.</subfield>
+  </datafield>
+  <datafield ind1="1" ind2=" " tag="521">
+    <subfield code="a">Ages 0-3.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="0" tag="650">
+    <subfield code="a">Bedtime</subfield>
+    <subfield code="v">Juvenile fiction.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="0" tag="650">
+    <subfield code="a">Toddlers</subfield>
+    <subfield code="v">Juvenile fiction.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="1" tag="650">
+    <subfield code="a">Bedtime</subfield>
+    <subfield code="v">Fiction.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="1" tag="650">
+    <subfield code="a">Toddlers</subfield>
+    <subfield code="v">Fiction.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="0" tag="655">
+    <subfield code="a">Children's stories.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="0" tag="655">
+    <subfield code="a">Board books.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="655">
+    <subfield code="a">Fiction.</subfield>
+    <subfield code="2">lcgft</subfield>
+    <subfield code="0">https://id.loc.gov/authorities/genreForms/gf2014026339</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="655">
+    <subfield code="a">Fiction.</subfield>
+    <subfield code="2">lcgft</subfield>
+    <subfield code="0">https://id.loc.gov/authorities/genreForms/gf2014026339</subfield>
+  </datafield>
+  <datafield ind1="4" ind2="2" tag="856">
+    <subfield code="3">Contributor biographical information</subfield>
+    <subfield code="u">http://www.loc.gov/catdir/enhancements/fy1503/2013955667-b.html</subfield>
+  </datafield>
+  <datafield ind1="4" ind2="2" tag="856">
+    <subfield code="3">Publisher description</subfield>
+    <subfield code="u">http://www.loc.gov/catdir/enhancements/fy1503/2013955667-d.html</subfield>
+  </datafield>
+</record>

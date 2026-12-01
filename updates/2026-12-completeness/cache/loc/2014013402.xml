@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?><record xmlns="http://www.loc.gov/MARC21/slim" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse">
+  <leader>01652cam a2200421 i 4500</leader>
+  <controlfield tag="001">18130095</controlfield>
+  <controlfield tag="005">20250607060632.9</controlfield>
+  <controlfield tag="008">140426s2015    nyua   b      000 1 eng  </controlfield>
+  <datafield ind1=" " ind2=" " tag="035">
+    <subfield code="a">18130095</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="906">
+    <subfield code="a">7</subfield>
+    <subfield code="b">cbc</subfield>
+    <subfield code="c">orignew</subfield>
+    <subfield code="d">1</subfield>
+    <subfield code="e">ecip</subfield>
+    <subfield code="f">20</subfield>
+    <subfield code="g">y-gencatlg</subfield>
+  </datafield>
+  <datafield ind1="0" ind2=" " tag="925">
+    <subfield code="a">acquire</subfield>
+    <subfield code="b">1 shelf copy</subfield>
+    <subfield code="x">policy default</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="955">
+    <subfield code="b">xk05 2014-04-26</subfield>
+    <subfield code="i">xk05 2014-04-26 (comp time) to CIP</subfield>
+    <subfield code="a">xk05 2014-05-15 rev. to CIP</subfield>
+    <subfield code="a">xn08 2015-07-23 1 copy rec'd., to CIP ver.</subfield>
+    <subfield code="f">xk18 2015-09-04 to CALM</subfield>
+    <subfield code="a">xk01 2015-10-16 rev.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="955">
+    <subfield code="a">LCAP batch update 2025-06-02-04:00: LCAPM-893</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="010">
+    <subfield code="a">  2014013402</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="020">
+    <subfield code="a">9780823432882</subfield>
+    <subfield code="q">hardcover</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="020">
+    <subfield code="a">9780823433148</subfield>
+    <subfield code="q">paperback</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="040">
+    <subfield code="a">DLC</subfield>
+    <subfield code="b">eng</subfield>
+    <subfield code="c">DLC</subfield>
+    <subfield code="e">rda</subfield>
+    <subfield code="d">DLC</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="042">
+    <subfield code="a">pcc</subfield>
+    <subfield code="a">lcac</subfield>
+  </datafield>
+  <datafield ind1="0" ind2="0" tag="050">
+    <subfield code="a">PZ7.M478415</subfield>
+    <subfield code="b">Aae 2015</subfield>
+  </datafield>
+  <datafield ind1="0" ind2="0" tag="082">
+    <subfield code="a">[E]</subfield>
+    <subfield code="2">23</subfield>
+  </datafield>
+  <datafield ind1="1" ind2=" " tag="100">
+    <subfield code="a">McCully, Emily Arnold,</subfield>
+    <subfield code="e">author,</subfield>
+    <subfield code="e">illustrator.</subfield>
+  </datafield>
+  <datafield ind1="1" ind2="0" tag="245">
+    <subfield code="a">3, 2, 1, go! /</subfield>
+    <subfield code="c">Emily Arnold McCully.</subfield>
+  </datafield>
+  <datafield ind1="3" ind2=" " tag="246">
+    <subfield code="a">Three, two, one, go!</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="250">
+    <subfield code="a">First edition.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="1" tag="264">
+    <subfield code="a">New York :</subfield>
+    <subfield code="b">Holiday House,</subfield>
+    <subfield code="c">[2015]</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="300">
+    <subfield code="a">1 volume (unpaged) :</subfield>
+    <subfield code="b">color illustrations ;</subfield>
+    <subfield code="c">27 cm.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="336">
+    <subfield code="a">text</subfield>
+    <subfield code="b">txt</subfield>
+    <subfield code="2">rdacontent</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="336">
+    <subfield code="a">still image</subfield>
+    <subfield code="2">rdacontent</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="337">
+    <subfield code="a">unmediated</subfield>
+    <subfield code="b">n</subfield>
+    <subfield code="2">rdamedia</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="338">
+    <subfield code="a">volume</subfield>
+    <subfield code="b">nc</subfield>
+    <subfield code="2">rdacarrier</subfield>
+  </datafield>
+  <datafield ind1="0" ind2=" " tag="490">
+    <subfield code="a">I like to read</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="520">
+    <subfield code="a">Told she cannot step over the line to play school with the older girls, Min builds a catapult and flies over it, instead.</subfield>
+  </datafield>
+  <datafield ind1="8" ind2=" " tag="521">
+    <subfield code="a">GRL: G.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="1" tag="650">
+    <subfield code="a">Play</subfield>
+    <subfield code="v">Fiction.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="1" tag="650">
+    <subfield code="a">Creative ability</subfield>
+    <subfield code="v">Fiction.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="1" tag="650">
+    <subfield code="a">Elephants</subfield>
+    <subfield code="v">Fiction.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="655">
+    <subfield code="a">Fiction.</subfield>
+    <subfield code="2">lcgft</subfield>
+    <subfield code="0">https://id.loc.gov/authorities/genreForms/gf2014026339</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="952">
+    <subfield code="a">Title changed per pub. request</subfield>
+  </datafield>
+</record>

@@ -40,7 +40,7 @@ def validate(before, after, evidence):
         isbn = canonical(book['isbn'])
         if not isbn or isbn != book['isbn'] or isbn in old_keys or isbn in new_isbns or count != 1:
             raise ValueError('New ISBN is invalid or duplicated')
-        if book.get('arE') is True or book.get('ar') is not None or book.get('lx') is not None:
+        if book.get('arE') is True or book.get('ar') not in (0, None) or book.get('lx') not in (0, None):
             raise ValueError('New reading levels require the separate verified enrichment process')
         new_isbns.add(isbn)
     added_links = holdings(after) - holdings(before)

@@ -1,0 +1,466 @@
+[
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780060094584",
+    "title": "Biscuit Wins a Prize [I can read!]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780060741662",
+    "title": "Biscuit Visits the Big City [I can read!]",
+    "before": "source_edition_conflict",
+    "after": "added_existing",
+    "reason": "verified_edition_matches_existing_catalog"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780060741693",
+    "title": "Biscuit's Day at the Farm [I can read!]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780060741723",
+    "title": "Biscuit and the Little Pup [I can read!]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780061177460",
+    "title": "Biscuit Takes a Walk [I can read!]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780061177491",
+    "title": "Biscuit Meets the Class Pet [I can read!]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780061177538",
+    "title": "Biscuit and the Lost Teddy Bear [I can read!]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780061935022",
+    "title": "Biscuit Plays Ball [I can read!]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780061935046",
+    "title": "Biscuit in the Garden [I can read!]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780061935060",
+    "title": "Biscuit Loves the Library [I can read!]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780062398673",
+    "title": "Fox the Tiger [I can read!]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780062398710",
+    "title": "Fox is Late [I can read!]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780062977045",
+    "title": "Fox Versus Winter [I can read!]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780062977076",
+    "title": "Fox at Night [I can read!]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780063277922",
+    "title": "Fox Has a Problem [I can read!]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780064442121",
+    "title": "Biscuit [I can read!]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780064442435",
+    "title": "Biscuit Finds a Friend [I can read!]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780064442640",
+    "title": "Bathtime for Biscuit [I can read!]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780064442886",
+    "title": "Biscuit's Big Friend [I can read!]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780064443081",
+    "title": "Biscuit's New Trick [I can read!]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780064443159",
+    "title": "Biscuit Wants to Play [I can read!]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "후암동 작은도서관 북앤캠프",
+    "isbn": "9780099413998",
+    "title": "Rosie's Wlak : Pat Hutchins =  : Pat Hutchins",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "verified_evidence_links_catalog_alias"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780375865855",
+    "title": "Gulliver in Lilliput [Step into Reading]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780394865874",
+    "title": "Little Witch's Big Night [Step into Reading]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "서울특별시교육청용산도서관",
+    "isbn": "9780394886695",
+    "title": "(The) Titanic lost...and found ",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780394886695",
+    "title": "(The) Titanic Lost…and Found [Step into Reading]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "서울특별시교육청용산도서관",
+    "isbn": "9780439099073",
+    "title": "Slip! slide! skate! ",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780439099073",
+    "title": "Slip! Slide! Skate  [Scholastic Reader Level 2]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "서울특별시교육청용산도서관",
+    "isbn": "9780590266017",
+    "title": "(The) Cows are in the corn ",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780590266017",
+    "title": "(The) Cows are in the Corn  [Scholastic Reader Level 2]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "서울특별시교육청용산도서관",
+    "isbn": "9780590399623",
+    "title": "Not enough room! ",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780590399623",
+    "title": "Not  Enough Room!  [Scholastic Reader Level 2]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780590453592",
+    "title": "(The) Wrong-Way Rabbit  [Scholastic Reader Level 2]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "서울특별시교육청용산도서관",
+    "isbn": "9780590457163",
+    "title": "Roller skates! ",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780590457163",
+    "title": "Roller Skates!  [Scholastic Reader Level 2]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "서울특별시교육청용산도서관",
+    "isbn": "9780590460170",
+    "title": "Once upon a springtime ",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780590460170",
+    "title": "Once Upon a Springtime  [Scholastic Reader Level 2]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "서울특별시교육청용산도서관",
+    "isbn": "9780590602488",
+    "title": "More or less a mess ",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780590602488",
+    "title": "More or Less a Mess  [Scholastic Reader Level 2]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "서울특별시교육청용산도서관",
+    "isbn": "9780590602761",
+    "title": "Too many puppies ",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780590602761",
+    "title": "Too Many Puppies  [Scholastic Reader Level 2]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780590738866",
+    "title": "We Eat Dinner in the Bathtub  [Scholastic Reader Level 2]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "서울특별시교육청용산도서관",
+    "isbn": "9780590849098",
+    "title": "(The) Great race ",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780590849098",
+    "title": "(The) Great Race  [Scholastic Reader Level 2]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780590849104",
+    "title": "(The) Day the Sheep Showed Up  [Scholastic Reader Level 2]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780590922302",
+    "title": "No Fair!  [Scholastic Reader Level 2]",
+    "before": "source_edition_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780694016600",
+    "title": "My World / Paperback Picturebook",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780736442374",
+    "title": "Family is Everything [Step into reading]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780746071496",
+    "title": "Weather  [Usborne Beginners]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780746074770",
+    "title": "Sun, Moon and Stars  [Usborne Beginners]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780746074800",
+    "title": "Your Body  [Usborne Beginners]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780746074824",
+    "title": "Volcanoes  [Usborne Beginners]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9780746080368",
+    "title": "Planet Earth  [Usborne Beginners]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9781409514244",
+    "title": "(The) Solar System  [Usborne Beginners]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9781409544883",
+    "title": "Storms and Hurricanes  [Usborne Beginners]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9781409565246",
+    "title": "Astronomy  [Usborne Beginners]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "용암어린이영어도서관",
+    "isbn": "9781474921831",
+    "title": "Living in Space  [Usborne Beginners]",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "existing_english_edition_identity"
+  },
+  {
+    "institution": "서울특별시교육청용산도서관",
+    "isbn": "9781774886731",
+    "title": "Spring",
+    "before": "baseline_title_author_or_publisher_conflict",
+    "after": "maintained",
+    "reason": "verified_evidence_links_catalog_alias"
+  }
+]

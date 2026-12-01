@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?><record xmlns="http://www.loc.gov/MARC21/slim" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse">
+  <leader>03812cam a2200505 i 4500</leader>
+  <controlfield tag="001">in00024333949</controlfield>
+  <controlfield tag="003">DLC</controlfield>
+  <controlfield tag="005">20260331122756.9</controlfield>
+  <controlfield tag="007">t|</controlfield>
+  <controlfield tag="008">250926s2025    nyua   j b    000 0 eng  </controlfield>
+  <datafield ind1=" " ind2=" " tag="906">
+    <subfield code="a">7</subfield>
+    <subfield code="b">cbc</subfield>
+    <subfield code="c">orignew</subfield>
+    <subfield code="d">1</subfield>
+    <subfield code="e">ecip</subfield>
+    <subfield code="f">20</subfield>
+    <subfield code="g">y-gencatlg</subfield>
+  </datafield>
+  <datafield ind1="0" ind2=" " tag="925">
+    <subfield code="a">acquire</subfield>
+    <subfield code="b">1 shelf copy</subfield>
+    <subfield code="x">policy default</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="955">
+    <subfield code="b">rm20 2025-09-26</subfield>
+    <subfield code="i">rm20 2025-09-26 (telework; to Dewey)</subfield>
+    <subfield code="w">xm08 2025-09-29 Telework</subfield>
+    <subfield code="a">xn11 2026-03-10 1 copy rec'd., to CIP ver.</subfield>
+    <subfield code="f">rm08 2026-03-31 (TWS) to PresSrvs</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="010">
+    <subfield code="a">  2025041280</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="020">
+    <subfield code="a">9780593754252</subfield>
+    <subfield code="q">paperback</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="020">
+    <subfield code="a">9780593754269</subfield>
+    <subfield code="q">library binding</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="020">
+    <subfield code="z">9780593754276</subfield>
+    <subfield code="q">ebook</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="040">
+    <subfield code="a">DLC</subfield>
+    <subfield code="b">eng</subfield>
+    <subfield code="e">rda</subfield>
+    <subfield code="c">DLC</subfield>
+    <subfield code="d">DLC-MRC</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="042">
+    <subfield code="a">pcc</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="043">
+    <subfield code="a">n-us---</subfield>
+    <subfield code="0">http://id.loc.gov/authorities/names/n78095330</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="043">
+    <subfield code="a">e------</subfield>
+    <subfield code="0">http://id.loc.gov/authorities/subjects/sh85045631</subfield>
+  </datafield>
+  <datafield ind1="0" ind2="0" tag="050">
+    <subfield code="a">HD2321</subfield>
+    <subfield code="b">.G54 2025</subfield>
+  </datafield>
+  <datafield ind1="0" ind2="0" tag="082">
+    <subfield code="a">330.9/034</subfield>
+    <subfield code="2">23/eng/20250929</subfield>
+  </datafield>
+  <datafield ind1="1" ind2=" " tag="100">
+    <subfield code="a">Gigliotti, Jim</subfield>
+    <subfield code="e">author</subfield>
+    <subfield code="4">aut</subfield>
+    <subfield code="4">http://id.loc.gov/vocabulary/relators/aut</subfield>
+    <subfield code="0">http://id.loc.gov/authorities/names/n2001105524</subfield>
+    <subfield code="1">http://id.loc.gov/rwo/agents/n2001105524</subfield>
+  </datafield>
+  <datafield ind1="1" ind2="0" tag="245">
+    <subfield code="a">What was the industrial revolution? /</subfield>
+    <subfield code="c">by Jim Gigliotti ; illustrated by David Malan.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="1" tag="264">
+    <subfield code="a">New York, NY :</subfield>
+    <subfield code="b">Penguin Workshop,</subfield>
+    <subfield code="c">2025.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="300">
+    <subfield code="a">108 pages :</subfield>
+    <subfield code="b">illustrations ;</subfield>
+    <subfield code="c">21 cm.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="334">
+    <subfield code="a">single unit</subfield>
+    <subfield code="b">mono</subfield>
+    <subfield code="0">http://id.loc.gov/vocabulary/issuance/mono</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="336">
+    <subfield code="a">text</subfield>
+    <subfield code="b">txt</subfield>
+    <subfield code="2">rdacontent</subfield>
+    <subfield code="0">http://id.loc.gov/vocabulary/contentTypes/txt</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="337">
+    <subfield code="a">unmediated</subfield>
+    <subfield code="b">n</subfield>
+    <subfield code="2">rdamedia</subfield>
+    <subfield code="0">http://id.loc.gov/vocabulary/mediaTypes/n</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="338">
+    <subfield code="a">volume</subfield>
+    <subfield code="b">nc</subfield>
+    <subfield code="2">rdacarrier</subfield>
+    <subfield code="0">http://id.loc.gov/vocabulary/carriers/nc</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="353">
+    <subfield code="a">bibliography</subfield>
+    <subfield code="b">bibliography</subfield>
+    <subfield code="0">http://id.loc.gov/vocabulary/msupplcont/bibliography</subfield>
+  </datafield>
+  <datafield ind1="0" ind2=" " tag="490">
+    <subfield code="a">What was?</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="504">
+    <subfield code="a">Includes bibliographical references.</subfield>
+  </datafield>
+  <datafield ind1="0" ind2=" " tag="505">
+    <subfield code="a">What was the Industrial Revolution? -- Before the Industrial Revolution -- The birth of the factory -- Full steam ahead -- Railways -- Unintended consequences -- Great inventions -- Into the twentieth century -- The revolution continues -- Timelines -- Bibliography.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="520">
+    <subfield code="a">"Following the Agricultural Revolution, the Industrial Revolution was a global period of economic and industrial progress in Europe and the United States. In just eighty years, the Industrial Revolution introduced new inventions and ideas that transformed labor and the economy. This included the industrial use of new materials like steel, the transition of means of production from human hands to machines, and the adoption of new processes like steam power. These innovations dramatically improved factory output, increased the population, and set a new precedent for standard of living for the average person. In this illustrated book, which features sixteen pages of black-and-white photographs, readers will learn about the inventions, people, and ideas that made this period one of the most important and exciting times in modern history-one that still impacts our lives today"-- Provided by publisher.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="521">
+    <subfield code="a">Ages 8-12</subfield>
+    <subfield code="b">Penguin Workshop</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="0" tag="650">
+    <subfield code="a">Industrial revolution</subfield>
+    <subfield code="v">Juvenile literature</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="0" tag="650">
+    <subfield code="a">Industrial revolution</subfield>
+    <subfield code="z">United States</subfield>
+    <subfield code="v">Juvenile literature</subfield>
+    <subfield code="0">http://id.loc.gov/authorities/subjects/sh2009127113</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="0" tag="650">
+    <subfield code="a">Industrial revolution</subfield>
+    <subfield code="z">Europe</subfield>
+    <subfield code="v">Juvenile literature</subfield>
+  </datafield>
+  <datafield ind1="1" ind2=" " tag="700">
+    <subfield code="a">Malan, David</subfield>
+    <subfield code="e">illustrator</subfield>
+    <subfield code="4">http://id.loc.gov/vocabulary/relators/ill</subfield>
+    <subfield code="0">http://id.loc.gov/authorities/names/no2017011983</subfield>
+    <subfield code="1">http://id.loc.gov/rwo/agents/no2017011983</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="758">
+    <subfield code="1">http://id.loc.gov/resources/instances/in00024333949</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="758">
+    <subfield code="4">http://id.loc.gov/ontologies/bibframe/instanceOf</subfield>
+    <subfield code="1">http://id.loc.gov/resources/works/in00024333949</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="884">
+    <subfield code="a">DLC bibframe2marc v3.0-dev</subfield>
+    <subfield code="g">20250926</subfield>
+    <subfield code="q">DLC</subfield>
+    <subfield code="u">https://github.com/lcnetdev/bibframe2marc/tree/v3.0-dev</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="985">
+    <subfield code="e">BIBFRAME</subfield>
+    <subfield code="d">2025-09-26T17:24:06</subfield>
+  </datafield>
+</record>

@@ -1,0 +1,348 @@
+{
+  "candidate_isbns": 263,
+  "lccns": 43,
+  "files": [
+    {
+      "url": "https://openlibrary.org/api/books?bibkeys=ISBN:9780060001209,ISBN:9780060504045,ISBN:9780060539191,ISBN:9780060741662,ISBN:9780061284809,ISBN:9780062281524,ISBN:9780062281555,ISBN:9780062281616,ISBN:9780062389503,ISBN:9780062410528,ISBN:9780062410559,ISBN:9780062410566,ISBN:9780062410597,ISBN:9780062560780,ISBN:9780062692597,ISBN:9780062905277,ISBN:9780062936615,ISBN:9780063021556,ISBN:9780063055735,ISBN:9780063370913&jscmd=details&format=json",
+      "path": "discovery/92ff7fc2a7f1bd61.json",
+      "sha256": "f4f2953eff5e23d00df91938b4cb8500aeb31e0571c3961293e7605aa3004bd5",
+      "role": "discovery_only"
+    },
+    {
+      "url": "https://openlibrary.org/api/books?bibkeys=ISBN:9780063452060,ISBN:9780099488033,ISBN:9780141337128,ISBN:9780141356723,ISBN:9780141362205,ISBN:9780141367408,ISBN:9780141374376,ISBN:9780142403884,ISBN:9780147510426,ISBN:9780192769640,ISBN:9780194402088,ISBN:9780241264973,ISBN:9780241294567,ISBN:9780241298756,ISBN:9780241353783,ISBN:9780241371572,ISBN:9780241371657,ISBN:9780241392478,ISBN:9780241411971,ISBN:9780241412244&jscmd=details&format=json",
+      "path": "discovery/02f72d5bfa071254.json",
+      "sha256": "84c587b70df78f815441da3a4eff1c22d3fa423c9cc45d1c003d6321671b4164",
+      "role": "discovery_only"
+    },
+    {
+      "url": "https://openlibrary.org/api/books?bibkeys=ISBN:9780241412251,ISBN:9780241430972,ISBN:9780241436721,ISBN:9780241448625,ISBN:9780241480694,ISBN:9780241487150,ISBN:9780241543382,ISBN:9780241543405,ISBN:9780241543412,ISBN:9780241548912,ISBN:9780241607121,ISBN:9780241642764,ISBN:9780241659540,ISBN:9780241666067,ISBN:9780241671979,ISBN:9780241729045,ISBN:9780312564216,ISBN:9780316486798,ISBN:9780316487313,ISBN:9780358125044&jscmd=details&format=json",
+      "path": "discovery/69c6e683ab256537.json",
+      "sha256": "ca0a13c591c998008415acd51bd50c52ef913ba376efc63050ae70d1f6af7ec5",
+      "role": "discovery_only"
+    },
+    {
+      "url": "https://openlibrary.org/api/books?bibkeys=ISBN:9780375833076,ISBN:9780399228032,ISBN:9780399246920,ISBN:9780399544071,ISBN:9780399559181,ISBN:9780439173155,ISBN:9780439188074,ISBN:9780439227155,ISBN:9780439316415,ISBN:9780439340212,ISBN:9780439381147,ISBN:9780439462761,ISBN:9780439590761,ISBN:9780439643955,ISBN:9780439791052,ISBN:9780439791069,ISBN:9780439862677,ISBN:9780439862691,ISBN:9780440831150,ISBN:9780448444932&jscmd=details&format=json",
+      "path": "discovery/fc238d2055bab510.json",
+      "sha256": "b8af76bd96f4e2c55e460a6529e26011fcda9b20c7f9d3ba862a84bfa10e16a0",
+      "role": "discovery_only"
+    },
+    {
+      "url": "https://openlibrary.org/api/books?bibkeys=ISBN:9780448450322,ISBN:9780451478290,ISBN:9780516245966,ISBN:9780517162071,ISBN:9780525427742,ISBN:9780525472803,ISBN:9780545075473,ISBN:9780545245036,ISBN:9780553537611,ISBN:9780590134859,ISBN:9780590227131,ISBN:9780590331272,ISBN:9780590418317,ISBN:9780590436366,ISBN:9780590445115,ISBN:9780590486811,ISBN:9780590719490,ISBN:9780590998185,ISBN:9780593386729,ISBN:9780593386880&jscmd=details&format=json",
+      "path": "discovery/11049f1bf7fc35c6.json",
+      "sha256": "2292d7209d698b94308cc69c806600eb5bc26e40ba85c7b8c816082c0c8fa792",
+      "role": "discovery_only"
+    },
+    {
+      "url": "https://openlibrary.org/api/books?bibkeys=ISBN:9780593520062,ISBN:9780593660881,ISBN:9780593751831,ISBN:9780593754252,ISBN:9780593754962,ISBN:9780593888285,ISBN:9780593888575,ISBN:9780593965290,ISBN:9780618285105,ISBN:9780688171254,ISBN:9780689829796,ISBN:9780698113640,ISBN:9780698116450,ISBN:9780698116528,ISBN:9780698118645,ISBN:9780723271512,ISBN:9780723297871,ISBN:9780723299318,ISBN:9780723299905,ISBN:9780743437356&jscmd=details&format=json",
+      "path": "discovery/f244cd1ce47e57cc.json",
+      "sha256": "d25262f59bfab716ca8716435443c1386abbab2a99a1eacc04a1bca2bad8482a",
+      "role": "discovery_only"
+    },
+    {
+      "url": "https://openlibrary.org/api/books?bibkeys=ISBN:9780753417300,ISBN:9780753417379,ISBN:9780763621803,ISBN:9780763667795,ISBN:9780763679675,ISBN:9780786813544,ISBN:9780786819089,ISBN:9780789490407,ISBN:9780812590920,ISBN:9780823433148,ISBN:9780857637345,ISBN:9780920236918,ISBN:9781328595898,ISBN:9781338339970,ISBN:9781338777000,ISBN:9781339022468,ISBN:9781339022499,ISBN:9781368000697,ISBN:9781368049047,ISBN:9781402725333&jscmd=details&format=json",
+      "path": "discovery/4a84da41566f059e.json",
+      "sha256": "3598ead531bf07388147e7e847e91431624a9cfc18ffa6a359801f7d2f38051f",
+      "role": "discovery_only"
+    },
+    {
+      "url": "https://openlibrary.org/api/books?bibkeys=ISBN:9781404279254,ISBN:9781405470827,ISBN:9781406372144,ISBN:9781406383850,ISBN:9781407546636,ISBN:9781407546650,ISBN:9781407546667,ISBN:9781407558523,ISBN:9781407558530,ISBN:9781408864364,ISBN:9781409301110,ISBN:9781409301127,ISBN:9781409301134,ISBN:9781409301165,ISBN:9781409301172,ISBN:9781409301189,ISBN:9781409301196,ISBN:9781409301202,ISBN:9781409301219,ISBN:9781409301431&jscmd=details&format=json",
+      "path": "discovery/5d87ac977e85fe6d.json",
+      "sha256": "3c77c84e3501c7d8aad5c09f008b2387b4cf3109e858de36ff15c01bee57c17c",
+      "role": "discovery_only"
+    },
+    {
+      "url": "https://openlibrary.org/api/books?bibkeys=ISBN:9781409301448,ISBN:9781409301493,ISBN:9781409505150,ISBN:9781416906018,ISBN:9781416983217,ISBN:9781416983231,ISBN:9781416994541,ISBN:9781419705182,ISBN:9781419732669,ISBN:9781419762123,ISBN:9781419767746,ISBN:9781419782602,ISBN:9781426323294,ISBN:9781442467385,ISBN:9781444937633,ISBN:9781452161556,ISBN:9781454929000,ISBN:9781455623259,ISBN:9781474953160,ISBN:9781479587414&jscmd=details&format=json",
+      "path": "discovery/0a4175dd2a9bb007.json",
+      "sha256": "7b6a5b439a8aa450ec11f0c2bf7d87be8989eae9ce65f3aebb79a10748a4009d",
+      "role": "discovery_only"
+    },
+    {
+      "url": "https://openlibrary.org/api/books?bibkeys=ISBN:9781484725238,ISBN:9781484730454,ISBN:9781486709465,ISBN:9781491465561,ISBN:9781499801750,ISBN:9781534418455,ISBN:9781536203523,ISBN:9781536223095,ISBN:9781536230130,ISBN:9781536230765,ISBN:9781536233780,ISBN:9781536236316,ISBN:9781536244380,ISBN:9781550374858,ISBN:9781550746693,ISBN:9781554981168,ISBN:9781572551336,ISBN:9781572558151,ISBN:9781575052021,ISBN:9781604333770&jscmd=details&format=json",
+      "path": "discovery/025545bfd8e17177.json",
+      "sha256": "7a1d86c0ea71082775f82069097c6f7382412dfd08959b71ac94bf35028db19c",
+      "role": "discovery_only"
+    },
+    {
+      "url": "https://openlibrary.org/api/books?bibkeys=ISBN:9781610670425,ISBN:9781633221697,ISBN:9781635928310,ISBN:9781646386550,ISBN:9781646860388,ISBN:9781684464265,ISBN:9781684642694,ISBN:9781684642700,ISBN:9781684642724,ISBN:9781684643752,ISBN:9781782509400,ISBN:9781805131724,ISBN:9781839942617,ISBN:9781839947544,ISBN:9781839947551,ISBN:9781843329442,ISBN:9781844226696,ISBN:9781844226719,ISBN:9781844226726,ISBN:9781844226740&jscmd=details&format=json",
+      "path": "discovery/90d7d8f4f8f689f3.json",
+      "sha256": "b12553cfeaa5ebb532b796642543a6bb7122ff9dad5778d6bf689bc6226795e2",
+      "role": "discovery_only"
+    },
+    {
+      "url": "https://openlibrary.org/api/books?bibkeys=ISBN:9781846437038,ISBN:9781846438028,ISBN:9781846463358,ISBN:9781846463365,ISBN:9781846867569,ISBN:9781848696037,ISBN:9781848955455,ISBN:9781857078985,ISBN:9781909758810,ISBN:9781934911259,ISBN:9781935279945,ISBN:9781974749683,ISBN:9784390950930,ISBN:9784391731590,ISBN:9784393164136,ISBN:9784393402177,ISBN:9784393811429,ISBN:9784394627623,ISBN:9784396439538,ISBN:9785904183196&jscmd=details&format=json",
+      "path": "discovery/c8953821742d5a93.json",
+      "sha256": "9acfc3fcdddbdad6d184da06c3745d7ba582877dd2419a7868f24af2efafa07d",
+      "role": "discovery_only"
+    },
+    {
+      "url": "https://openlibrary.org/api/books?bibkeys=ISBN:9785904451110,ISBN:9785907194915,ISBN:9788953911840,ISBN:9788953946798,ISBN:9788956356365,ISBN:9788956356372,ISBN:9788956357393,ISBN:9788956357409,ISBN:9789919185732,ISBN:9791156398264,ISBN:9791163931027,ISBN:9791163931034,ISBN:9791163931041,ISBN:9791163931058,ISBN:9791163931065,ISBN:9791163931089,ISBN:9791163931096,ISBN:9791163931102,ISBN:9791163931119,ISBN:9791163931126&jscmd=details&format=json",
+      "path": "discovery/0556f9a67f0e0168.json",
+      "sha256": "d8672523b7b3a2e638e03d936cce9cd5b68906fe272138827df3e03390a8dcea",
+      "role": "discovery_only"
+    },
+    {
+      "url": "https://openlibrary.org/api/books?bibkeys=ISBN:9791188862450,ISBN:9791197592911,ISBN:9798890630056&jscmd=details&format=json",
+      "path": "discovery/5e1f694eede68c38.json",
+      "sha256": "866bd1c76acc9a95d3e5d0d367fca9206946dcec963834ab12cdb7d1649a83a3",
+      "role": "discovery_only"
+    },
+    {
+      "url": "https://lccn.loc.gov/2001271441/marcxml",
+      "path": "loc/2001271441.xml",
+      "sha256": "41571e7d55d1c04ea67eda6262f35b3744735c6bb4b8b0c95f463b0fdd02ce0e",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2002012436/marcxml",
+      "path": "loc/2002012436.xml",
+      "sha256": "d8676cee9888eccfb6e9b1649537ac0f73b4e4044acacdefde698430c7dffefa",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2002013922/marcxml",
+      "path": "loc/2002013922.xml",
+      "sha256": "1176f8e040c7e4ecd99d4ad26eb2e491d09c4ed538ba62ed2b7bf0fd62585e4f",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2002019062/marcxml",
+      "path": "loc/2002019062.xml",
+      "sha256": "4719df9ed7b070310c0151e7f938ac3583fc9375d2f90b10d31547a31fbf75af",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2002585135/marcxml",
+      "path": "loc/2002585135.xml",
+      "sha256": "15b1bb83ff4f591bb9f83bd612b408c09619f49882adb15893a7473062e09041",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2004556485/marcxml",
+      "path": "loc/2004556485.xml",
+      "sha256": "23a5943886e2ee83e706c5929e774a1c09521a3265db29f01bb471eabac0420a",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2005014966/marcxml",
+      "path": "loc/2005014966.xml",
+      "sha256": "0b6a1d2af5f421d2a52ae6d4055217e80385eb370d9c7834945f57407be0fefe",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2005272111/marcxml",
+      "path": "loc/2005272111.xml",
+      "sha256": "d9febbdaf022db111b776419cedba530c5d5a8932084edc98515c4bfae52892e",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2005925437/marcxml",
+      "path": "loc/2005925437.xml",
+      "sha256": "ee1c83d6132d1360d61e03d0d9821702442d623e25e7a08e4c70e1171234027c",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2006011911/marcxml",
+      "path": "loc/2006011911.xml",
+      "sha256": "ccb87be554d07592354fff104adde6079b49ac678a0b5172eaa667be5fa9ab22",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2006032754/marcxml",
+      "path": "loc/2006032754.xml",
+      "sha256": "9ba03f45b4fa3316a841c2396e0257ffd446454913cbaf47c69d9b552201996d",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2008022295/marcxml",
+      "path": "loc/2008022295.xml",
+      "sha256": "07885c6b32925cb0d58b6924d12ba69fb3c33c185301c88bfda719554e263823",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2009013893/marcxml",
+      "path": "loc/2009013893.xml",
+      "sha256": "eb366b567ae75188d0e3636a3d67c5a8e675379b7d7954a2e7ac12dbdcd79c68",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2009029470/marcxml",
+      "path": "loc/2009029470.xml",
+      "sha256": "56c9aacbd336f8d39869642ddc2c47b1a12e6e7a1ac506e8c7929ade97a82a42",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2010014781/marcxml",
+      "path": "loc/2010014781.xml",
+      "sha256": "5889120077c52fb3de529d420060e9552ace52d3f1ccb8e12b381ca1d1dc3f07",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2010018987/marcxml",
+      "path": "loc/2010018987.xml",
+      "sha256": "d3dbad99fd399394e3052a6ac68f1c7bed9bda1c90d8ef12b7c955cf1352e04c",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2010920536/marcxml",
+      "path": "loc/2010920536.xml",
+      "sha256": "03e3641ceb0cec0a5df8c042f8a16d52126e76f42666604a055a54be895bdc79",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2010941502/marcxml",
+      "path": "loc/2010941502.xml",
+      "sha256": "83e0b1d6e157a75021cb2449b38c3139be18348fb34ef79b44ba9894fe206359",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2011036847/marcxml",
+      "path": "loc/2011036847.xml",
+      "sha256": "03cc632f584107fc0fd54df0a849a082400c7a31e354d1c9d0028d0889ca72ef",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2012935080/marcxml",
+      "path": "loc/2012935080.xml",
+      "sha256": "dca05a529aed67ee83c563629076fe2f0c071e33e340c8fdf54d9e5537577535",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2013016383/marcxml",
+      "path": "loc/2013016383.xml",
+      "sha256": "956a0901211f7cebdfbd84e40b0cfa0ff05fe150916b8efd22d956f894c1e8f7",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2013042633/marcxml",
+      "path": "loc/2013042633.xml",
+      "sha256": "fa6488194d1b9160817f31f55fc44a82c57dd6d6570afa199ec4ff290b7eace8",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2013955667/marcxml",
+      "path": "loc/2013955667.xml",
+      "sha256": "9dd576276fcd114063f40294fcbe4cad28c0d503f7a76d7e63bee9ff6ef2f33f",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2014013402/marcxml",
+      "path": "loc/2014013402.xml",
+      "sha256": "ad3fd0756ceae8aeb9a94f9ce32860083075e4c8bd2fa53005b58e2dccd60fd1",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2014025759/marcxml",
+      "path": "loc/2014025759.xml",
+      "sha256": "9e68495da0922d2238d33ca9fd3021d214acc369a20f9e85beb05e637cf673f8",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2014047751/marcxml",
+      "path": "loc/2014047751.xml",
+      "sha256": "fcb26d4c0417b44be1dad358187960343c0cda5fa4d505a9fd01b310d7ea277d",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2015018148/marcxml",
+      "path": "loc/2015018148.xml",
+      "sha256": "d76deb018e3ffef7bb8fc87ff4e28e297fa44ff1a61e880039e1cb69170a67ef",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2015024963/marcxml",
+      "path": "loc/2015024963.xml",
+      "sha256": "0a2c4109f2eb73dd71fecf3bea48c7074fff17290ddd79fb13557ed92173d4ff",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2015025425/marcxml",
+      "path": "loc/2015025425.xml",
+      "sha256": "89b471cf734d17839b681f70c6c9840ebc79915515d758d14724162b4edc1f6c",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2015049602/marcxml",
+      "path": "loc/2015049602.xml",
+      "sha256": "b15f8b9d65e874128084b938b51d167820061b47ca3e87aa1f96da6390ee3ec1",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2015049766/marcxml",
+      "path": "loc/2015049766.xml",
+      "sha256": "6d1e5328a0ede6548f29888b156a0c0850b12a586564b14f6597fa1bb7cba166",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2020931082/marcxml",
+      "path": "loc/2020931082.xml",
+      "sha256": "756eea7547f322836e4958b548fe035df5503579b7117921173d928050ce9367",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/2025041280/marcxml",
+      "path": "loc/2025041280.xml",
+      "sha256": "5c70bbecd114cdb0f9e1355103bcca6dfffc840d31a5f01eb3a6878e53d4b525",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/75122803/marcxml",
+      "path": "loc/75122803.xml",
+      "sha256": "a7b989e8e9408b6b6fcca6efdc6e530d3bc1ea67180cb305e55b2b1cd62a9769",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/90201472/marcxml",
+      "path": "loc/90201472.xml",
+      "sha256": "5216367631604b0e4d6d66e1f2117db3d141dab880b53277d77047ee6206b457",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/94042425/marcxml",
+      "path": "loc/94042425.xml",
+      "sha256": "a73a45a1281ee625661667509bac9a41430a4dd133f2752a18647cb29533a264",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/95013234/marcxml",
+      "path": "loc/95013234.xml",
+      "sha256": "e1b717651d5de5573d1ec1762e6d5e62f7e5a1bcc35871916f600cc159bc8dd4",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/95033231/marcxml",
+      "path": "loc/95033231.xml",
+      "sha256": "7804e95391db00e59fbdc25f04087e321b04a78877ac905776f02b94a3cdff5a",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/98052887/marcxml",
+      "path": "loc/98052887.xml",
+      "sha256": "5b0265837869cc480450c9c7068a0ba5ecf053ba8a3a111c266eb2dc06713b20",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/99027021/marcxml",
+      "path": "loc/99027021.xml",
+      "sha256": "5ca1c91db41c500e06fc162e3a73d554a6c31d86054624b7be5bae777cc6f559",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/99053528/marcxml",
+      "path": "loc/99053528.xml",
+      "sha256": "db7559b9bc40e266fc002106c0a687c3c57bb63172c50d44763326c0ee5211a2",
+      "role": "primary_edition_evidence"
+    },
+    {
+      "url": "https://lccn.loc.gov/99604789/marcxml",
+      "path": "loc/99604789.xml",
+      "sha256": "e33cd6e9f788809eb6b76eeda9ed94794fc7cba05d6836f4f3b07c3277d2a454",
+      "role": "primary_edition_evidence"
+    }
+  ],
+  "errors": [
+    {
+      "lccn": "97006865",
+      "error": "ValueError: not MARCXML"
+    }
+  ]
+}
