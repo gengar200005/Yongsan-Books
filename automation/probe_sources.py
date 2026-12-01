@@ -1,24 +1,24 @@
-"""Inspect public official collection endpoints from the cloud runner."""
+"""Inspect public official result markup from the cloud runner; no credentials logged."""
+import http.cookiejar
 import re
-from urllib.parse import urljoin, urlsplit
-from urllib.request import Request, urlopen
-
+from urllib.parse import urlencode
+from urllib.request import Request,build_opener,HTTPCookieProcessor
+from html.parser import HTMLParser
+class Inputs(HTMLParser):
+ def __init__(self):super().__init__();self.inputs={}
+ def handle_starttag(self,t,a):
+  a=dict(a)
+  if t=='input' and a.get('name'):self.inputs[a['name']]=a.get('value','')
+client=build_opener(HTTPCookieProcessor(http.cookiejar.CookieJar()))
 for path in ('libDataL','openDataL'):
-    url='https://www.data4library.kr/'+path
-    try:
-        with urlopen(Request(url,headers={'User-Agent':'Yongsan-Books monthly source verification'}),timeout=30) as r:
-            html=r.read(2_000_000).decode('utf-8')
-        print('PAGE',url,'BYTES',len(html))
-        # Print only public endpoint logic; no cookies or request headers.
-        for script in re.findall(r'<script\b[^>]*>([\s\S]*?)</script>',html,re.I):
-            if any(k in script for k in ('ajax','fetch(','fileDownload','axios')):
-                print(script[:50000])
-        for src in re.findall(r'<script\b[^>]*src=["\']([^"\']+)',html,re.I):
-            u=urljoin(url,src)
-            if urlsplit(u).hostname not in ('data4library.kr','www.data4library.kr'):
-                continue
-            print('SCRIPT_SRC',u)
-            if any(k in src.lower() for k in ('libdata','opendata','common-data')):
-                with urlopen(u,timeout=30) as r: print('SCRIPT',u,r.read(100000).decode('utf-8'))
-    except Exception as e:
-        print('BLOCKED',path,type(e).__name__)
+ try:
+  base='https://www.data4library.kr/'+path
+  html=client.open(base,timeout=30).read().decode('utf-8')
+  p=Inputs();p.feed(html)
+  params={'region':'11','dtl_region':'11030','libType':'','srchLib':'','srchText':'','pageNo':'1','pageSize':'20'}
+  if '_csrf' in p.inputs:params['_csrf']=p.inputs['_csrf']
+  r=client.open(Request(base+'/search',data=urlencode(params).encode(),headers={'Referer':base}),timeout=30)
+  body=r.read().decode('utf-8')
+  body=re.sub(r'<input[^>]*>', '',body,flags=re.I)
+  print('RESULT',path,body[:45000])
+ except Exception as e:print('BLOCKED',path,type(e).__name__)
