@@ -41,8 +41,7 @@ def check(browser,url,width,books):
  sample=next((b for b in dong if b.get('arE') is False and not b.get('ar')),dong[0])
  search.fill(sample['isbn'])
  # Use the same exposed reset control when the default AR filter hides this edition.
- reset=page.get_by_role('button',name='AR·흥미 수준 조건을 풀고 미확인 책까지 검색')
- if reset.is_visible():reset.click()
+ page.locator('#arStatusBar button').filter(has_text='전체').click()
  page.locator('#libBar button').filter(has_text='동빙고 어린이 영어도서관').click()
  expect(cards).to_have_count(1);cards.click()
  expect(page.locator('#bookModal')).to_contain_text('구립 자료검색')
