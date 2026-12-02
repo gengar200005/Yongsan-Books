@@ -59,6 +59,8 @@ MARC 확보 대상 3,391건을 전부 처리했다. MARC 자체 검증은 영어
 - [PR #5](https://github.com/gengar200005/Yongsan-Books/pull/5)는 `dd725e125154bfb9d86f22ce2233c4bb64ddf2cf`로 병합됐다. 운영 장서 파일의 SHA-256은 `fc23941d2df171cb2bddfdd3f4c1e5aba07c28278784075b4e1a08ba34dfc2c9`이며 검증본과 바이트 단위에서 일치한다. [운영 웹앱](https://gengar200005.github.io/Yongsan-Books/)
 - 1280px와 360px에서 ISBN·제목 검색, 동빙고 필터, AR 미확인 포함, 출판사 Lexile 표시, 정렬, 즐겨찾기 유지, 대출 성공·실패 화면과 PWA 메타데이터를 검사했다. 대출 응답 상태 회귀는 모의 응답으로 재현하고 실제 응답은 별도 표본에서 확인한다.
 - [월간 워크플로](https://github.com/gengar200005/Yongsan-Books/actions/workflows/catalog-monthly.yml)는 한국시간 매월 2일과 5일 07:17에 GitHub에서 실행된다. 원본·체크포인트와 검증 결과를 보존한 뒤 검토용 PR을 제안한다. 자체 검증 실패 시 Pages 장서는 갱신되지 않는다.
+- [월간 시험](https://github.com/gengar200005/Yongsan-Books/actions/runs/46826508156)에서 저장된 구립 원본을 복원해 650쪽을 검증하고, 이전 MARC 145건과 신규 15건을 판정했다. 검증과 [원본 보존](https://github.com/gengar200005/Yongsan-Books/releases/tag/catalog-sources-46826508156-1), 브랜치 생성은 성공했다. GitHub가 Actions의 PR 생성 권한을 차단했다.
+- 첫 월간 시험의 소장 연결 후보 852건 중 838건은 원래 교차 판정에 쓰였던 정보나루 원본을 생략하면서 추가 근거 없이 후보에 들어왔다. 이 후보 브랜치는 월간 시험 증거로만 보존한다. 월간 동빙고 신규 소장 연결에 공식 MARC 판정을 요구하도록 바꿨고, 원본을 다시 요청하지 않고 같은 자료로 재검증했다.
 
 ## 운영 판정
 

@@ -74,11 +74,25 @@ def classify(rows, existing, proof_list, known_rows, institution):
         return status,'verified_evidence_links_catalog_alias',result[2],proof
     return result
 
-def install():
+def classify_monthly(rows, existing, proof_list, known_rows, institution):
+    result = classify(rows, existing, proof_list, known_rows, institution)
+    if institution != '동빙고 어린이 영어도서관' or result[0] not in {'added_new', 'added_existing'}:
+        return result
+    proof = result[3] or {}
+    if (proof.get('institution') == institution and proof.get('status') == 'verified'
+        and proof.get('language') == 'eng'
+        and proof.get('source_url', '').startswith('https://www.yslibrary.or.kr/small/search/marcViewPop.do?')):
+        return result
+    # An incremental run may omit unchanged Naru sources, which means it may
+    # have less cross-library edition evidence than the original review.
+    return 'held', 'municipal_marc_required_in_incremental_scope', result[2], None
+
+
+def install(*, monthly=False):
     legacy.title_matches = title_matches
     legacy.author_matches = author_matches
     legacy.publisher_matches = publisher_matches
-    legacy.classify = classify
+    legacy.classify = classify_monthly if monthly else classify
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
