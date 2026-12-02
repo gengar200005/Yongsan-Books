@@ -35,7 +35,7 @@ jobs:
           site='https://gengar200005.github.io/Yongsan-Books/'
           for attempt in {1..40}; do
             match=true
-            for file in books.json catalog.js index.html municipal-links.json; do
+            for file in books.json catalog.js index.html municipal-links.json reading-levels.json; do
               test -f "$file" || continue
               if ! curl -fsS "${site}$file?release=$GITHUB_SHA&attempt=$attempt" -o "/tmp/published-$file" || ! cmp -s "$file" "/tmp/published-$file"; then
                 match=false

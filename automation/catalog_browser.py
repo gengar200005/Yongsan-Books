@@ -48,7 +48,7 @@ def check(browser,url,width,books):
  if any(b['isbn']=='9780007161942' for b in dong):
   page.locator('.modal-close-btn').first.click()
   search.fill('9780007161942')
-  expect(cards).to_have_count(1);cards.click()
+  expect(cards).to_have_count(1);expect(cards.first).to_contain_text('What shall we do, blue kangaroo?');cards.click()
   expect(page.locator('#municipalBookLink')).to_have_attribute('href',re.compile(r'searchDetailView\.do\?.*recKey=114529425.*bookKey=114529427'))
  if not sample.get('ar'):expect(page.locator('#bookModal')).to_contain_text('AR 자료 없음')
  if any(b['isbn']=='9781442467385' for b in books):

@@ -23,10 +23,22 @@
     "title": "Naked!",
     "checked": "2026-12-02"
   },
+  "9781481446020": {
+    "lexile": "AD350L",
+    "source": "https://www.simonandschuster.com/books/Bring-Me-a-Rock%21/Daniel-Miyares/9781481446020",
+    "title": "Bring Me a Rock!",
+    "checked": "2026-12-02"
+  },
   "9781534412781": {
     "lexile": "920L",
     "source": "https://www.simonandschuster.com/books/Rosetown/Cynthia-Rylant/The-Rosetown-Books/9781534412781",
     "title": "Rosetown",
+    "checked": "2026-12-02"
+  },
+  "9781534494725": {
+    "lexile": "880L",
+    "source": "https://parents.simonandschuster.com/9781534494725",
+    "title": "Rosetown Summer",
     "checked": "2026-12-02"
   }
 }
