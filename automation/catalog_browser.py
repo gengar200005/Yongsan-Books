@@ -1,10 +1,11 @@
 """Catalog regression at desktop and mobile widths, with isolated loan transport tests."""
-import argparse,json,re
+import argparse,json,os,re
+from reading_levels import state
 from pathlib import Path
 from urllib.parse import urlsplit,urljoin
 from playwright.sync_api import sync_playwright,expect
 
-def check(browser,url,width,books):
+def check(browser,url,width,books,levels):
  page=browser.new_page(viewport={'width':width,'height':850},locale='ko-KR')
  errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
  mode={'loan':'success'}
@@ -17,7 +18,7 @@ def check(browser,url,width,books):
  page.route('**/*',route)
  page.goto(url,wait_until='domcontentloaded')
  expect(page.locator('#totalCount')).to_have_text(f'{len(books):,}',timeout=45000)
- expect(page.locator('#arConfirmedCount')).to_have_text(f"{sum(b.get('arE') is True for b in books):,}")
+ expect(page.locator('#arConfirmedCount')).to_have_text(f"{sum(state(b,levels,'ar')=='official' for b in books):,}")
  expect(page.locator('#libCount')).to_have_text(str(len({x for b in books for x in b['lb']})))
  assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
  search=page.locator('#searchInput');cards=page.locator('.book-card')
@@ -60,6 +61,20 @@ def check(browser,url,width,books):
   expect(cards.first).to_contain_text('AD330L')
   cards.first.click()
   expect(page.locator('#bookModal')).to_contain_text('Lexile 출판사 출처')
+  expect(page.locator('#bookModal')).to_contain_text('Lexile · 공식 확인')
+  page.locator('.modal-close-btn').first.click()
+  page.locator('#lexileStatus').select_option('official')
+  page.locator('#lexileRange').check()
+  expect(cards).to_have_count(1)
+  search.fill('9781398516434')
+  expect(cards).to_have_count(0)
+  page.locator('#lexileStatus').select_option('available')
+  page.locator('#lexileRange').uncheck()
+  expect(cards).to_have_count(1)
+  expect(cards.first).to_contain_text('환산 538L')
+  cards.first.click()
+  expect(page.locator('#bookModal')).to_contain_text('Lexile · 기존 환산값')
+  expect(page.locator('#bookModal')).to_contain_text('AR 기존 AI 추정')
  assert page.locator('link[rel=manifest]').get_attribute('href')=='./manifest.json'
  response=page.request.get(urljoin(url,'manifest.json'));assert response.ok
  manifest=response.json();assert manifest['display']=='standalone'
@@ -68,8 +83,8 @@ def check(browser,url,width,books):
  page.close();print(f'Catalog, favorites persistence, Dongbingo, mock loan states and PWA metadata passed at {width}px',flush=True)
 
 if __name__=='__main__':
- p=argparse.ArgumentParser();p.add_argument('url');p.add_argument('--books',type=Path,required=True);a=p.parse_args();books=json.loads(a.books.read_bytes())
+ p=argparse.ArgumentParser();p.add_argument('url');p.add_argument('--books',type=Path,required=True);a=p.parse_args();books=json.loads(a.books.read_bytes());levels=json.loads(a.books.with_name('reading-levels.json').read_bytes())
  with sync_playwright() as pw:
-  browser=pw.chromium.launch(channel='chrome')
-  for width in (1280,360):check(browser,a.url,width,books)
+  browser=pw.chromium.launch(executable_path=os.environ.get('CATALOG_CHROMIUM')) if os.environ.get('CATALOG_CHROMIUM') else pw.chromium.launch(channel='chrome')
+  for width in (1280,360):check(browser,a.url,width,books,levels)
   browser.close()

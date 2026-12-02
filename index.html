@@ -16,7 +16,7 @@
 <script src="https://www.gstatic.com/firebasejs/10.14.0/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.0/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.0/firebase-firestore-compat.js"></script>
-<script src="./catalog.js?v=2026-12-02-155710"></script>
+<script src="./catalog.js?v=2026-12-02-reading-levels"></script>
 <style>
 .catalog-note{margin:8px 16px 0;text-align:center;font-size:.75rem;color:var(--text2)}
 .ar-range-wrap,.ar-range-wrap input[type="range"]{min-width:0}
@@ -51,6 +51,10 @@
 <div class="search-wrap"><div class="search-box"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg><input type="text" id="searchInput" placeholder="제목, 저자, ISBN 검색..." autocomplete="off"><button class="search-clear" id="searchClear" onclick="clearSearch()">✕</button></div></div>
 <div class="filter-section"><div class="filter-label">AR 데이터</div><div class="filter-scroll" id="arStatusBar"></div></div>
 <div class="ar-filter"><div class="filter-label">AR 레벨</div><div class="ar-row"><span class="ar-label">AR</span><div class="ar-range-wrap"><input type="range" id="arMin" min="0" max="13" step="0.1" value="0"><input type="range" id="arMax" min="0" max="13" step="0.1" value="13"></div><span class="ar-val" id="arDisplay">전체</span></div><div class="ar-preset-row"><button class="ar-preset active" data-min="0" data-max="13">전체</button><button class="ar-preset" data-min="0.1" data-max="1.9">유아·초저</button><button class="ar-preset" data-min="2.0" data-max="3.9">초중</button><button class="ar-preset" data-min="4.0" data-max="5.9">초고</button><button class="ar-preset" data-min="6.0" data-max="7.9">중학</button><button class="ar-preset" data-min="8.0" data-max="13">고급</button></div></div>
+<div class="filter-section"><div class="filter-label">Lexile</div><div class="filter-scroll">
+  <select class="chip" id="lexileStatus" aria-label="Lexile 출처" onchange="apply()"><option value="all">전체</option><option value="official">공식 확인만</option><option value="available">추정 포함 · 점수 있음</option></select>
+  <label class="chip"><input type="checkbox" id="lexileRange" onchange="apply()"> 200–500L</label>
+</div></div>
 <div class="filter-section"><div class="filter-label">Interest Level</div><div class="filter-scroll" id="ilBar"></div></div>
 <div class="filter-section"><div class="filter-label">장르</div><div class="filter-scroll" id="genreBar"></div></div>
 <div class="filter-section" style="padding-bottom:2px"><div class="filter-label">도서관</div><div class="filter-scroll" id="libBar"></div></div>
@@ -70,7 +74,7 @@
 <p style="font-size:.75rem;color:var(--text2);line-height:1.6">
 용산구 <strong id="guideLibCount">—</strong>개 도서관의 영어책 <strong id="guideTotal">—</strong>종을 한눈에 검색하고, AR 읽기 레벨을 확인할 수 있는 탐색기예요.<br><br>
 ✅ <strong>AR 확인</strong> (<strong id="guideConfirmed">—</strong>종) — 기존 목록에서 AR 확인으로 분류한 책<br>
-🔶 <strong>AI 추정</strong> — 기존 목록에 남아 있는 추정값이에요. 새로 수록한 책에 AR 자료가 없으면 ‘자료 없음’으로 표시해요. 기존 Lexile도 개별 출처가 확인되지 않은 값이 포함돼요.
+🔶 <strong>AI 추정</strong> — 기존 목록에 남아 있는 추정값이에요. 새로 수록한 책에 AR 자료가 없으면 ‘자료 없음’으로 표시해요. Lexile의 ‘환산’ 표시는 기존 AR 기반 참고값이에요. Lexile에서 ‘공식 확인만’을 선택하면 출처가 확인된 값만 볼 수 있어요.
 </p>
 </div>
 
@@ -199,7 +203,7 @@ const GENRE_KO={'전체':'전체','Fiction':'소설','Nonfiction':'논픽션','S
 const GENRE_ORDER=['전체','Fiction','Science','Animals','History','Nonfiction','Fantasy','Adventure','Family','Humor','Other'];
 
 async function init(){
-  try{const res=await fetch('./books.json?v=' + CATALOG.release);if(!res.ok)throw new Error();BOOKS=await res.json();await loadPublisherLexile(BOOKS)}catch(e){document.getElementById('bookGrid').innerHTML='<div class="loading" style="grid-column:1/-1">⚠️ books.json을 불러올 수 없습니다.</div>';return}
+  try{const res=await fetch('./books.json?v=' + CATALOG.release);if(!res.ok)throw new Error();BOOKS=await res.json();await loadReadingLevels(BOOKS)}catch(e){document.getElementById('bookGrid').innerHTML='<div class="loading" style="grid-column:1/-1">⚠️ books.json을 불러올 수 없습니다.</div>';return}
   document.getElementById('totalCount').textContent=BOOKS.length.toLocaleString();
   document.getElementById('arConfirmedCount').textContent=BOOKS.filter(b=>b.arE===true).length.toLocaleString();
   arLimit = BOOKS.reduce((max, book) => Math.max(max, book.ar || 0), arLimit);
@@ -219,7 +223,7 @@ async function init(){
 
 function buildArStatusBar(){
   const bar=document.getElementById('arStatusBar'),cc=BOOKS.filter(b=>b.arE===true).length,ec=BOOKS.filter(b=>b.arE!==true&&b.ar>0).length;
-  [{l:'✅ AR 확인',c:cc},{l:'전체',c:BOOKS.length},{l:'🔶 AI 추정',c:ec}].forEach(item=>{
+  [{l:'✅ AR 확인',c:cc},{l:'전체',c:BOOKS.length},{l:'🔶 추정·참조',c:ec}].forEach(item=>{
     const chip=document.createElement('button');chip.className='chip'+(item.l===activeArStatus?(item.l.includes('확인')?' active-gold':' active'):'');
     chip.innerHTML=item.l+'<span class="chip-count">'+item.c.toLocaleString()+'</span>';
     chip.onclick=()=>{activeArStatus=item.l;document.querySelectorAll('#arStatusBar .chip').forEach(c=>c.classList.remove('active','active-gold'));chip.classList.add(item.l.includes('확인')?'active-gold':'active');apply()};bar.appendChild(chip)});
@@ -260,18 +264,25 @@ function toggleSort(){
 
 function apply(){
   const isArAll=arMinVal===0&&arMaxVal===arLimit;
+  const lexileStatus=document.getElementById('lexileStatus').value;
+  const lexileRange=document.getElementById('lexileRange').checked;
   filtered=BOOKS.filter(b=>{
     if(favOnly&&!isFav(b))return false;
     if(searchQuery){const q=searchQuery;if(!b.t.toLowerCase().includes(q)&&!(b.a&&b.a.toLowerCase().includes(q))&&!(b.isbn&&b.isbn.includes(/^[-0-9\s]+$/.test(q) ? q.replace(/[-\s]/g, '') : q)))return false}
     if(activeArStatus==='✅ AR 확인'&&b.arE!==true)return false;
-    if(activeArStatus==='🔶 AI 추정'&&(b.arE===true||!b.ar||b.ar<=0))return false;
+    if(activeArStatus==='🔶 추정·참조'&&(b.arE===true||!b.ar||b.ar<=0))return false;
+    if(lexileStatus!=='all'){
+      const kind=readingLevelKind(b,'lexile');
+      if(lexileStatus==='official' ? kind!=='official' : kind==='missing')return false;
+    }
+    if(lexileRange&&!(b.lx>=200&&b.lx<=500))return false;
     if(activeIL!=='전체'){if(!b.il)return false;if(activeIL==='MG'){if(b.il!=='MG'&&b.il!=='MG+')return false}else if(b.il!==activeIL)return false}
     if(activeGenre!=='전체'&&b.tp!==activeGenre)return false;
     if(activeLib!=='전체'&&!b.lb.includes(activeLib))return false;
     if(!isArAll){if(b.ar<=0)return false;if(b.ar<arMinVal||b.ar>arMaxVal)return false}
     return true;
   });
-  if(currentSort==='ar-desc')filtered.sort((a,b)=>b.ar-a.ar);else if(currentSort==='ar-asc')filtered.sort((a,b)=>(a.ar||99)-(b.ar||99));else if(currentSort==='title')filtered.sort((a,b)=>a.t.localeCompare(b.t));else if(currentSort==='lexile-desc')filtered.sort((a,b)=>(b.lx||0)-(a.lx||0));else if(currentSort==='pts-desc')filtered.sort((a,b)=>(b.arPts||0)-(a.arPts||0));else if(currentSort==='wc-asc')filtered.sort((a,b)=>(a.wc||999999)-(b.wc||999999));
+  if(currentSort==='ar-desc')filtered.sort((a,b)=>b.ar-a.ar);else if(currentSort==='ar-asc')filtered.sort((a,b)=>(a.ar||99)-(b.ar||99));else if(currentSort==='title')filtered.sort((a,b)=>a.t.localeCompare(b.t));else if(currentSort==='lexile-desc')filtered.sort((a,b)=>lexileSortValue(b)-lexileSortValue(a));else if(currentSort==='pts-desc')filtered.sort((a,b)=>(b.arPts||0)-(a.arPts||0));else if(currentSort==='wc-asc')filtered.sort((a,b)=>(a.wc||999999)-(b.wc||999999));
   document.getElementById('filteredCount').textContent=filtered.length.toLocaleString();page=0;render();
 }
 
@@ -281,24 +292,31 @@ function render(){
     const retry=document.createElement('button');retry.className='chip';retry.textContent='AR·흥미 수준 조건을 풀고 미확인 책까지 검색';retry.onclick=expandArSearch;grid.firstChild.append(document.createElement('br'),retry);
   }document.getElementById('loadMore').style.display='none';return}
   for(let i=start;i<end;i++){const b=filtered[i],card=document.createElement('div');card.className='book-card'+(b.arE===true?' confirmed':'');card.onclick=()=>openModal(b);
-    let bc='none',bt='—';if(b.ar>0){bt='AR '+b.ar.toFixed(1);bc=b.ar<4?'low':b.ar<7?'mid':'high'}
+    let bc='none',bt='—';if(b.ar>0){bt=(b.arE===true?'AR ':b.arEvidence?.kind==='reference'?'AR 참조 ':'AR 추정 ')+b.ar.toFixed(1);bc=b.ar<4?'low':b.ar<7?'mid':'high'}
     const isbn=b.isbn||'',src=validLoanIsbn(isbn)?`https://covers.openlibrary.org/b/isbn/${isbn}-M.jpg`:'',isC=b.arE===true;
-    const fk=b.isbn||b.t,faved=favs.has(fk);
-    card.innerHTML=`<div class="book-cover">${src?`<img src="${src}" loading="lazy" onerror="this.replaceWith(document.createTextNode('📚'))">`:'<div class="placeholder">📚</div>'}<div class="ar-badge ${bc}">${bt}</div>${isC?'<div class="ar-check">✓</div>':''}<button class="fav-btn${faved?' faved':''}" data-favkey="${esc(fk)}">${faved?'★':'☆'}</button></div><div class="book-info"><div class="book-title">${esc(b.t)}</div><div class="book-author">${esc(b.a||'—')}</div><div class="book-tags"><span class="book-tag">${GENRE_KO[b.tp]||b.tp}</span>${b.lx>0?`<span class="book-tag lx">${esc(b.lxLabel||b.lx+'L')}</span>`:''}${isC&&b.il?`<span class="book-tag il">${b.il}</span>`:''}${isC&&b.arPts?`<span class="book-tag pts">${b.arPts}pts</span>`:''}</div></div>`;
+    const fk=b.isbn||b.t,faved=favs.has(fk),lxBadge=lexileBadge(b);
+    card.innerHTML=`<div class="book-cover">${src?`<img src="${src}" loading="lazy" onerror="this.replaceWith(document.createTextNode('📚'))">`:'<div class="placeholder">📚</div>'}<div class="ar-badge ${bc}">${bt}</div>${isC?'<div class="ar-check">✓</div>':''}<button class="fav-btn${faved?' faved':''}" data-favkey="${esc(fk)}">${faved?'★':'☆'}</button></div><div class="book-info"><div class="book-title">${esc(b.t)}</div><div class="book-author">${esc(b.a||'—')}</div><div class="book-tags"><span class="book-tag">${GENRE_KO[b.tp]||b.tp}</span>${lxBadge?`<span class="book-tag lx">${esc(lxBadge)}</span>`:''}${isC&&b.il?`<span class="book-tag il">${b.il}</span>`:''}${isC&&b.arPts?`<span class="book-tag pts">${b.arPts}pts</span>`:''}</div></div>`;
     card.querySelector('.fav-btn').addEventListener('click',function(e){toggleFav(b,e)});grid.appendChild(card)}
   document.getElementById('loadMore').style.display=end<filtered.length?'block':'none';
 }
 function loadMore(){page++;render()}
 
 function openModal(b){
-  const isbn=b.isbn||'',src=validLoanIsbn(isbn)?`https://covers.openlibrary.org/b/isbn/${isbn}-M.jpg`:'',lx=b.lx>0?(b.lxLabel||b.lx+'L'):'—',ar=b.ar>0?b.ar.toFixed(1):'—',isC=b.arE===true;
+  const isbn=b.isbn||'',src=validLoanIsbn(isbn)?`https://covers.openlibrary.org/b/isbn/${isbn}-M.jpg`:'',lx=b.lxLabel||(b.lx>0?b.lx+'L':'—'),ar=b.ar>0?b.ar.toFixed(1):'—',isC=b.arE===true;
   let lv='—';if(b.ar>0){lv=b.ar<2?'유아·초저':b.ar<4?'초중':b.ar<6?'초고':b.ar<8?'중학':'고급'}
   const fk=b.isbn||b.t,faved=favs.has(fk);
-  let h=`<div class="modal-cover">${src?`<img src="${src}" onerror="this.replaceWith(document.createTextNode('📚'))">`:'<div class="placeholder">📚</div>'}</div><div class="modal-title">${esc(b.t)}</div><div class="modal-author">${esc(b.a||'작자 미상')}</div><button class="modal-fav-btn${faved?' faved':''}" id="modalFavBtn" data-favkey="${esc(fk)}">${faved?'★ 즐겨찾기 해제':'☆ 즐겨찾기 추가'}</button><div class="modal-ar-status"><span class="ar-status-badge ${isC?'confirmed':'estimated'}">${isC?'✅ AR 확인 (기존 분류)':b.ar>0?'🔶 AI 추정값':'AR 자료 없음'}</span></div><div class="modal-stats"><div class="modal-stat"><div class="modal-stat-val">${ar}</div><div class="modal-stat-label">AR Level</div></div><div class="modal-stat"><div class="modal-stat-val">${lx}</div><div class="modal-stat-label">Lexile</div></div><div class="modal-stat"><div class="modal-stat-val">${lv}</div><div class="modal-stat-label">단계</div></div></div>`;
+  let h=`<div class="modal-cover">${src?`<img src="${src}" onerror="this.replaceWith(document.createTextNode('📚'))">`:'<div class="placeholder">📚</div>'}</div><div class="modal-title">${esc(b.t)}</div><div class="modal-author">${esc(b.a||'작자 미상')}</div><button class="modal-fav-btn${faved?' faved':''}" id="modalFavBtn" data-favkey="${esc(fk)}">${faved?'★ 즐겨찾기 해제':'☆ 즐겨찾기 추가'}</button><div class="modal-ar-status"><span class="ar-status-badge ${isC?'confirmed':'estimated'}">${b.arE===true&&!b.arEvidence?'✅ AR 확인 (기존 분류)':b.ar>0?'AR '+LEVEL_LABELS[readingLevelKind(b,'ar')]:'AR 자료 없음'}</span></div><div class="modal-stats"><div class="modal-stat"><div class="modal-stat-val">${ar}</div><div class="modal-stat-label">AR Level</div></div><div class="modal-stat"><div class="modal-stat-val">${esc(lx)}</div><div class="modal-stat-label">Lexile · ${b.lxLabel?LEVEL_LABELS[readingLevelKind(b,'lexile')]:b.lx>0?'기존 환산값':'미확인'}</div></div><div class="modal-stat"><div class="modal-stat-val">${lv}</div><div class="modal-stat-label">단계</div></div></div>`;
   if(isC){h+='<div class="modal-extra">';if(b.arPts)h+=`<div class="modal-stat"><div class="modal-stat-val">${b.arPts}</div><div class="modal-stat-label">AR Points</div></div>`;if(b.wc)h+=`<div class="modal-stat"><div class="modal-stat-val">${b.wc.toLocaleString()}</div><div class="modal-stat-label">Word Count</div></div>`;if(b.il)h+=`<div class="modal-stat"><div class="modal-stat-val">${IL_FULL[b.il]||b.il}</div><div class="modal-stat-label">Interest Level</div></div>`;if(b.qn)h+=`<div class="modal-stat"><div class="modal-stat-val">${b.qn}</div><div class="modal-stat-label">Quiz No.</div></div>`;h+='</div>'}
   h+=`<div class="modal-libs"><div class="modal-libs-title">📍 검색 목록의 소장 도서관</div>${b.lb.map(l=>`<span class="modal-lib-chip">${l.replace('서울특별시교육청','')}</span>`).join('')}</div>`;
   h+='<p class="modal-isbn">장서 대조 '+CATALOG.checked+' · 이전 소장 기록 포함</p>';
-  if(b.lxSource)h+=`<p class="modal-libs"><a href="${esc(b.lxSource)}" target="_blank" rel="noopener noreferrer">Lexile 출판사 출처 ↗</a></p>`;
+  for(const [metric, proof] of [['AR',b.arEvidence],['Lexile',b.lexileEvidence]]){
+    const source=readingSourceUrl(proof?.source);
+    if(!source)continue;
+    const label=proof.publisher?'Lexile 출판사 출처':metric+' 출처';
+    h+=`<p class="modal-libs"><a href="${esc(source)}" target="_blank" rel="noopener noreferrer">${label} ↗</a></p>`;
+    if(proof.checked)h+=`<p class="modal-isbn">${metric} 확인일 ${esc(proof.checked)}</p>`;
+    if(proof.modelVersion&&Array.isArray(proof.range))h+=`<p class="modal-isbn">${metric} 추정 범위 ${esc(proof.range.join('–'))} · ${esc(proof.modelVersion)}</p>`;
+  }
   if(b.lb.includes(CATALOG.dongbingo))h+=`<p class="modal-libs">동빙고 대출 상태는 구립 자료검색에서 확인할 수 있습니다. <a id="municipalBookLink" href="${CATALOG.municipalSearch}" target="_blank" rel="noopener">구립 자료검색 열기 ↗</a></p>`;
   h+='<p class="modal-isbn">실시간 조회 범위 · 정보나루 참여 기관 (검색 목록 밖 기관 포함)</p>';
   if(validLoanIsbn(isbn))h+=`<div id="loanArea"><button class="modal-loan-btn" onclick="checkLoan('${isbn}')">📖 대출 가능 여부 확인하기</button></div>`;
@@ -317,7 +335,7 @@ function showHelp(){
   document.getElementById('guideModal').classList.add('show');document.body.style.overflow='hidden';
 }
 function closeGuide(e){if(e.target===document.getElementById('guideModal')){document.getElementById('guideModal').classList.remove('show');document.body.style.overflow=''}}
-function resetToHome(){if(favOnly){favOnly=false;updateFavBadge();document.getElementById('favToolbar').classList.remove('show')}searchQuery='';document.getElementById('searchInput').value='';document.getElementById('searchClear').style.display='none';activeArStatus='✅ AR 확인';activeIL='전체';activeGenre='전체';activeLib='전체';arMinVal=0;arMaxVal=arLimit;document.getElementById('arMin').value=0;document.getElementById('arMax').value=arLimit;document.getElementById('arDisplay').textContent='전체';currentSort='ar-desc';document.getElementById('sortBtn').textContent='AR 높은순 ↓';document.querySelectorAll('.chip').forEach(c=>c.classList.remove('active','active-gold'));document.querySelectorAll('.ar-preset').forEach(p=>p.classList.remove('active'));document.querySelectorAll('.ar-preset')[0].classList.add('active');document.getElementById('arStatusBar').innerHTML='';document.getElementById('ilBar').innerHTML='';document.getElementById('genreBar').innerHTML='';document.getElementById('libBar').innerHTML='';buildArStatusBar();buildILBar();buildGenreBar();buildLibBar();apply();window.scrollTo({top:0,behavior:'smooth'})}
+function resetToHome(){document.getElementById('lexileStatus').value='all';document.getElementById('lexileRange').checked=false;if(favOnly){favOnly=false;updateFavBadge();document.getElementById('favToolbar').classList.remove('show')}searchQuery='';document.getElementById('searchInput').value='';document.getElementById('searchClear').style.display='none';activeArStatus='✅ AR 확인';activeIL='전체';activeGenre='전체';activeLib='전체';arMinVal=0;arMaxVal=arLimit;document.getElementById('arMin').value=0;document.getElementById('arMax').value=arLimit;document.getElementById('arDisplay').textContent='전체';currentSort='ar-desc';document.getElementById('sortBtn').textContent='AR 높은순 ↓';document.querySelectorAll('.chip').forEach(c=>c.classList.remove('active','active-gold'));document.querySelectorAll('.ar-preset').forEach(p=>p.classList.remove('active'));document.querySelectorAll('.ar-preset')[0].classList.add('active');document.getElementById('arStatusBar').innerHTML='';document.getElementById('ilBar').innerHTML='';document.getElementById('genreBar').innerHTML='';document.getElementById('libBar').innerHTML='';buildArStatusBar();buildILBar();buildGenreBar();buildLibBar();apply();window.scrollTo({top:0,behavior:'smooth'})}
 function toggleTheme(){const d=document.documentElement.getAttribute('data-theme')==='dark';document.documentElement.setAttribute('data-theme',d?'':'dark');localStorage.setItem('theme',d?'light':'dark')}
 if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark');
 function esc(s){const d=document.createElement('div');d.textContent=s;return d.innerHTML}

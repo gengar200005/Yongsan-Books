@@ -4,6 +4,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 from pathlib import Path, PurePosixPath
 from naru_sources import discover
+from ar_incremental import monthly_review
 from run_incremental import build
 from collect_dongbingo import main as collect
 from collect_municipal_marc import collect as collect_marc
@@ -85,6 +86,9 @@ def run(work,checkpoints=(),marc_limit=250):
  dest=ROOT/'updates/runs'/day;dest.mkdir(parents=True,exist_ok=True)
  for name in ('addition-evidence.json','holdings-patch.json','validation-report.json','priority-decisions.csv','integrity-report.json','holdings-status-summary.json','ar-lexile-queue.json','ar-lexile-summary.json','source-manifest.json','holdings-status.csv.gz'):
   shutil.copyfile(out/name,dest/name)
+ summary['reading_levels'] = monthly_review(
+  out/'books.json', out/'holdings-patch.json', ROOT/'reading-levels.json', dest,
+ )
  shutil.copyfile(work/'naru/discovery.json',dest/'discovery.json')
  shutil.copyfile(work/'dongbingo/checkpoint.json',dest/'dongbingo-checkpoint.json')
  shutil.copyfile(marc/'summary.json',dest/'municipal-marc-summary.json')
@@ -100,7 +104,7 @@ def run(work,checkpoints=(),marc_limit=250):
  if latest.exists():shutil.copyfile(latest,ROOT/'automation/latest-source-manifest.json')
  dong_notice=('동빙고가 정보나루 참여 목록에서 발견됐습니다. 공식 API 기관 코드와 소장 및 대출 응답을 검증한 뒤 Worker 연동을 검토합니다.\n\n'
   if result['dongbingo_in_participation_list'] else '')
- (work/'SUMMARY.md').write_text('# 월간 공식 장서 검토\n\n'+dong_notice+json.dumps(summary,ensure_ascii=False,indent=2)+'\n\n신규 읽기 수준은 확인 대기 목록에 있습니다. 동빙고 소장 검토 범위는 최근 3개월 구립 검색입니다.\n',encoding='utf-8')
+ (work/'SUMMARY.md').write_text('# 월간 공식 장서 검토\n\n'+dong_notice+json.dumps(summary,ensure_ascii=False,indent=2)+'\n\n신규 ISBN은 읽기 수준 캐시와 대조했습니다. 미확인 값은 reading-level-review.json에 남겼습니다. 동빙고 소장 검토 범위는 최근 3개월 구립 검색입니다.\n',encoding='utf-8')
  (work/'run.json').write_text(json.dumps({'day':day,'report_path':str(dest.relative_to(ROOT)),**summary},ensure_ascii=False,indent=2)+'\n')
  return summary
 if __name__=='__main__':
