@@ -1,5 +1,5 @@
 """Catalog regression at desktop and mobile widths, with isolated loan transport tests."""
-import argparse,json,os,shutil
+import argparse,json,re
 from pathlib import Path
 from urllib.parse import urlsplit,urljoin
 from playwright.sync_api import sync_playwright,expect
@@ -45,6 +45,11 @@ def check(browser,url,width,books):
  page.locator('#libBar button').filter(has_text='동빙고 어린이 영어도서관').click()
  expect(cards).to_have_count(1);cards.click()
  expect(page.locator('#bookModal')).to_contain_text('구립 자료검색')
+ if any(b['isbn']=='9780007161942' for b in dong):
+  page.locator('.modal-close-btn').first.click()
+  search.fill('9780007161942')
+  expect(cards).to_have_count(1);cards.click()
+  expect(page.locator('#municipalBookLink')).to_have_attribute('href',re.compile(r'searchDetailView\.do\?.*recKey=114529425.*bookKey=114529427'))
  if not sample.get('ar'):expect(page.locator('#bookModal')).to_contain_text('AR 자료 없음')
  if any(b['isbn']=='9781442467385' for b in books):
   page.locator('.modal-close-btn').first.click()

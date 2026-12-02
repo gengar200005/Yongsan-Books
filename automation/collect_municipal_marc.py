@@ -150,9 +150,10 @@ def evaluate(record, target, source_url, digest):
     }
 
 
-def collect(holdings_path, books_path, output, limit=None, workers=2, offline=False):
+def collect(holdings_path, books_path, output, limit=None, workers=2, offline=False, include_unlinked=False):
     books = json.loads(books_path.read_bytes())
-    catalog = {marc.canonical_isbn(book["isbn"]) for book in books}
+    catalog = {marc.canonical_isbn(book["isbn"]) for book in books
+               if not include_unlinked or INSTITUTION in book['lb']}
     targets = {}
     for row in json.loads(holdings_path.read_bytes()):
         isbn = marc.canonical_isbn(row["isbn_raw"])
@@ -161,14 +162,16 @@ def collect(holdings_path, books_path, output, limit=None, workers=2, offline=Fa
         if re.fullmatch(r"\d+", row.get("recKey", "")):
             targets.setdefault(isbn, dict(row, isbn=isbn))
     queue = list(targets.values())
-    if limit is not None:
-        queue = queue[:limit]
     raw = output / "raw"
     raw.mkdir(parents=True, exist_ok=True)
     old_manifest = output / "manifest.json"
     old = {}
     if old_manifest.exists():
         old = {item["key"]: item["sha256"] for item in json.loads(old_manifest.read_bytes())}
+    if limit is not None:
+        cached = [target for target in queue if (raw / (target['recKey'] + '.xml.gz')).exists()]
+        fresh = [target for target in queue if not (raw / (target['recKey'] + '.xml.gz')).exists()]
+        queue = cached + fresh[:limit]
     stop = Event()
     worker = local()
     clients, results, failures = [], [], []
@@ -215,6 +218,7 @@ def collect(holdings_path, books_path, output, limit=None, workers=2, offline=Fa
         proofs = [item["proof"] for item in results]
         summary = {
             "candidates": len(targets), "requested": len(queue), "processed": len(results),
+            "deferred_by_batch_limit": len(targets) - len(queue),
             "decision_counts": dict(Counter(f"{p['status']}:{p['language']}" for p in proofs)),
             "complete_requested_batch": len(results) == len(queue),
             "failures": failures,
