@@ -96,6 +96,7 @@ class OfficialClient:
 def discover(registry,previous,output,download=False):
  output.mkdir(parents=True,exist_ok=True);c=OfficialClient();participants=c.listing('/libDataL');available=c.listing('/openDataL')
  known={name_key(x['name']):x for x in registry['institutions']}
+ watched=name_key(registry.get('dongbingo',{}).get('name',''))
  old={x['library_code']:x for x in previous['files']}
  listings=[];unknown=[]
  for entry in available:
@@ -106,21 +107,29 @@ def discover(registry,previous,output,download=False):
   latest=parse_downloads(raw,entry['name'])[0]
   listings.append({**latest,'library_name':inst['name'],'library_code':inst['data4library_code'],'web_detail_id':entry['web_detail_id'],'source_page':BASE+'/openDataV?libcode='+entry['web_detail_id']})
  missing=sorted(set(old)-{x['library_code'] for x in listings})
- changed=[x['library_code'] for x in listings if x['source_url']!=old[x['library_code']]['source_url']]
- report={'observed_at':datetime.now(timezone.utc).isoformat(),'participants':participants,'available':available,'latest':listings,'new_institutions_needing_code_review':unknown,'missing_known_institutions':missing,'changed_source_codes':changed,'dongbingo_in_participation_list':any('동빙고' in x['name'] for x in participants),'downloaded_files':0,'complete':not missing and not unknown}
+ changed={x['library_code'] for x in listings if x['library_code'] not in old or x['source_url']!=old[x['library_code']]['source_url']}
+ unexpected=[entry for entry in unknown if name_key(entry['name'])!=watched]
+ report={'observed_at':datetime.now(timezone.utc).isoformat(),'participants':participants,'available':available,'latest':listings,'new_institutions_needing_code_review':unknown,'missing_known_institutions':missing,'changed_source_codes':sorted(changed),'dongbingo_in_participation_list':any(name_key(x['name'])==watched for x in participants),'downloaded_files':0,'complete':not missing and not unexpected}
  (output/'discovery.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
  if download and changed and report['complete']:
   source=output/'sources';source.mkdir(exist_ok=True)
   files=[]
   for spec in listings:
+   if spec['library_code'] not in changed:continue
    path=source/f"{spec['library_code']}_{spec['data_month']}.csv"
    facts=c.download(spec['source_url'],path)
    # Large source shrinkage is a review gate, never an instruction to delete books.
-   if facts['row_count_excluding_header']<old[spec['library_code']]['row_count_excluding_header']*.8:
+   prior=old.get(spec['library_code'])
+   if prior and facts['row_count_excluding_header']<prior['row_count_excluding_header']*.8:
     raise ValueError('Source shrank by more than 20%; review scope before reconciliation')
    files.append({**spec,**facts,'archive_path':'sources/'+path.name})
   manifest={'source':'도서관 정보나루 공개 장서 대출목록','file_count':len(files),'total_rows_excluding_headers':sum(x['row_count_excluding_header'] for x in files),'files':files}
   (output/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
+  current={**old,**{item['library_code']:item for item in files}}
+  manifest['files']=[current[code] for code in sorted(current)]
+  manifest['file_count']=len(current)
+  manifest['total_rows_excluding_headers']=sum(item['row_count_excluding_header'] for item in current.values())
+  (output/'latest-source-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
   report['downloaded_files']=len(files);(output/'discovery.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
  return report
 if __name__=='__main__':

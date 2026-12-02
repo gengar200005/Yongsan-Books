@@ -34,7 +34,15 @@ jobs:
         run: |
           site='https://gengar200005.github.io/Yongsan-Books/'
           for attempt in {1..40}; do
-            if curl -fsS "${site}books.json?release=$GITHUB_SHA&attempt=$attempt" -o /tmp/published-books.json && cmp -s books.json /tmp/published-books.json; then
+            match=true
+            for file in books.json catalog.js index.html municipal-links.json reading-levels.json; do
+              test -f "$file" || continue
+              if ! curl -fsS "${site}$file?release=$GITHUB_SHA&attempt=$attempt" -o "/tmp/published-$file" || ! cmp -s "$file" "/tmp/published-$file"; then
+                match=false
+                break
+              fi
+            done
+            if "$match"; then
               python automation/catalog_browser.py "$site" --books books.json
               exit
             fi

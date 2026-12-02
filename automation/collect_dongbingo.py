@@ -96,15 +96,20 @@ def main(argv=None):
    if not fp.exists():fp.write_bytes(gzip.compress(data,mtime=0))
    for row in rows:row.update(source_url=url,observed_on=started)
    allrows+=rows;state['pages'][str(page)]={'url':url,'rows':len(rows),'sha256':digest};state['last_completed_page']=page;state.pop('stop',None)
-   write_json(a.output/'holdings.json',allrows);write_json(cp,state)
-   if page%10==0 or page==1:print(json.dumps({'page':page,'rows':len(allrows)},ensure_ascii=False),flush=True)
+   if page%10==0 or page==1:
+    write_json(cp,state)
+    print(json.dumps({'page':page,'rows':len(allrows)},ensure_ascii=False),flush=True)
    page+=1
   regs=[x['registration_number'] for x in allrows]
   state.update(observed_rows=len(allrows),unique_registration_numbers=len(set(regs)),duplicate_registration_numbers=len(regs)-len(set(regs)))
   state['complete_window']=len(allrows)==state['expected_total'] and len(set(regs))==len(regs)
+  write_json(a.output/'holdings.json',allrows)
   write_json(cp,state);print(json.dumps({k:v for k,v in state.items() if k!='pages'}),flush=True)
  except Exception as e:
-  state['stop']={'page':page,'error':type(e).__name__,'message':str(e)[:150] if isinstance(e,ValueError) else 'network/request failure (URLs omitted)','time':datetime.now(timezone.utc).isoformat()};write_json(cp,state);raise
+  state['stop']={'page':page,'error':type(e).__name__,'message':str(e)[:150] if isinstance(e,ValueError) else 'network/request failure (URLs omitted)','time':datetime.now(timezone.utc).isoformat()}
+  write_json(a.output/'holdings.json',allrows)
+  write_json(cp,state)
+  raise
  finally:
   if client:client.close()
 if __name__=='__main__':main()

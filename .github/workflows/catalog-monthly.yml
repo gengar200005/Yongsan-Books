@@ -4,6 +4,11 @@ on:
     # 07:17 KST on the 2nd and 5th, after monthly source publication.
     - cron: '17 22 1,4 * *'
   workflow_dispatch:
+    inputs:
+      marc_limit:
+        description: 'Maximum new MARC requests (0 replays the existing cache)'
+        type: number
+        default: 250
 permissions:
   contents: write
   pull-requests: write
@@ -24,9 +29,30 @@ jobs:
       - run: python -m pip install beautifulsoup4==4.14.3 httpx==0.28.1 playwright==1.55.0
       - run: python -m unittest discover -s automation/tests -v
       - run: python -m unittest discover -s updates/2026-12-completeness -p 'test_*.py' -v
+      - name: Restore the last verified source checkpoint
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          dir="$RUNNER_TEMP/catalog-resume"
+          mkdir -p "$dir"
+          record=updates/runs/2026-12-02-dongbingo-recovery/source-archive.json
+          curl -fLsS --retry 2 "$(jq -r .url "$record")" -o "$dir/initial.zip"
+          printf '%s  %s\n' "$(jq -r .sha256 "$record")" "$dir/initial.zip" | sha256sum --check
+          tag=$(gh release list --limit 30 --json tagName --jq '[.[].tagName | select(startswith("catalog-sources-"))][0] // empty')
+          if test -n "$tag"; then
+            gh release download "$tag" --pattern 'sources.zip*' --dir "$dir"
+            (cd "$dir" && sha256sum --check sources.zip.sha256)
+          fi
       - name: Collect official snapshots and prepare additive proposal
         id: prepare
-        run: python automation/monthly.py --work "$RUNNER_TEMP/catalog-monthly"
+        env:
+          MARC_LIMIT: ${{ inputs.marc_limit == 0 && github.event_name == 'workflow_dispatch' && '0' || inputs.marc_limit || '250' }}
+        run: |
+          dir="$RUNNER_TEMP/catalog-resume"
+          checkpoints=(--resume-zip "$dir/initial.zip")
+          if test -f "$dir/sources.zip"; then checkpoints+=(--resume-zip "$dir/sources.zip"); fi
+          python automation/monthly.py --work "$RUNNER_TEMP/catalog-monthly" "${checkpoints[@]}" --marc-limit "$MARC_LIMIT"
+          python automation/verify_repository.py
       - name: Verify proposed user interactions
         if: steps.prepare.outcome == 'success'
         run: |
@@ -62,8 +88,22 @@ jobs:
           git switch -c "$branch"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add books.json updates/runs automation/latest-source-manifest.json
+          git add books.json municipal-links.json catalog.js index.html updates/runs automation/latest-source-manifest.json
           git diff --cached --quiet && exit 0
           git commit -m 'Prepare verified monthly catalog additions for review'
           git push origin "$branch"
-          gh pr create --base main --head "$branch" --draft --title '월간 공식 장서 갱신 검토' --body-file "$RUNNER_TEMP/catalog-monthly/SUMMARY.md"
+          if ! gh pr create --base main --head "$branch" --draft --title '월간 공식 장서 갱신 검토' --body-file "$RUNNER_TEMP/catalog-monthly/SUMMARY.md"; then
+            echo "검증 결과가 브랜치 $branch 에 보존됐습니다." >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+      - name: Report source and review failures
+        if: always()
+        run: |
+          report="$RUNNER_TEMP/catalog-monthly/naru/discovery.json"
+          if test -f "$report" && jq -e '.dongbingo_in_participation_list' "$report" >/dev/null; then
+            echo '::warning::Dongbingo is in the public participation list. Verify its API code and availability before Worker integration.'
+            echo '동빙고 정보나루 참여 기관 등록 검증이 필요합니다.' >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if test '${{ job.status }}' = failure; then
+            echo '::error::Catalog review failed. Inspect the failing step and retry to resume from the saved checkpoint.'
+          fi

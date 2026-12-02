@@ -1,10 +1,34 @@
 // Coverage dates refer to saved holdings. Loan responses are displayed separately.
 const CATALOG = {
-  release: '2026-12-dongbingo-marc',
+  release: '2026-12-dongbingo-detail',
   checked: '2026-12-02',
   dongbingo: '동빙고 어린이 영어도서관',
   municipalSearch: 'https://www.yslibrary.or.kr/small/menu/10178/program/30075/searchSimple.do',
 };
+
+let municipalLinks;
+
+async function openMunicipalDetails(link, isbn) {
+  try {
+    municipalLinks ??= fetch('./municipal-links.json?v=' + CATALOG.release, {
+      signal: AbortSignal.timeout(3500),
+    }).then(response => {
+      if (!response.ok) throw new Error();
+      return response.json();
+    });
+    const keys = (await municipalLinks)?.[isbn];
+    if (!Array.isArray(keys) || keys.length !== 2 || !keys.every(key => /^[0-9]{1,16}$/.test(key))) return;
+    const url = new URL('searchDetailView.do', CATALOG.municipalSearch);
+    url.search = new URLSearchParams({
+      searchType: 'SIMPLE', searchCategory: 'ALL', searchKey: 'TITLE', searchLibraryArr: 'YT',
+      recKey: keys[0], bookKey: keys[1], publishFormCode: 'BO',
+    });
+    link.href = url.href;
+    link.textContent = '구립 자료검색에서 이 책 대출 상태 확인 ↗';
+  } catch {
+    municipalLinks = undefined;
+  }
+}
 
 function validLoanIsbn(isbn) {
   if (!/^97[89]\d{10}$/.test(isbn)) return false;

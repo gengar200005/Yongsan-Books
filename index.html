@@ -16,7 +16,7 @@
 <script src="https://www.gstatic.com/firebasejs/10.14.0/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.0/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.0/firebase-firestore-compat.js"></script>
-<script src="./catalog.js?v=20261202-marc"></script>
+<script src="./catalog.js?v=20261202-detail"></script>
 <style>
 .catalog-note{margin:8px 16px 0;text-align:center;font-size:.75rem;color:var(--text2)}
 .ar-range-wrap,.ar-range-wrap input[type="range"]{min-width:0}
@@ -299,13 +299,16 @@ function openModal(b){
   h+=`<div class="modal-libs"><div class="modal-libs-title">📍 검색 목록의 소장 도서관</div>${b.lb.map(l=>`<span class="modal-lib-chip">${l.replace('서울특별시교육청','')}</span>`).join('')}</div>`;
   h+='<p class="modal-isbn">장서 대조 '+CATALOG.checked+' · 이전 소장 기록 포함</p>';
   if(b.lxSource)h+=`<p class="modal-libs"><a href="${esc(b.lxSource)}" target="_blank" rel="noopener noreferrer">Lexile 출판사 출처 ↗</a></p>`;
-  if(b.lb.includes(CATALOG.dongbingo))h+=`<p class="modal-libs">동빙고는 부분 수록이며 정보나루 대출 조회를 지원하지 않습니다. <a href="${CATALOG.municipalSearch}" target="_blank" rel="noopener">구립 자료검색에서 ISBN으로 확인 ↗</a></p>`;
+  if(b.lb.includes(CATALOG.dongbingo))h+=`<p class="modal-libs">동빙고 대출 상태는 구립 자료검색에서 확인할 수 있습니다. <a id="municipalBookLink" href="${CATALOG.municipalSearch}" target="_blank" rel="noopener">구립 자료검색 열기 ↗</a></p>`;
   h+='<p class="modal-isbn">실시간 조회 범위 · 정보나루 참여 기관 (검색 목록 밖 기관 포함)</p>';
   if(validLoanIsbn(isbn))h+=`<div id="loanArea"><button class="modal-loan-btn" onclick="checkLoan('${isbn}')">📖 대출 가능 여부 확인하기</button></div>`;
   else h+='<p class="modal-isbn">유효한 ISBN-13이 없어 대출 조회를 지원하지 않습니다.</p>';
   h+=`<div class="modal-isbn">${isbn?'ISBN: '+isbn:''}</div>`;
   if(isC&&b.qn)h+=`<a class="modal-ar-link" href="https://www.arbookfind.com/bookdetail.aspx?q=${b.qn}&l=EN" target="_blank" rel="noopener">🔗 AR BookFinder에서 보기</a>`;
-  document.getElementById('modalBody').innerHTML=h;document.getElementById('modalFavBtn').addEventListener('click',function(){toggleFav(b)});document.getElementById('bookModal').classList.add('show');document.body.style.overflow='hidden';
+  document.getElementById('modalBody').innerHTML=h;
+  const municipalLink=document.getElementById('municipalBookLink');
+  if(municipalLink&&validLoanIsbn(isbn))openMunicipalDetails(municipalLink,isbn);
+  document.getElementById('modalFavBtn').addEventListener('click',function(){toggleFav(b)});document.getElementById('bookModal').classList.add('show');document.body.style.overflow='hidden';
 }
 function closeModal(e){if(e.target===document.getElementById('bookModal')){document.getElementById('bookModal').classList.remove('show');document.body.style.overflow=''}}
 function showHelp(){
