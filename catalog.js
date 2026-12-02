@@ -1,6 +1,6 @@
 // Coverage dates refer to saved holdings. Loan responses are displayed separately.
 const CATALOG = {
-  release: '2026-12-02-reading-levels',
+  release: '2026-12-02-ar-evidence',
   checked: '2026-12-02',
   dongbingo: '동빙고 어린이 영어도서관',
   municipalSearch: 'https://www.yslibrary.or.kr/small/menu/10178/program/30075/searchSimple.do',
@@ -162,6 +162,13 @@ function readingLevelIsbn(raw) {
   return prefix + ((10 - sum % 10) % 10);
 }
 
+function documentedArModel(proof) {
+  return readingSourceUrl(proof.validation)
+    && typeof proof.method === 'string' && proof.method.trim()
+    && Array.isArray(proof.inputs) && proof.inputs.length > 0
+    && proof.inputs.every(input => typeof input === 'string' && input.trim());
+}
+
 async function loadReadingLevels(books) {
   let levels;
   try {
@@ -180,7 +187,7 @@ async function loadReadingLevels(books) {
       const ar = entry.arEvidence;
       if (ar && ['official', 'reference', 'model'].includes(ar.kind)
           && readingSourceUrl(ar.source) && Number.isFinite(ar.value) && ar.value > 0
-          && (ar.kind !== 'model' || !(book.ar > 0))) {
+          && (ar.kind !== 'model' || documentedArModel(ar))) {
         book.ar = ar.value;
         book.arE = ar.kind === 'official';
         book.arEvidence = ar;
