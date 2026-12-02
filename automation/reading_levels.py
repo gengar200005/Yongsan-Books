@@ -49,6 +49,15 @@ def legacy_lexile(book):
     return "legacy_estimate" if book.get("lx", 0) > 0 else "missing"
 
 
+def documented_ar_model(proof):
+    """Require a validation report and the inputs actually used for this prediction."""
+    inputs = proof.get("inputs")
+    method = proof.get("method")
+    return (https(proof.get("validation")) and isinstance(method, str) and bool(method.strip())
+            and isinstance(inputs, list) and bool(inputs)
+            and all(isinstance(value, str) and value.strip() for value in inputs))
+
+
 def state(book, overlay, metric):
     if metric == "ar" and book.get("arE") is True:
         return "official"
@@ -57,8 +66,8 @@ def state(book, overlay, metric):
     legacy = legacy_lexile(book) if metric == "lexile" else (
         "legacy_estimate" if book.get("ar", 0) > 0 else "missing"
     )
-    # A new estimate fills an empty slot. An existing estimate is preserved.
-    if proof and (proof["kind"] != "model" or legacy == "missing"):
+    if proof and (proof["kind"] != "model"
+                  or (documented_ar_model(proof) if metric == "ar" else legacy == "missing")):
         return proof["kind"]
     return legacy
 
@@ -111,6 +120,8 @@ def validate_overlay(overlay, previous):
                         or not proof.get("modelVersion") or not number(proof.get("confidence"))
                         or not 0 < proof["confidence"] <= 1):
                     raise ValueError(f"Invalid model interval, version or confidence: {isbn}")
+                if metric == "ar" and not documented_ar_model(proof):
+                    raise ValueError(f"AR model needs a validation report, method and inputs: {isbn}")
 
 
 def coverage(books, overlay):

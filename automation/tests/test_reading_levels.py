@@ -25,15 +25,29 @@ def book(isbn, ar=0, arE=False, lx=0):
 
 
 class ReadingLevelTest(unittest.TestCase):
-    def test_exact_confirmation_precedes_conversion_and_model_keeps_estimate(self):
+    def test_documented_ar_model_precedes_legacy_and_preserves_source_values(self):
         target = book(FIRST, ar=2.3, lx=390)
-        model = proof(FIRST, 'model', 2.4, range=[1.5, 3.4], modelVersion='example', confidence=.9)
+        model = proof(FIRST, 'model', 2.4, range=[1.5, 3.4], modelVersion='example', confidence=.9,
+                      validation='https://example.org/test-report', method='Calibration',
+                      inputs=['legacy_ar'])
         levels = {FIRST: {'arEvidence': model, 'lexileEvidence': proof(FIRST)}}
         validate_overlay(levels, {})
-        self.assertEqual(state(target, levels, 'ar'), 'legacy_estimate')
+        self.assertEqual(state(target, levels, 'ar'), 'model')
+        self.assertEqual(target['ar'], 2.3)
         self.assertEqual(state(target, levels, 'lexile'), 'official')
         self.assertEqual(state(book(FIRST), levels, 'ar'), 'model')
         self.assertEqual(state(book(FIRST, ar=3.2, arE=True), levels, 'ar'), 'official')
+        for field in ('validation', 'method', 'inputs'):
+            undocumented = {FIRST: {'arEvidence': {k: v for k, v in model.items() if k != field}}}
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                self.assertEqual(state(target, undocumented, 'ar'), 'legacy_estimate')
+                validate_overlay(undocumented, {})
+
+    def test_lexile_model_does_not_replace_legacy_conversion(self):
+        model = proof(FIRST, 'model', '400L', range=['300L', '500L'], modelVersion='example', confidence=.9)
+        levels = {FIRST: {'lexileEvidence': model}}
+        validate_overlay(levels, {})
+        self.assertEqual(state(book(FIRST, lx=390), levels, 'lexile'), 'legacy_estimate')
 
     def test_reference_requires_distinct_exact_official_source_and_matching_score(self):
         origin = {'lexileEvidence': proof(FIRST, value='BR50L')}
