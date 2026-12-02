@@ -1,6 +1,6 @@
 // Coverage dates refer to saved holdings. Loan responses are displayed separately.
 const CATALOG = {
-  release: '2026-12-r3',
+  release: '2026-12-r4',
   checked: '2026-12-02',
   dongbingo: '동빙고 어린이 영어도서관',
   municipalSearch: 'https://www.yslibrary.or.kr/small/menu/10178/program/30075/searchSimple.do',

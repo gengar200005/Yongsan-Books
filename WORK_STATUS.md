@@ -33,3 +33,5 @@ python -B updates/2026-12/rebuild.py --source-zip /path/to/Yongsan_Books_Update_
 - 전체 재수집과 MARC 판정은 [GitHub Actions 실행](https://github.com/gengar200005/Yongsan-Books/actions/runs/46788682976)을 확인한다. 작업 중간과 최종 ZIP은 GitHub Releases를 통해 보존한다. 최종 작업 브랜치는 실행 번호가 붙은 `work/dongbingo-result-46788682976`이다.
 - 원본 대조는 `python automation/verify_rebuild.py --source-zip <11월 원본 ZIP> --municipal-zip <구립 원본 ZIP>`으로 재현한다. 소장 연결과 기존 AR·Lexile 보존은 `python automation/verify_repository.py`로 검증한다.
 - [월간 검토 워크플로](.github/workflows/catalog-monthly.yml)는 매월 2일과 5일 오전 7시 17분 한국시간에 정보나루 새 자료를 조회한다. 구립 신착 수집과 MARC 증분 확인을 거쳐 검토용 초안 PR을 만들고, 확인한 원본과 수집 체크포인트를 GitHub Releases에 보존한다. GitHub Actions에 PR 생성 권한이 필요하다.
+
+- 전체 검색 창 수집 실행이 성공하면 [후속 검토 워크플로](.github/workflows/catalog-recovery-review.yml)가 현재 main에 대한 추가분만 판정하고 검증한 뒤 초안 PR을 연다. 기존 소장 보존과 도서관별 출처 보고서를 포함한다.

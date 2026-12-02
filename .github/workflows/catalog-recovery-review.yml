@@ -1,0 +1,65 @@
+name: Review the recovered Dongbingo additions
+on:
+  workflow_run:
+    workflows: [Recover the Dongbingo catalog proposal]
+    branches: [work/recover-dongbingo-20261202]
+    types: [completed]
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  stage-remaining:
+    if: >-
+      github.event.workflow_run.id == 46788682976 &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_sha == '7f0fcde63bbac08a0ded8904cc8235ff1403cf80' &&
+      github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install playwright==1.55.0
+      - name: Compare verified additions with the current live catalog
+        run: |
+          upstream="work/dongbingo-result-46788682976"
+          folder="$RUNNER_TEMP/dongbingo-candidate"
+          mkdir -p "$folder"
+          git fetch origin "$upstream"
+          git merge-base --is-ancestor 7f0fcde63bbac08a0ded8904cc8235ff1403cf80 FETCH_HEAD
+          git show FETCH_HEAD:books.json > "$folder/books.json"
+          for name in addition-evidence.json municipal-marc-summary.json municipal-checkpoint.json source-archive.json validation-report.json; do
+            git show "FETCH_HEAD:updates/2026-12-completeness/$name" > "$folder/$name"
+          done
+          python automation/stage_recovery.py --current books.json --candidate "$folder/books.json" --source-report "$folder" --output updates/runs/2026-12-02-dongbingo-recovery
+          python automation/verify_repository.py
+          python - <<'PYCODE'
+          from pathlib import Path
+          import re
+          index = Path("index.html")
+          index.write_text(re.sub(r"catalog\.js\?v=[^"]+", "catalog.js?v=20261202-full", index.read_text()))
+          script = Path("catalog.js")
+          script.write_text(re.sub(r"release: '[^']+'", "release: '2026-12-dongbingo-window'", script.read_text(), count=1))
+          PYCODE
+      - name: Verify browser behavior on the candidate
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 > /tmp/catalog-http.log 2>&1 &
+          curl -fsS --retry 8 --retry-connrefused http://127.0.0.1:8765/ -o /dev/null
+          python automation/catalog_browser.py http://127.0.0.1:8765/ --books books.json
+      - name: Open the verified follow-up for review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch="automation/dongbingo-complete-window-46788682976"
+          git switch -c "$branch"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add books.json index.html catalog.js updates/runs/2026-12-02-dongbingo-recovery
+          git commit -m 'Stage verified additions from the complete Dongbingo search window'
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" --draft --title '동빙고 신착 검색 전체 범위 검증분 추가' --body '공식 구립 신착 검색과 판본 근거를 대조한 소장 추가분입니다. 기존 운영 데이터와 AR 확인값을 보존했으며 브라우저 검증을 통과했습니다. 실제 도서관 전체 장서의 수집 범위는 별도 확인이 필요합니다. 기관별 수치는 변경된 보고서를 참조하세요.'
