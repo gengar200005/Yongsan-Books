@@ -2,6 +2,19 @@ import unittest
 import reconcile_incremental as mod
 
 class IdentityTests(unittest.TestCase):
+    def test_monthly_dongbingo_needs_verified_marc_for_new_holding(self):
+        mod.install(monthly=True)
+        institution = '동빙고 어린이 영어도서관'
+        row = dict(title='Taking sides', author='Nancy Harris', publisher='Rourke', volume='', flag='', code='municipal:YT')
+        book = dict(t='Taking sides', a='Nancy Harris', lb=['용암어린이영어도서관'])
+        self.assertEqual(mod.legacy.classify([row], [book], [], [], institution)[:2],
+                         ('held', 'municipal_marc_required_in_incremental_scope'))
+        proof = dict(title=row['title'], author=row['author'], publisher=row['publisher'],
+                     language='eng', catalog_title=row['title'], institution=institution,
+                     status='verified', source_url='https://www.yslibrary.or.kr/small/search/marcViewPop.do?recKey=123')
+        self.assertEqual(mod.legacy.classify([row], [book], [proof], [], institution)[0], 'added_existing')
+        mod.install()
+
     def test_observed_series_annotation(self):
         for a,b in [('Biscuit Visits the Big City [I can read!]','Biscuit Visits the Big City =  '),('We Just Moved [Scholastic Reader Level 2]','We just moved!'),('Caterpillars and butterflies [Usborne Beginners]','Caterpillars and butterflies')]:
             self.assertTrue(mod.title_matches(a,b),(a,b))

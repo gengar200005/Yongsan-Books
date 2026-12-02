@@ -19,9 +19,14 @@ def archive(work):
      if file.is_file():z.write(file,file.relative_to(work))
  return path
 
+def capture_metadata(checkpoint):
+ with zipfile.ZipFile(checkpoint) as sources:
+  try:return json.loads(sources.read('dongbingo/checkpoint.json'))
+  except KeyError:return {}
+
 def restore(work, checkpoint, now, restore_pages=True):
  with zipfile.ZipFile(checkpoint) as sources:
-  saved=json.loads(sources.read('dongbingo/checkpoint.json')) if 'dongbingo/checkpoint.json' in sources.namelist() else {}
+  saved=capture_metadata(checkpoint) if restore_pages else {}
   started=saved.get('started_at')
   same_day=restore_pages and started and datetime.fromisoformat(started).astimezone(now.tzinfo).date()==now.date()
   for member in sources.infolist():
@@ -45,8 +50,17 @@ def run(work,checkpoints=(),marc_limit=250):
  now=datetime.now(ZoneInfo('Asia/Seoul'))
  day=now.strftime('%Y-%m-%d-%H%M%S')
  work.mkdir(parents=True,exist_ok=True)
- for index,checkpoint in enumerate(checkpoints):
-  restore(work,checkpoint,now,restore_pages=index==len(checkpoints)-1)
+ # Prefer the most complete capture when today's retry has the same search scope.
+ page_checkpoint=checkpoints[-1] if checkpoints else None
+ if len(checkpoints)>1:
+  previous_capture,latest_capture=(capture_metadata(path) for path in checkpoints[-2:])
+  scope=('institution','scope','window_start','expected_total')
+  if (latest_capture.get('started_at','')[:10]==previous_capture.get('started_at','')[:10]
+      and previous_capture.get('complete_window') and not latest_capture.get('complete_window')
+      and all(previous_capture.get(field)==latest_capture.get(field) for field in scope)):
+   page_checkpoint=checkpoints[-2]
+ for checkpoint in checkpoints:
+  restore(work,checkpoint,now,restore_pages=checkpoint==page_checkpoint)
  previous=ROOT/'automation/latest-source-manifest.json'
  if not previous.exists():previous=ROOT/'updates/2026-12/source-manifest.json'
  result=discover(json.loads((ROOT/'automation/institutions.json').read_bytes()),json.loads(previous.read_bytes()),work/'naru',True)
@@ -67,7 +81,7 @@ def run(work,checkpoints=(),marc_limit=250):
    db.executemany('INSERT INTO configuration VALUES (?,?)',[('expected_sources','0'),('expected_rows','0')])
    db.execute('CREATE TABLE sources (code TEXT PRIMARY KEY,metadata TEXT)')
    db.execute('CREATE TABLE holdings (isbn TEXT,code TEXT,line INTEGER,title TEXT,author TEXT,publisher TEXT,year TEXT,volume TEXT,subject TEXT,flag TEXT)')
- out=work/'proposal';summary=build(database,manifest,ROOT/'books.json',out,work/'dongbingo',marc/'edition-evidence.csv')
+ out=work/'proposal';summary=build(database,manifest,ROOT/'books.json',out,work/'dongbingo',marc/'edition-evidence.csv',monthly=True)
  dest=ROOT/'updates/runs'/day;dest.mkdir(parents=True,exist_ok=True)
  for name in ('addition-evidence.json','holdings-patch.json','validation-report.json','priority-decisions.csv','integrity-report.json','holdings-status-summary.json','ar-lexile-queue.json','ar-lexile-summary.json','source-manifest.json','holdings-status.csv.gz'):
   shutil.copyfile(out/name,dest/name)

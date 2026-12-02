@@ -12,7 +12,7 @@ sys.path.insert(0,str(ROOT/'updates/2026-12'))
 from apply_update import merge
 from rebuild import EVIDENCE
 
-def build(database,manifest,books,output,dongbingo=None,municipal_evidence=None,allow_partial=False):
+def build(database,manifest,books,output,dongbingo=None,municipal_evidence=None,allow_partial=False,monthly=False):
  output.mkdir(parents=True,exist_ok=True)
  db=output/'inventory.sqlite'
  if db.exists():raise ValueError('Use a fresh proposal directory')
@@ -21,7 +21,7 @@ def build(database,manifest,books,output,dongbingo=None,municipal_evidence=None,
  if dongbingo:m=augment(db,dongbingo/'holdings.json',dongbingo/'checkpoint.json',manifest,allow_partial=allow_partial)
  manifest_out=output/'source-manifest.json';manifest_out.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
  specs={s['library_name']:s for s in m['files']}
- rules.install()
+ rules.install(monthly=monthly)
  evidence=[*EVIDENCE,ROOT/'updates/2026-12-completeness/loc-evidence.csv']
  if municipal_evidence:
   if not dongbingo:raise ValueError('Municipal MARC needs a verified holding window')
