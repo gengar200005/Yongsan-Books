@@ -24,7 +24,7 @@ class Parser(HTMLParser):
   if t=='a':self.in_title=False
   if t=='dl' and self.row is not None:
    raw=' '.join(' '.join(self.parts).split());row={'title':' '.join(' '.join(self.title).split()),'raw_text':raw}
-   for k,pat in {'author':r'저자\s*:\s*(.*?)\s*발행처:', 'publisher':r'발행처:\s*(.*?)(?=\s*(?:발행연도|도서관):)', 'publication_year':r'발행연도:\s*(.*?)\s*도서관:', 'library':r'도서관:\s*(.*?)\s*자료실:', 'room':r'자료실:\s*(.*?)\s*청구기호:', 'call_number':r'청구기호:\s*(.*?)\s*등록번호:', 'registration_number':r'등록번호:\s*(\S+)', 'isbn_raw':r'ISBN:\s*([^\s]+)'}.items():
+   for k,pat in {'author':r'저자\s*:\s*(.*?)\s*발행처:', 'publisher':r'발행처:\s*(.*?)(?=\s*(?:발행연도|도서관):)', 'publication_year':r'발행연도:\s*(.*?)\s*도서관:', 'library':r'도서관:\s*(.*?)\s*자료실:', 'room':r'자료실:\s*(.*?)\s*청구기호:', 'call_number':r'청구기호:\s*(.*?)\s*등록번호:', 'registration_number':r'등록번호:\s*(\S+)', 'isbn_raw':r'ISBN:\s*([0-9][0-9Xx-]*)'}.items():
     m=re.search(pat,raw);row[k]=m.group(1).strip() if m else ''
    m=re.search(r'fnSearchDetailView\((\d+),(\d+),\s*[\'"](\w+)',self.anchor or '')
    if m:row.update(dict(zip(['recKey','bookKey','publishFormCode'],m.groups())))

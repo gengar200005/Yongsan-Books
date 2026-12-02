@@ -12,7 +12,7 @@ sys.path.insert(0,str(ROOT/'updates/2026-12'))
 from apply_update import merge
 from rebuild import EVIDENCE
 
-def build(database,manifest,books,output,dongbingo=None):
+def build(database,manifest,books,output,dongbingo=None,municipal_evidence=None):
  output.mkdir(parents=True,exist_ok=True)
  db=output/'inventory.sqlite'
  if db.exists():raise ValueError('Use a fresh proposal directory')
@@ -22,17 +22,28 @@ def build(database,manifest,books,output,dongbingo=None):
  manifest_out=output/'source-manifest.json';manifest_out.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
  specs={s['library_name']:s for s in m['files']}
  rules.install()
- rules.legacy.reconcile(db,books,[*EVIDENCE,ROOT/'updates/2026-12-completeness/loc-evidence.csv'],ROOT/'updates/2026-12/prior-priority-candidates.csv',output,output/'review')
+ evidence=[*EVIDENCE,ROOT/'updates/2026-12-completeness/loc-evidence.csv']
+ if municipal_evidence:
+  if not dongbingo:raise ValueError('Municipal MARC needs a verified holding window')
+  evidence.append(municipal_evidence)
+ rules.legacy.reconcile(db,books,evidence,ROOT/'updates/2026-12/prior-priority-candidates.csv',output,output/'review')
  patch=json.loads((output/'holdings-patch.json').read_bytes());after=merge(books.read_bytes(),patch)
  (output/'books.json').write_bytes(after)
  proofs=[]
+ municipal_rows=json.loads((dongbingo/'holdings.json').read_bytes()) if dongbingo else []
  with (output/'review/institution-decisions.csv').open(encoding='utf-8-sig',newline='') as f:
   for row in csv.DictReader(f):
    if row['status'] not in ('added_new','added_existing'):continue
    spec=specs[row['institution']]
+   holding_url=spec['source_url']
+   registration=''
+   if dongbingo and spec.get('library_code')=='municipal:YT':
+    record=municipal_rows[int(row['source_line'])-1]
+    holding_url=record['source_url']
+    registration=record['registration_number']
    proofs.append({'isbn':row['isbn'],'institution':row['institution'],'status':'verified','language':'eng','reason':row['reason'],
       'source_url':row['source_url'] or spec['source_url'],'source_detail':row['source_detail'] or 'Exact existing English edition matched official holding; '+row['reason'],
-      'holding_source_url':spec['source_url'],'holding_source_sha256':spec['sha256'],'source_file':row['source_file'],'source_line':row['source_line']})
+      'holding_source_url':holding_url,'registration_number':registration,'holding_source_sha256':spec['sha256'],'source_file':row['source_file'],'source_line':row['source_line']})
  (output/'addition-evidence.json').write_text(json.dumps(proofs,ensure_ascii=False,indent=2)+'\n')
  result=validate(json.loads(books.read_bytes()),json.loads(after),proofs)
  (output/'integrity-report.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
@@ -46,4 +57,7 @@ def build(database,manifest,books,output,dongbingo=None):
 if __name__=='__main__':
  p=argparse.ArgumentParser(description=__doc__)
  for key in ('database','manifest','books','output'):p.add_argument('--'+key,type=Path,required=True)
- p.add_argument('--dongbingo',type=Path);a=p.parse_args();print(json.dumps(build(a.database,a.manifest,a.books,a.output,a.dongbingo),ensure_ascii=False))
+ p.add_argument('--dongbingo',type=Path)
+ p.add_argument('--municipal-evidence',type=Path)
+ a=p.parse_args()
+ print(json.dumps(build(a.database,a.manifest,a.books,a.output,a.dongbingo,a.municipal_evidence),ensure_ascii=False))
