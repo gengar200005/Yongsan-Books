@@ -1,0 +1,1213 @@
+{
+  "schema_version": 1,
+  "scope": "new_isbns_only",
+  "entries": [
+    {
+      "isbn": "9780060001209",
+      "title": "3 little firefighters",
+      "author": "Murphy, Stuart J",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9780061284809",
+      "title": "The greatest snowman in the world!",
+      "author": "Hannan, Peter",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9780241734360",
+      "title": "(The) Swiss family Robinson",
+      "author": "Wyss, Johann David",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [
+        "113714",
+        "123859",
+        "521"
+      ],
+      "candidate_isbns": [
+        "9780141325309",
+        "9781402726026",
+        "9781402736940",
+        "9781434208521"
+      ],
+      "official_values": null
+    },
+    {
+      "isbn": "9780241735350",
+      "title": "(The) adventures of Robin Hood",
+      "author": "Green, Roger Lancelyn",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [
+        "105130",
+        "52301"
+      ],
+      "candidate_isbns": [
+        "9780140367003",
+        "9781402712579"
+      ],
+      "official_values": null
+    },
+    {
+      "isbn": "9780241735404",
+      "title": "Grimms' fairy tales",
+      "author": "Grimm, Jacob",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [
+        "52291"
+      ],
+      "candidate_isbns": [
+        "9780140366969"
+      ],
+      "official_values": null
+    },
+    {
+      "isbn": "9780241736265",
+      "title": "(A) little princess",
+      "author": "Burnett, Frances Hodgson",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [
+        "124",
+        "182808"
+      ],
+      "candidate_isbns": [
+        "9780439101370",
+        "9780746080115",
+        "9781402714542"
+      ],
+      "official_values": null
+    },
+    {
+      "isbn": "9780241736272",
+      "title": "Tales from Shakespeare",
+      "author": "Lamb, Charles",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9780241736449",
+      "title": "Through the looking glass and what Alice found there",
+      "author": "Carroll, Lewis",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [
+        "66733"
+      ],
+      "candidate_isbns": [
+        "9780140367096"
+      ],
+      "official_values": null
+    },
+    {
+      "isbn": "9780241736470",
+      "title": "Robinson Crusoe",
+      "author": "Defoe, Daniel",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [
+        "105128",
+        "520",
+        "74476"
+      ],
+      "candidate_isbns": [
+        "9780140367225",
+        "9780141439822",
+        "9780746054123",
+        "9781402726644",
+        "9781593081690"
+      ],
+      "official_values": null
+    },
+    {
+      "isbn": "9780531263600",
+      "title": "(The) life cycle of a cow",
+      "author": "Sexton, Colleen A",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9780553537611",
+      "title": "Malala : a hero for all",
+      "author": "Corey, Shana",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "publisher_verified_exact_isbn",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": {
+        "lexile": "650L",
+        "lexile_source": "https://randomhousekids.com/books/9780553537611/"
+      }
+    },
+    {
+      "isbn": "9780590227131",
+      "title": "Stay in line",
+      "author": "Slater, Teddy",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9780593754252",
+      "title": "What was the industrial revolution?",
+      "author": "Gigliotti, Jim",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "publisher_verified_exact_isbn",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": {
+        "lexile": "940L",
+        "lexile_source": "https://www.penguinrandomhouse.com/books/746818/what-was-the-industrial-revolution-by-jim-gigliotti-illustrated-by-david-malan/"
+      }
+    },
+    {
+      "isbn": "9780688171254",
+      "title": "A pig is big",
+      "author": "Florian, Douglas",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9780689829796",
+      "title": "100th day worries",
+      "author": "Cuyler, Margery",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "publisher_verified_exact_isbn",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": {
+        "lexile": "550L",
+        "lexile_source": "https://www.simonandschuster.com/books/100th-Day-Worries/Margery-Cuyler/9780689829796"
+      }
+    },
+    {
+      "isbn": "9780689870323",
+      "title": "Abigail Adams: First lady of the American revolution",
+      "author": "Lakin, Patricia",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9780746069363",
+      "title": "Rusty's friends",
+      "author": "Brooks, Felicity",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9780746070260",
+      "title": "Farmyard tales Christmas flap book",
+      "author": "Amery, Heather",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9780746074923",
+      "title": "First picture fairytales",
+      "author": "Litchfield, Jo",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9780746075418",
+      "title": "Christmas luullabies",
+      "author": "Watt, Fiona",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9780756585075",
+      "title": "Project share table",
+      "author": "Kim, Carol",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9780756585143",
+      "title": "Project park art",
+      "author": "Kim, Carol",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9780756585280",
+      "title": "Project playground",
+      "author": "Kim, Carol",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9780756588250",
+      "title": "Sumaya solves the ice thief problem",
+      "author": "Ahmed, Aisha",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9780756589059",
+      "title": "Super surfing",
+      "author": "Smedley, Kristin",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9780763667795",
+      "title": "Time for bed : flip-flap fun",
+      "author": "Horáček, Petr",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9780764353819",
+      "title": "Think triangle: a lift-the-flap counting, color, and shape book",
+      "author": "Robbins, Karen S",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9780823433148",
+      "title": "3, 2, 1, go!",
+      "author": "McCully, Emily Arnold",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781408828014",
+      "title": "Chu's day",
+      "author": "Gaiman, Neil",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [
+        "166215"
+      ],
+      "candidate_isbns": [
+        "9780062017819"
+      ],
+      "official_values": null
+    },
+    {
+      "isbn": "9781408839041",
+      "title": "Never tickle a tiger",
+      "author": "Butchart, Pamela",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781408843130",
+      "title": "Wanted! ralfy rabbit, book burglar",
+      "author": "MacKenzie, Emily",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781408854983",
+      "title": "Apocalypse bow wow",
+      "author": "Proimos, James",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781408855690",
+      "title": "Harry Potter & the order of the phoenix",
+      "author": "Rowling, Joanne K",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781408855706",
+      "title": "Harry Potter & the half-blood prince",
+      "author": "Rowling, Joanne K",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781408864364",
+      "title": "Chu's day at the beach",
+      "author": "Gaiman, Neil",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781408866382",
+      "title": "Cowboy pug: the dog who rode for glory",
+      "author": "James, Laura",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781408866405",
+      "title": "Safarai pug: the dog who walked on the wild side",
+      "author": "James, Laura",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781416909569",
+      "title": "Scaredy-pants!: (A) halloween story",
+      "author": "Holub, Joan",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781416983217",
+      "title": "I love vacations",
+      "author": "Walker, Anna",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781419740961",
+      "title": "They say blue",
+      "author": "Tamaki, Jillian",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781419741036",
+      "title": "(The) three little yogis and the wolf who lost his breath",
+      "author": "Verde, Susan",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781419742347",
+      "title": "Second banana",
+      "author": "Thornburgh, Blair",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781419743238",
+      "title": "(The) bog beast",
+      "author": "Potter, Ellen",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781419743252",
+      "title": "(The) gremlins shoes",
+      "author": "Potter, Ellen",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781419743832",
+      "title": "(The) thing about spring",
+      "author": "Kirk, Daniel",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781419748035",
+      "title": "(The) sweetest scoop: Ben and jerry's ice cream revolution",
+      "author": "Robinson, Lisa",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781419749377",
+      "title": "Pa, me, and our sidewalk pantry",
+      "author": "Buzzeo, Toni",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781419749605",
+      "title": "Sallie Bee writes a thank-you note",
+      "author": "Sheinmel, Courtney",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781419751912",
+      "title": "Puppy bus",
+      "author": "Brockington, Drew",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781419756054",
+      "title": "Roxie loves adventure",
+      "author": "Bardhan-Quallen, Sudipta",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781419759383",
+      "title": "Tally tuttle turns into a turtle",
+      "author": "Holmes, Kathryn",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781419761539",
+      "title": "(The) science of baking",
+      "author": "Beaty, Andrea",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781419764592",
+      "title": "Vida: The mice, the cat, and the alebrije",
+      "author": "Tonatiuh, Duncan",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781419770425",
+      "title": "Rockin' robots!",
+      "author": "Beaty, Andrea",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781419772412",
+      "title": "(The) truth about the Tooth fairy",
+      "author": "Cypess, Leah",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781419776892",
+      "title": "Recess",
+      "author": "Smith, Lane",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781419777219",
+      "title": "(The) questioneers. 1, Rosie revere and the raucous riveters",
+      "author": "Beaty, Andrea",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781442402874",
+      "title": "Happy birthday, bunny!",
+      "author": "Scanlon, Liz Garton",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781442435353",
+      "title": "Zorro gets an outfit",
+      "author": "Goodrich, Carter",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781442441583",
+      "title": "Baby bear counts one",
+      "author": "Wolff, Ashley",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781442444430",
+      "title": "Bobo the sailor man!",
+      "author": "Rosenthal, Eileen",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781442467385",
+      "title": "Naked!",
+      "author": "Black, Michael Ian",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "publisher_verified_exact_isbn",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": {
+        "lexile": "AD330L",
+        "lexile_source": "https://www.simonandschuster.com/books/Naked!/Michael-Ian-Black/9781442467385"
+      }
+    },
+    {
+      "isbn": "9781442476561",
+      "title": "Apples and pumpkins",
+      "author": "Rockwell, Anne",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [
+        "121153"
+      ],
+      "candidate_isbns": [
+        "9780590451918",
+        "9780689718618"
+      ],
+      "official_values": null
+    },
+    {
+      "isbn": "9781442498334",
+      "title": "Thank you day",
+      "author": "McDoogle, Farrah",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781481429139",
+      "title": "Bear and Squirrel are friends...yes, really!",
+      "author": "Pilutti, Deb",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781481459716",
+      "title": "Big bear, small mouse",
+      "author": "Wilson, Karma",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781484679500",
+      "title": "Project toad",
+      "author": "Kim, Carol",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781484690055",
+      "title": "Project pets",
+      "author": "Kim, Carol",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781484690130",
+      "title": "Project neighbor",
+      "author": "Kim, Carol",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781484690192",
+      "title": "Project partners",
+      "author": "Kim, Carol",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781499801750",
+      "title": "Ready, set, build!",
+      "author": "Fleming, Meg",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781515816973",
+      "title": "(The) social butterfly",
+      "author": "Bracken, Beth",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781515883142",
+      "title": "Spooky space ghost",
+      "author": "Sazaklis, John",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781526606242",
+      "title": "Bear's scare",
+      "author": "Grant, Jacob",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [
+        "507583"
+      ],
+      "candidate_isbns": [
+        "9781681197203"
+      ],
+      "official_values": null
+    },
+    {
+      "isbn": "9781526665157",
+      "title": "No matter what",
+      "author": "Gliori, Debi",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781534405752",
+      "title": "Bear country: bearly a misadventure",
+      "author": "Cronin, Doreen",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781534412781",
+      "title": "Rosetown",
+      "author": "Rylant, Cynthia",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [
+        "195058"
+      ],
+      "candidate_isbns": [
+        "9781534412774"
+      ],
+      "official_values": null
+    },
+    {
+      "isbn": "9781534421493",
+      "title": "Mouse loves love",
+      "author": "Thompson, Lauren",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781534428751",
+      "title": "Space cows",
+      "author": "Seltzer, Eric",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781534461338",
+      "title": "Sea sheep",
+      "author": "Seltzer, Eric",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781534469013",
+      "title": "Amara and the bats",
+      "author": "Reynolds, Emma",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781575052021",
+      "title": "Harriet and the roller coaster",
+      "author": "Carlson, Nancy L",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781580890892",
+      "title": "Baa baa black sheep",
+      "author": "Trapani, Iza",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [
+        "52857"
+      ],
+      "candidate_isbns": [
+        "9781580890717"
+      ],
+      "official_values": null
+    },
+    {
+      "isbn": "9781615903009",
+      "title": "Clean and green energy",
+      "author": "Hord, Colleen",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781630792831",
+      "title": "(The) golden acorn",
+      "author": "Hudson, Katy",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781665900676",
+      "title": "Pill bug does not need anybody",
+      "author": "Fenske, Jonathan",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781665927857",
+      "title": "Little ghost makes a friend",
+      "author": "Willis, Maggie Edkins",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781665931717",
+      "title": "Isla of adventure. 3, Deep in the rain forest",
+      "author": "Costa, Dela",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781665931748",
+      "title": "Isla of adventure. 4, Starry, starry ghost",
+      "author": "Costa, Dela",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781665936552",
+      "title": "Bear finds eggs",
+      "author": "Wilson, Karma",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781665936576",
+      "title": "Bear feels sad",
+      "author": "Wilson, Karma",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781665939690",
+      "title": "Isla of adventure. 5, (The) critter cafe",
+      "author": "Costa, Dela",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781665939720",
+      "title": "Isla of adventure. 6, Island snow",
+      "author": "Costa, Dela",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781665941433",
+      "title": "Og meets Mog!",
+      "author": "Dyckman, Ame",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781665947558",
+      "title": "Bitsy bat, team star",
+      "author": "Windness, Kaz",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781665950367",
+      "title": "Isla of adventure. 7, Marina's turf",
+      "author": "Costa, Dela",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781665950398",
+      "title": "Isla of adventure. 8, City pals",
+      "author": "Costa, Dela",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781665950428",
+      "title": "Isla of adventure. 9, Through the storm",
+      "author": "Costa, Dela",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781665957083",
+      "title": "Nat the cat has a snack",
+      "author": "Lerner, Jarrett",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781665957441",
+      "title": "(A) great fall: three-and-a-half stories",
+      "author": "Dyckman, Ame",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781665966726",
+      "title": "Beast mode unleashed",
+      "author": "Miedoso, Andres",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781665972963",
+      "title": "(A) scrub in the tub",
+      "author": "Thomas, Jan",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781666344448",
+      "title": "(The) canine crisis",
+      "author": "Korté, Steve",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781684462735",
+      "title": "Save the day, Wonder Woman!: a book about friendship",
+      "author": "Dahl, Michael",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781684464265",
+      "title": "Tag and the magic squeaker",
+      "author": "Hundley, Sam",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781684466139",
+      "title": "Sense of play",
+      "author": "Rau, Dana Meachen",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781684466146",
+      "title": "Smarty ants",
+      "author": "Schwartz, Corey Rosen",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781684467938",
+      "title": "(The) hiking viking",
+      "author": "Gehl, Laura",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781738998098",
+      "title": "Lift the flap dinosaurs",
+      "author": "Tales, Taffy",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781788007603",
+      "title": "Twinkle, twinkle, little star",
+      "author": "Huang, Yu-hsuan",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [
+        "14288"
+      ],
+      "candidate_isbns": [
+        "9781879085701"
+      ],
+      "official_values": null
+    },
+    {
+      "isbn": "9781846867569",
+      "title": "Bear takes a trip",
+      "author": "Blackstone, Stella",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9781998211739",
+      "title": "Don't open the zoo gate!",
+      "author": "Sturgess, Elena",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    },
+    {
+      "isbn": "9798875215155",
+      "title": "Sonia speaks up",
+      "author": "Miller, Shannon McClintock",
+      "ar_status": "pending_official_edition_check",
+      "lexile_status": "pending_sourced_edition_check",
+      "candidate_quizzes": [],
+      "candidate_isbns": [],
+      "official_values": null
+    }
+  ]
+}

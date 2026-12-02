@@ -16,7 +16,7 @@
 <script src="https://www.gstatic.com/firebasejs/10.14.0/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.0/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.0/firebase-firestore-compat.js"></script>
-<script src="./catalog.js?v=20261202"></script>
+<script src="./catalog.js?v=20261202-r3"></script>
 <style>
 .catalog-note{margin:8px 16px 0;text-align:center;font-size:.75rem;color:var(--text2)}
 .ar-range-wrap,.ar-range-wrap input[type="range"]{min-width:0}
@@ -47,7 +47,7 @@
 </head>
 <body>
 <div class="header"><div class="header-top"><div><div class="brand" onclick="resetToHome()" style="cursor:pointer">용산 영어책 탐색기</div><div class="brand-sub">YONGSAN ENGLISH BOOK EXPLORER — by Gaon Daddy</div></div><div class="header-actions"><button class="btn-icon" id="favHeaderBtn" onclick="toggleFavFilter()" title="즐겨찾기">⭐<span class="fav-badge" id="favBadge" style="display:none">0</span></button><button class="btn-icon" onclick="showHelp()" title="사용법 가이드">❓</button><button class="btn-icon" onclick="toggleTheme()" title="테마 전환">🌙</button></div></div><div class="stat-bar"><span class="stat-item"><strong id="totalCount">—</strong>종 수록</span><span class="stat-item">AR 확인 <strong id="arConfirmedCount">—</strong>권</span><span class="stat-item"><strong id="libCount">—</strong>개 도서관</span><span class="auth-status" id="authStatus" onclick="handleAuth()"><span class="auth-status-text">🔒 로그인</span></span></div></div>
-<p class="catalog-note">장서 대조 2026.12.01 · 정보나루 11월 자료 · 동빙고 부분 수록</p>
+<p class="catalog-note">장서 대조 2026.12.02 · 정보나루 11월 자료 · 동빙고 부분 수록</p>
 <div class="search-wrap"><div class="search-box"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg><input type="text" id="searchInput" placeholder="제목, 저자, ISBN 검색..." autocomplete="off"><button class="search-clear" id="searchClear" onclick="clearSearch()">✕</button></div></div>
 <div class="filter-section"><div class="filter-label">AR 데이터</div><div class="filter-scroll" id="arStatusBar"></div></div>
 <div class="ar-filter"><div class="filter-label">AR 레벨</div><div class="ar-row"><span class="ar-label">AR</span><div class="ar-range-wrap"><input type="range" id="arMin" min="0" max="13" step="0.1" value="0"><input type="range" id="arMax" min="0" max="13" step="0.1" value="13"></div><span class="ar-val" id="arDisplay">전체</span></div><div class="ar-preset-row"><button class="ar-preset active" data-min="0" data-max="13">전체</button><button class="ar-preset" data-min="0.1" data-max="1.9">유아·초저</button><button class="ar-preset" data-min="2.0" data-max="3.9">초중</button><button class="ar-preset" data-min="4.0" data-max="5.9">초고</button><button class="ar-preset" data-min="6.0" data-max="7.9">중학</button><button class="ar-preset" data-min="8.0" data-max="13">고급</button></div></div>
@@ -156,7 +156,7 @@ AR은 <strong>읽기 난이도</strong>이고, Interest Level은 <strong>내용�
 <div style="margin-bottom:16px">
 <div style="font-size:.85rem;font-weight:800;color:var(--accent);margin-bottom:8px">🏛️ 검색할 수 있는 도서관</div>
 <p id="guideLibraryNames" style="font-size:.75rem;color:var(--text2);line-height:1.8"></p>
-<p style="font-size:.75rem;color:var(--text2);line-height:1.8">2026년 11월 정보나루 장서와 대조했습니다(공개일 12월 1일). 소장 변경을 확정할 수 없는 기존 기록은 유지했습니다. 동빙고는 구립 공식 검색에서 확인한 판본만 부분 수록했습니다. 숫자는 검색 목록의 책 항목 수이며 같은 ISBN이 여러 기관에 있을 수 있습니다.<br>대출 조회는 정보나루에 참여하는 용산구 기관을 대상으로 하므로 검색 목록에 없는 기관도 표시될 수 있습니다. 동빙고 대출 상태는 구립 공식 검색에서 확인하세요.</p>
+<p style="font-size:.75rem;color:var(--text2);line-height:1.8">2026년 11월 정보나루 장서와 대조했습니다(공개일 12월 1일). 소장 변경을 확정할 수 없는 기존 기록은 유지했습니다. 동빙고는 구립 신착 검색에서 소장과 영어판 판본을 확인한 책을 부분 수록했습니다. 숫자는 검색 목록의 책 항목 수이며 같은 ISBN이 여러 기관에 있을 수 있습니다.<br>대출 조회는 정보나루에 참여하는 용산구 기관을 대상으로 하므로 검색 목록에 없는 기관도 표시될 수 있습니다. 동빙고 대출 상태는 구립 공식 검색에서 확인하세요.</p>
 </div>
 
 <p style="font-size:.65rem;color:var(--text3);text-align:center;line-height:1.5;padding-top:12px;border-top:1px solid var(--border)">
@@ -199,7 +199,7 @@ const GENRE_KO={'전체':'전체','Fiction':'소설','Nonfiction':'논픽션','S
 const GENRE_ORDER=['전체','Fiction','Science','Animals','History','Nonfiction','Fantasy','Adventure','Family','Humor','Other'];
 
 async function init(){
-  try{const res=await fetch('./books.json?v=' + CATALOG.release);if(!res.ok)throw new Error();BOOKS=await res.json()}catch(e){document.getElementById('bookGrid').innerHTML='<div class="loading" style="grid-column:1/-1">⚠️ books.json을 불러올 수 없습니다.</div>';return}
+  try{const res=await fetch('./books.json?v=' + CATALOG.release);if(!res.ok)throw new Error();BOOKS=await res.json();await loadPublisherLexile(BOOKS)}catch(e){document.getElementById('bookGrid').innerHTML='<div class="loading" style="grid-column:1/-1">⚠️ books.json을 불러올 수 없습니다.</div>';return}
   document.getElementById('totalCount').textContent=BOOKS.length.toLocaleString();
   document.getElementById('arConfirmedCount').textContent=BOOKS.filter(b=>b.arE===true).length.toLocaleString();
   arLimit = BOOKS.reduce((max, book) => Math.max(max, book.ar || 0), arLimit);
@@ -284,20 +284,21 @@ function render(){
     let bc='none',bt='—';if(b.ar>0){bt='AR '+b.ar.toFixed(1);bc=b.ar<4?'low':b.ar<7?'mid':'high'}
     const isbn=b.isbn||'',src=validLoanIsbn(isbn)?`https://covers.openlibrary.org/b/isbn/${isbn}-M.jpg`:'',isC=b.arE===true;
     const fk=b.isbn||b.t,faved=favs.has(fk);
-    card.innerHTML=`<div class="book-cover">${src?`<img src="${src}" loading="lazy" onerror="this.replaceWith(document.createTextNode('📚'))">`:'<div class="placeholder">📚</div>'}<div class="ar-badge ${bc}">${bt}</div>${isC?'<div class="ar-check">✓</div>':''}<button class="fav-btn${faved?' faved':''}" data-favkey="${esc(fk)}">${faved?'★':'☆'}</button></div><div class="book-info"><div class="book-title">${esc(b.t)}</div><div class="book-author">${esc(b.a||'—')}</div><div class="book-tags"><span class="book-tag">${GENRE_KO[b.tp]||b.tp}</span>${b.lx>0?`<span class="book-tag lx">${b.lx}L</span>`:''}${isC&&b.il?`<span class="book-tag il">${b.il}</span>`:''}${isC&&b.arPts?`<span class="book-tag pts">${b.arPts}pts</span>`:''}</div></div>`;
+    card.innerHTML=`<div class="book-cover">${src?`<img src="${src}" loading="lazy" onerror="this.replaceWith(document.createTextNode('📚'))">`:'<div class="placeholder">📚</div>'}<div class="ar-badge ${bc}">${bt}</div>${isC?'<div class="ar-check">✓</div>':''}<button class="fav-btn${faved?' faved':''}" data-favkey="${esc(fk)}">${faved?'★':'☆'}</button></div><div class="book-info"><div class="book-title">${esc(b.t)}</div><div class="book-author">${esc(b.a||'—')}</div><div class="book-tags"><span class="book-tag">${GENRE_KO[b.tp]||b.tp}</span>${b.lx>0?`<span class="book-tag lx">${esc(b.lxLabel||b.lx+'L')}</span>`:''}${isC&&b.il?`<span class="book-tag il">${b.il}</span>`:''}${isC&&b.arPts?`<span class="book-tag pts">${b.arPts}pts</span>`:''}</div></div>`;
     card.querySelector('.fav-btn').addEventListener('click',function(e){toggleFav(b,e)});grid.appendChild(card)}
   document.getElementById('loadMore').style.display=end<filtered.length?'block':'none';
 }
 function loadMore(){page++;render()}
 
 function openModal(b){
-  const isbn=b.isbn||'',src=validLoanIsbn(isbn)?`https://covers.openlibrary.org/b/isbn/${isbn}-M.jpg`:'',lx=b.lx>0?b.lx+'L':'—',ar=b.ar>0?b.ar.toFixed(1):'—',isC=b.arE===true;
+  const isbn=b.isbn||'',src=validLoanIsbn(isbn)?`https://covers.openlibrary.org/b/isbn/${isbn}-M.jpg`:'',lx=b.lx>0?(b.lxLabel||b.lx+'L'):'—',ar=b.ar>0?b.ar.toFixed(1):'—',isC=b.arE===true;
   let lv='—';if(b.ar>0){lv=b.ar<2?'유아·초저':b.ar<4?'초중':b.ar<6?'초고':b.ar<8?'중학':'고급'}
   const fk=b.isbn||b.t,faved=favs.has(fk);
   let h=`<div class="modal-cover">${src?`<img src="${src}" onerror="this.replaceWith(document.createTextNode('📚'))">`:'<div class="placeholder">📚</div>'}</div><div class="modal-title">${esc(b.t)}</div><div class="modal-author">${esc(b.a||'작자 미상')}</div><button class="modal-fav-btn${faved?' faved':''}" id="modalFavBtn" data-favkey="${esc(fk)}">${faved?'★ 즐겨찾기 해제':'☆ 즐겨찾기 추가'}</button><div class="modal-ar-status"><span class="ar-status-badge ${isC?'confirmed':'estimated'}">${isC?'✅ AR 확인 (기존 분류)':b.ar>0?'🔶 AI 추정값':'AR 자료 없음'}</span></div><div class="modal-stats"><div class="modal-stat"><div class="modal-stat-val">${ar}</div><div class="modal-stat-label">AR Level</div></div><div class="modal-stat"><div class="modal-stat-val">${lx}</div><div class="modal-stat-label">Lexile</div></div><div class="modal-stat"><div class="modal-stat-val">${lv}</div><div class="modal-stat-label">단계</div></div></div>`;
   if(isC){h+='<div class="modal-extra">';if(b.arPts)h+=`<div class="modal-stat"><div class="modal-stat-val">${b.arPts}</div><div class="modal-stat-label">AR Points</div></div>`;if(b.wc)h+=`<div class="modal-stat"><div class="modal-stat-val">${b.wc.toLocaleString()}</div><div class="modal-stat-label">Word Count</div></div>`;if(b.il)h+=`<div class="modal-stat"><div class="modal-stat-val">${IL_FULL[b.il]||b.il}</div><div class="modal-stat-label">Interest Level</div></div>`;if(b.qn)h+=`<div class="modal-stat"><div class="modal-stat-val">${b.qn}</div><div class="modal-stat-label">Quiz No.</div></div>`;h+='</div>'}
   h+=`<div class="modal-libs"><div class="modal-libs-title">📍 검색 목록의 소장 도서관</div>${b.lb.map(l=>`<span class="modal-lib-chip">${l.replace('서울특별시교육청','')}</span>`).join('')}</div>`;
   h+='<p class="modal-isbn">장서 대조 '+CATALOG.checked+' · 이전 소장 기록 포함</p>';
+  if(b.lxSource)h+=`<p class="modal-libs"><a href="${esc(b.lxSource)}" target="_blank" rel="noopener noreferrer">Lexile 출판사 출처 ↗</a></p>`;
   if(b.lb.includes(CATALOG.dongbingo))h+=`<p class="modal-libs">동빙고는 부분 수록이며 정보나루 대출 조회를 지원하지 않습니다. <a href="${CATALOG.municipalSearch}" target="_blank" rel="noopener">구립 자료검색에서 ISBN으로 확인 ↗</a></p>`;
   h+='<p class="modal-isbn">실시간 조회 범위 · 정보나루 참여 기관 (검색 목록 밖 기관 포함)</p>';
   if(validLoanIsbn(isbn))h+=`<div id="loanArea"><button class="modal-loan-btn" onclick="checkLoan('${isbn}')">📖 대출 가능 여부 확인하기</button></div>`;

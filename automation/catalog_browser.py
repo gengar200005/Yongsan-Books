@@ -46,6 +46,15 @@ def check(browser,url,width,books):
  expect(cards).to_have_count(1);cards.click()
  expect(page.locator('#bookModal')).to_contain_text('구립 자료검색')
  if not sample.get('ar'):expect(page.locator('#bookModal')).to_contain_text('AR 자료 없음')
+ if any(b['isbn']=='9781442467385' for b in books):
+  page.locator('.modal-close-btn').first.click()
+  page.locator('.brand').click()
+  search.fill('9781442467385')
+  page.locator('#arStatusBar button').filter(has_text='전체').click()
+  expect(cards).to_have_count(1)
+  expect(cards.first).to_contain_text('AD330L')
+  cards.first.click()
+  expect(page.locator('#bookModal')).to_contain_text('Lexile 출판사 출처')
  assert page.locator('link[rel=manifest]').get_attribute('href')=='./manifest.json'
  response=page.request.get(urljoin(url,'manifest.json'));assert response.ok
  manifest=response.json();assert manifest['display']=='standalone'

@@ -1,0 +1,11 @@
+{
+  "books": 53282,
+  "holding_links": 65913,
+  "new_isbns": 113,
+  "added_holding_links": 304,
+  "existing_isbn_added_links": 189,
+  "actual_ar": 20403,
+  "removed_books": 0,
+  "removed_holdings": 0,
+  "changed_existing_metadata": 0
+}

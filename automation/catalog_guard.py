@@ -31,7 +31,7 @@ def validate(before, after, evidence):
     holdings = lambda books: Counter((identity(b),lib) for b in books for lib in b['lb'])
     if holdings(before) - holdings(after):
         raise ValueError('Existing holding disappeared')
-    proofs = {(p['isbn'],p['institution']):p for p in evidence}
+    proofs = {(canonical(p['isbn']),p['institution']):p for p in evidence}
     old_keys = {canonical(b['isbn']) for b in before}
     added = new - old
     new_isbns = set()
@@ -46,7 +46,7 @@ def validate(before, after, evidence):
     added_links = holdings(after) - holdings(before)
     for (record, lib), count in added_links.items():
         isbn = json.loads(record)['isbn']
-        proof = proofs.get((isbn,lib), {})
+        proof = proofs.get((canonical(isbn),lib), {})
         if count != 1 or proof.get('status') != 'verified' or not proof.get('source_url','').startswith('https://') or not proof.get('source_detail'):
             raise ValueError(f'Unproved new holding: {isbn} / {lib}')
         if isbn in new_isbns and proof.get('language') not in ('eng','en','English','english','영어'):

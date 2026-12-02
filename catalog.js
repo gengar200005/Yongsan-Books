@@ -1,7 +1,7 @@
 // Coverage dates refer to saved holdings. Loan responses are displayed separately.
 const CATALOG = {
-  release: '2026-11-r2',
-  checked: '2026-12-01',
+  release: '2026-12-r3',
+  checked: '2026-12-02',
   dongbingo: '동빙고 어린이 영어도서관',
   municipalSearch: 'https://www.yslibrary.or.kr/small/menu/10178/program/30075/searchSimple.do',
 };
@@ -83,4 +83,31 @@ async function checkLoan(isbn) {
     timeZone: 'Asia/Seoul', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit',
   }) + ' (한국시간)';
   area.append(time);
+}
+
+// Publisher-confirmed Lexile is keyed by exact edition ISBN. The overlay leaves
+// the preserved raw catalog and its AR verification flags intact.
+async function loadPublisherLexile(books) {
+  let levels;
+  try {
+    const response = await fetch('./reading-levels.json?v=' + CATALOG.release, {
+      signal: AbortSignal.timeout(2000),
+    });
+    if (!response.ok) return;
+    levels = await response.json();
+  } catch {
+    return;
+  }
+  for (const book of books) {
+    if (book.lx > 0 || !validLoanIsbn(book.isbn)) continue;
+    const entry = levels?.[book.isbn];
+    const match = /^(?:AD|HL|IG|NC|GN)?([1-9]\d{1,3})L$/.exec(entry?.lexile);
+    if (!match || typeof entry.source !== 'string') continue;
+    let url;
+    try { url = new URL(entry.source); } catch { continue; }
+    if (url.protocol !== 'https:' || url.username || url.password) continue;
+    book.lx = Number(match[1]);
+    book.lxLabel = entry.lexile;
+    book.lxSource = url.href;
+  }
 }

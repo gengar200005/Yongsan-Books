@@ -41,7 +41,7 @@ jobs:
           work="$RUNNER_TEMP/catalog-monthly"
           test -d "$work" || exit 0
           python automation/monthly.py --work "$work" --archive-only
-          sha256sum "$work/sources.zip" > "$work/sources.zip.sha256"
+          (cd "$work" && sha256sum sources.zip > sources.zip.sha256)
           tag="catalog-sources-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           gh release create "$tag" "$work/sources.zip" "$work/sources.zip.sha256" --target "$GITHUB_SHA" --title "Catalog source checkpoint $GITHUB_RUN_ID / $GITHUB_RUN_ATTEMPT" --notes 'Official public sources and collection checkpoints. A release does not mean catalog coverage is complete. See the review report.' --prerelease
           if test -f "$work/run.json"; then
@@ -66,4 +66,4 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m 'Prepare verified monthly catalog additions for review'
           git push origin "$branch"
-          gh pr create --base main --head "$branch" --title '월간 공식 장서 갱신 검토' --body-file "$RUNNER_TEMP/catalog-monthly/SUMMARY.md"
+          gh pr create --base main --head "$branch" --draft --title '월간 공식 장서 갱신 검토' --body-file "$RUNNER_TEMP/catalog-monthly/SUMMARY.md"
