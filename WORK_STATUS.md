@@ -25,3 +25,11 @@ python -B updates/2026-12/rebuild.py --source-zip /path/to/Yongsan_Books_Update_
 
 - 브라우저 검사는 1280px 및 360px에서 검색, AR 조건 해제, 도서관 필터, 즐겨찾기, 정렬을 확인한다. 병합하면 GitHub Actions가 Pages의 장서 파일을 병합한 커밋과 바이트 단위로 비교한 후 운영 주소에서 브라우저 검사를 실행한다.
 - 실시간 대출 조회의 Cloudflare 배포는 별도 작업이다. 장서 배포만으로 Worker 버전이 바뀌지는 않는다.
+
+## 2026-12-02 장서 완전성 점검 재개
+
+- 운영 후보 수치와 도서관별 결과는 [이번 갱신 보고서](updates/2026-12-completeness/RELEASE_REPORT.md)를 참조한다.
+- 구립 신착 검색은 기관 YT, 전체 KDC, 최근 3개월 범위이며 6,493건을 확인했다. 우선 검증한 115쪽과 MARC 100건의 ZIP 및 해시는 [보존 기록](updates/2026-12-completeness/source-archive.json)에 있다.
+- 전체 재수집과 MARC 판정은 [GitHub Actions 실행](https://github.com/gengar200005/Yongsan-Books/actions/runs/46788682976)을 확인한다. 작업 중간과 최종 ZIP은 GitHub Releases를 통해 보존한다. 최종 작업 브랜치는 실행 번호가 붙은 `work/dongbingo-result-46788682976`이다.
+- 원본 대조는 `python automation/verify_rebuild.py --source-zip <11월 원본 ZIP> --municipal-zip <구립 원본 ZIP>`으로 재현한다. 소장 연결과 기존 AR·Lexile 보존은 `python automation/verify_repository.py`로 검증한다.
+- [월간 검토 워크플로](.github/workflows/catalog-monthly.yml)는 매월 2일과 5일 오전 7시 17분 한국시간에 정보나루 새 자료를 조회한다. 구립 신착 수집과 MARC 증분 확인을 거쳐 검토용 초안 PR을 만들고, 확인한 원본과 수집 체크포인트를 GitHub Releases에 보존한다. GitHub Actions에 PR 생성 권한이 필요하다.

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?><record xmlns="http://www.loc.gov/MARC21/slim" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse">
+  <leader>02001cam a2200433 a 4500</leader>
+  <controlfield tag="001">15303029</controlfield>
+  <controlfield tag="005">20250607024159.2</controlfield>
+  <controlfield tag="008">080522s2009    nyua   j      000 0 eng  </controlfield>
+  <datafield ind1=" " ind2=" " tag="035">
+    <subfield code="a">15303029</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="906">
+    <subfield code="a">7</subfield>
+    <subfield code="b">cbc</subfield>
+    <subfield code="c">orignew</subfield>
+    <subfield code="d">1</subfield>
+    <subfield code="e">ecip</subfield>
+    <subfield code="f">20</subfield>
+    <subfield code="g">y-gencatlg</subfield>
+  </datafield>
+  <datafield ind1="0" ind2=" " tag="925">
+    <subfield code="a">acquire</subfield>
+    <subfield code="b">1 shelf copy</subfield>
+    <subfield code="x">policy default</subfield>
+  </datafield>
+  <datafield ind1="1" ind2=" " tag="925">
+    <subfield code="a">acquire</subfield>
+    <subfield code="b">2 shelf copies</subfield>
+    <subfield code="x">policy default</subfield>
+    <subfield code="e">claim1  2010-02-17</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="955">
+    <subfield code="a">sh48 2008-05-22</subfield>
+    <subfield code="c">sh48 2008-05-22</subfield>
+    <subfield code="d">sh13 2008-06-02</subfield>
+    <subfield code="e">sh13 2008-06-02 to Dewey</subfield>
+    <subfield code="a">aa17 2008-06-02</subfield>
+    <subfield code="a">xe14 2010-03-30 1 copy rec'd., to CIP ver.</subfield>
+    <subfield code="f">xj06 2010-04-08 Z-CipVer to BCCD (Telework)</subfield>
+    <subfield code="t">xg22 2010-05-06 copy 2 added</subfield>
+    <subfield code="a">Barcode 00268074648 returned from bindery 2010-06-08</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="955">
+    <subfield code="a">LCAP batch update 2025-06-01-04:00: LCAPM-644, LCAPM-893</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="010">
+    <subfield code="a">  2008022295</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="020">
+    <subfield code="a">9780448450322</subfield>
+    <subfield code="q">pbk.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="020">
+    <subfield code="a">0448450321</subfield>
+    <subfield code="q">pbk.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="035">
+    <subfield code="a">(OCoLC)230729608</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="040">
+    <subfield code="a">DLC</subfield>
+    <subfield code="b">eng</subfield>
+    <subfield code="c">DLC</subfield>
+    <subfield code="d">IG#</subfield>
+    <subfield code="d">BTCTA</subfield>
+    <subfield code="d">LIQ</subfield>
+    <subfield code="d">GL9</subfield>
+    <subfield code="d">XY4</subfield>
+    <subfield code="d">OCLCQ</subfield>
+    <subfield code="d">DLC</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="042">
+    <subfield code="a">lcac</subfield>
+  </datafield>
+  <datafield ind1="0" ind2="0" tag="050">
+    <subfield code="a">BF1556</subfield>
+    <subfield code="b">.B73 2009</subfield>
+  </datafield>
+  <datafield ind1="0" ind2="0" tag="082">
+    <subfield code="a">398/.45</subfield>
+    <subfield code="2">22</subfield>
+  </datafield>
+  <datafield ind1="1" ind2=" " tag="100">
+    <subfield code="a">Branzei, Sylvia.</subfield>
+  </datafield>
+  <datafield ind1="1" ind2="0" tag="245">
+    <subfield code="a">Ickstory :</subfield>
+    <subfield code="b">the history of vampires and other real blood drinkers /</subfield>
+    <subfield code="c">by Sylvia Branzei ; illustrations by Jack Keely.</subfield>
+  </datafield>
+  <datafield ind1="3" ind2=" " tag="246">
+    <subfield code="a">History of vampires and other real blood drinkers</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="260">
+    <subfield code="a">New York :</subfield>
+    <subfield code="b">Grosset &amp; Dunlap,</subfield>
+    <subfield code="c">c2009.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="300">
+    <subfield code="a">45 p. :</subfield>
+    <subfield code="b">col. ill. ;</subfield>
+    <subfield code="c">23 cm.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="336">
+    <subfield code="a">text</subfield>
+    <subfield code="b">txt</subfield>
+    <subfield code="2">rdacontent</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="337">
+    <subfield code="a">unmediated</subfield>
+    <subfield code="b">n</subfield>
+    <subfield code="2">rdamedia</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="338">
+    <subfield code="a">volume</subfield>
+    <subfield code="b">nc</subfield>
+    <subfield code="2">rdacarrier</subfield>
+  </datafield>
+  <datafield ind1="1" ind2=" " tag="490">
+    <subfield code="a">All aboard reading. Station stop 3</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="500">
+    <subfield code="a">"Ickstory, an icky, sticky history of the world."</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="520">
+    <subfield code="a">Separating fact from fiction, from Bram Stoker's "Dracula" to real cultures all over the world, this work looks at vampires and blood drinkers throughout history.</subfield>
+  </datafield>
+  <datafield ind1="1" ind2=" " tag="521">
+    <subfield code="a">006-008.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="0" tag="650">
+    <subfield code="a">Vampires</subfield>
+    <subfield code="v">Juvenile literature.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="1" tag="650">
+    <subfield code="a">Vampires.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="655">
+    <subfield code="a">Literature.</subfield>
+    <subfield code="2">lcgft</subfield>
+    <subfield code="0">https://id.loc.gov/authorities/genreForms/gf2014026415</subfield>
+  </datafield>
+  <datafield ind1="1" ind2=" " tag="700">
+    <subfield code="a">Keely, Jack,</subfield>
+    <subfield code="e">ill.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="0" tag="830">
+    <subfield code="a">All aboard reading.</subfield>
+    <subfield code="n">Station stop 3.</subfield>
+  </datafield>
+</record>

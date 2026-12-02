@@ -4,9 +4,6 @@ on:
   workflow_dispatch:
   pull_request:
     paths:
-      - 'books.json'
-      - 'index.html'
-      - 'catalog.js'
       - 'updates/2026-12/**'
       - '.github/workflows/catalog-verify.yml'
   push:
@@ -35,41 +32,12 @@ jobs:
         env:
           CATALOG_SOURCE_ZIP_URL: ${{ github.event_name == 'workflow_dispatch' && secrets.CATALOG_SOURCE_ZIP_URL || '' }}
           CATALOG_PUBLIC_SOURCE_ZIP_URL: ${{ vars.CATALOG_PUBLIC_SOURCE_ZIP_URL }}
-        run: python -B updates/2026-12/rebuild.py --output "$RUNNER_TEMP/catalog-verification"
+        run: |
+          git show 50d8c95941a3dcb10e5669e5ebbe40eac5b4ce12:books.json > "$RUNNER_TEMP/december-baseline.json"
+          python -B updates/2026-12/rebuild.py --catalog "$RUNNER_TEMP/december-baseline.json" --output "$RUNNER_TEMP/catalog-verification"
       - uses: actions/upload-artifact@v4
         with:
           name: catalog-verification
           path: ${{ runner.temp }}/catalog-verification
           if-no-files-found: error
           retention-days: 7
-
-  browser:
-    runs-on: ubuntu-latest
-    timeout-minutes: 12
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-      - run: python -m pip install playwright==1.55.0
-      - name: Test catalog at two viewport widths
-        if: github.event_name != 'push'
-        run: |
-          python -m http.server 8765 --bind 127.0.0.1 > /tmp/catalog-http.log 2>&1 &
-          curl -fsS --retry 8 --retry-connrefused http://127.0.0.1:8765/ -o /dev/null
-          python updates/2026-12/tests/catalog_browser.py http://127.0.0.1:8765/
-      - name: Verify published catalog and user interactions
-        if: github.event_name == 'push'
-        run: |
-          site="https://gengar200005.github.io/Yongsan-Books/"
-          for attempt in {1..40}; do
-            if curl -fsS "${site}books.json?release=${GITHUB_SHA}&attempt=${attempt}" -o /tmp/published-books.json && cmp -s books.json /tmp/published-books.json; then
-              python updates/2026-12/tests/catalog_browser.py "${site}?release=${GITHUB_SHA}"
-              exit 0
-            fi
-            sleep 10
-          done
-          echo "GitHub Pages did not serve the committed catalog in time"
-          exit 1

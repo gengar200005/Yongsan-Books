@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?><record xmlns="http://www.loc.gov/MARC21/slim" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse">
+  <leader>03004cam a2200697 i 4500</leader>
+  <controlfield tag="001">21390618</controlfield>
+  <controlfield tag="005">20250607100729.2</controlfield>
+  <controlfield tag="008">200117t20202020nyua   j 6    000 1 eng d</controlfield>
+  <datafield ind1=" " ind2=" " tag="035">
+    <subfield code="a">21390618</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="906">
+    <subfield code="a">7</subfield>
+    <subfield code="b">cbc</subfield>
+    <subfield code="c">copycat</subfield>
+    <subfield code="d">2</subfield>
+    <subfield code="e">ncip</subfield>
+    <subfield code="f">20</subfield>
+    <subfield code="g">y-gencatlg</subfield>
+  </datafield>
+  <datafield ind1="0" ind2=" " tag="925">
+    <subfield code="a">acquire</subfield>
+    <subfield code="b">1 shelf copy</subfield>
+    <subfield code="x">policy default</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="955">
+    <subfield code="b">xd06 2020-01-17</subfield>
+    <subfield code="a">xn11 2021-06-07 1 copy rec'd., to USPRLL</subfield>
+    <subfield code="b">xk30 2022-02-25 z-processor</subfield>
+    <subfield code="a">re12 2023-11-08</subfield>
+    <subfield code="i">re12 2023-11-09 to CMD [Telework]</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="010">
+    <subfield code="a">  2020931082</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="020">
+    <subfield code="a">9781368049047</subfield>
+    <subfield code="q">(hardcover ;</subfield>
+    <subfield code="q">paper over board)</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="020">
+    <subfield code="a">1368049044</subfield>
+    <subfield code="q">(hardcover ;</subfield>
+    <subfield code="q">paper over board)</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="035">
+    <subfield code="a">(OCoLC)1143649910</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="040">
+    <subfield code="a">YDX</subfield>
+    <subfield code="b">eng</subfield>
+    <subfield code="c">YDX</subfield>
+    <subfield code="e">rda</subfield>
+    <subfield code="d">OCLCQ</subfield>
+    <subfield code="d">ILC</subfield>
+    <subfield code="d">OQX</subfield>
+    <subfield code="d">OCLCF</subfield>
+    <subfield code="d">QS3</subfield>
+    <subfield code="d">HQD</subfield>
+    <subfield code="d">IUK</subfield>
+    <subfield code="d">T3Q</subfield>
+    <subfield code="d">EHH</subfield>
+    <subfield code="d">OCL</subfield>
+    <subfield code="d">OCLCO</subfield>
+    <subfield code="d">YBM</subfield>
+    <subfield code="d">MLSOD</subfield>
+    <subfield code="d">IAI</subfield>
+    <subfield code="d">OCLCO</subfield>
+    <subfield code="d">DLC</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="042">
+    <subfield code="a">lccopycat</subfield>
+  </datafield>
+  <datafield ind1="0" ind2="0" tag="050">
+    <subfield code="a">PZ7.H231323</subfield>
+    <subfield code="b">Pe 2020</subfield>
+  </datafield>
+  <datafield ind1="0" ind2="4" tag="082">
+    <subfield code="a">741.5973</subfield>
+    <subfield code="a">[E]</subfield>
+    <subfield code="2">23</subfield>
+  </datafield>
+  <datafield ind1="1" ind2=" " tag="100">
+    <subfield code="a">Harper, Charise Mericle,</subfield>
+    <subfield code="e">author,</subfield>
+    <subfield code="e">illustrator.</subfield>
+  </datafield>
+  <datafield ind1="1" ind2="0" tag="245">
+    <subfield code="a">Pepper &amp; Boo :</subfield>
+    <subfield code="b">a cat surprise! /</subfield>
+    <subfield code="c">by Charise Mericle Harper.</subfield>
+  </datafield>
+  <datafield ind1="3" ind2=" " tag="246">
+    <subfield code="a">Pepper and Boo : a cat surprise!</subfield>
+  </datafield>
+  <datafield ind1="3" ind2="0" tag="246">
+    <subfield code="a">Cat surprise!</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="250">
+    <subfield code="a">First edition.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="1" tag="264">
+    <subfield code="a">New York :</subfield>
+    <subfield code="b">Little, Brown and Company,</subfield>
+    <subfield code="c">2020.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="4" tag="264">
+    <subfield code="c">©2020</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="300">
+    <subfield code="a">57 pages :</subfield>
+    <subfield code="b">color illustrations ;</subfield>
+    <subfield code="c">24 cm.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="336">
+    <subfield code="a">text</subfield>
+    <subfield code="b">txt</subfield>
+    <subfield code="2">rdacontent</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="336">
+    <subfield code="a">still image</subfield>
+    <subfield code="b">sti</subfield>
+    <subfield code="2">rdacontent</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="337">
+    <subfield code="a">unmediated</subfield>
+    <subfield code="b">n</subfield>
+    <subfield code="2">rdamedia</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="338">
+    <subfield code="a">volume</subfield>
+    <subfield code="b">nc</subfield>
+    <subfield code="2">rdacarrier</subfield>
+  </datafield>
+  <datafield ind1="1" ind2=" " tag="490">
+    <subfield code="a">Pepper &amp; Boo ;</subfield>
+    <subfield code="v">[1]</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="520">
+    <subfield code="a">"Meet Pepper and Boo, two dogs who do not know much about the Cat. There is a lot to know about the Cat. Luckily, the Cat can explain. The Cat knows where and when to sleep. The Cat knows what and what not to eat. The Cat also knows that a cat can be happy to have housemates like Pepper and Boo. BOW-Wow-Meow. It's a cat surprise!" --</subfield>
+    <subfield code="c">Page 4 of cover.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="546">
+    <subfield code="a">In English.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="0" tag="650">
+    <subfield code="a">Dogs</subfield>
+    <subfield code="v">Juvenile fiction.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="0" tag="650">
+    <subfield code="a">Cats</subfield>
+    <subfield code="v">Juvenile fiction.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="0" tag="650">
+    <subfield code="a">Pets</subfield>
+    <subfield code="v">Juvenile fiction.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="0" tag="650">
+    <subfield code="a">Humorous stories.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="1" tag="650">
+    <subfield code="a">Dogs</subfield>
+    <subfield code="v">Fiction.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="1" tag="650">
+    <subfield code="a">Cats</subfield>
+    <subfield code="v">Fiction.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="1" tag="650">
+    <subfield code="a">Pets</subfield>
+    <subfield code="v">Fiction.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="1" tag="650">
+    <subfield code="a">Humorous stories.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="650">
+    <subfield code="a">Cats</subfield>
+    <subfield code="2">fast</subfield>
+    <subfield code="0">(OCoLC)fst00849374</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="650">
+    <subfield code="a">Dogs</subfield>
+    <subfield code="2">fast</subfield>
+    <subfield code="0">(OCoLC)fst00896265</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="650">
+    <subfield code="a">Humorous stories</subfield>
+    <subfield code="2">fast</subfield>
+    <subfield code="0">(OCoLC)fst00963818</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="650">
+    <subfield code="a">Pets</subfield>
+    <subfield code="2">fast</subfield>
+    <subfield code="0">(OCoLC)fst01059908</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="0" tag="655">
+    <subfield code="a">Easy readers.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="655">
+    <subfield code="a">Comics (Graphic works)</subfield>
+    <subfield code="2">fast</subfield>
+    <subfield code="0">(OCoLC)fst01921613</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="655">
+    <subfield code="a">Fiction</subfield>
+    <subfield code="2">fast</subfield>
+    <subfield code="0">(OCoLC)fst01423787</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="655">
+    <subfield code="a">Graphic novels</subfield>
+    <subfield code="2">fast</subfield>
+    <subfield code="0">(OCoLC)fst01726630</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="655">
+    <subfield code="a">Humorous comics</subfield>
+    <subfield code="2">fast</subfield>
+    <subfield code="0">(OCoLC)fst01921686</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="655">
+    <subfield code="a">Humorous fiction</subfield>
+    <subfield code="2">fast</subfield>
+    <subfield code="0">(OCoLC)fst01726649</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="655">
+    <subfield code="a">Juvenile works</subfield>
+    <subfield code="2">fast</subfield>
+    <subfield code="0">(OCoLC)fst01411637</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="655">
+    <subfield code="a">Readers (Publications)</subfield>
+    <subfield code="2">fast</subfield>
+    <subfield code="0">(OCoLC)fst01919959</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="655">
+    <subfield code="a">Humorous fiction.</subfield>
+    <subfield code="2">gsafd</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="655">
+    <subfield code="a">Humorous fiction.</subfield>
+    <subfield code="2">lcgft</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="655">
+    <subfield code="a">Humorous comics.</subfield>
+    <subfield code="2">lcgft</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="655">
+    <subfield code="a">Readers (Publications)</subfield>
+    <subfield code="2">lcgft</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="655">
+    <subfield code="a">Graphic novels.</subfield>
+    <subfield code="2">lcgft</subfield>
+  </datafield>
+  <datafield ind1="1" ind2=" " tag="800">
+    <subfield code="a">Harper, Charise Mericle.</subfield>
+    <subfield code="t">Pepper &amp; Boo.</subfield>
+  </datafield>
+</record>

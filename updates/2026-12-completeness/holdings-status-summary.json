@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "confirmed_scope": "source_snapshot_only",
+  "catalog_sha256": "aa59466eea34990f6909d3ca6c070f89d175d1b0ca375a1cfd495926d58f23e5",
+  "previous_sha256": "ec5c275659918e8096cc32cbd0a8b7fd683375f7924a1e78473f95ee5187fc50",
+  "snapshot_manifest_sha256": "89c330d6655fbf2bf0050481a279afd272c244a37fdb5c2b827ab6b6047f7bfa",
+  "decisions_sha256": "b65c9706ecd7ff62ee00ce021dd886dab6aba707a89821a64e84ea56bf8699f9",
+  "catalog_records": 53282,
+  "holding_links": 65913,
+  "totals": {
+    "confirmed": 50125,
+    "recheck": 15788
+  },
+  "institutions": {
+    "동빙고 어린이 영어도서관": {
+      "counts": {
+        "recheck": 4,
+        "confirmed": 287
+      },
+      "reasons": {
+        "isbn_absent_from_snapshot": 4,
+        "existing_english_edition_identity": 185,
+        "verified_edition_matches_existing_catalog": 3,
+        "verified_english_edition": 99
+      }
+    },
+    "별밭 작은도서관": {
+      "counts": {
+        "recheck": 145,
+        "confirmed": 172
+      },
+      "reasons": {
+        "baseline_title_author_or_publisher_conflict": 142,
+        "existing_english_edition_identity": 155,
+        "source_edition_conflict": 1,
+        "external_title_author_or_publisher_conflict": 2,
+        "verified_edition_matches_existing_catalog": 16,
+        "verified_evidence_links_catalog_alias": 1
+      }
+    },
+    "서빙고동 작은도서관": {
+      "counts": {
+        "recheck": 13,
+        "confirmed": 4
+      },
+      "reasons": {
+        "baseline_title_author_or_publisher_conflict": 12,
+        "existing_english_edition_identity": 4,
+        "external_title_author_or_publisher_conflict": 1
+      }
+    },
+    "서울특별시교육청남산도서관": {
+      "counts": {
+        "confirmed": 5249,
+        "recheck": 574
+      },
+      "reasons": {
+        "existing_english_edition_identity": 5242,
+        "baseline_title_author_or_publisher_conflict": 236,
+        "source_edition_conflict": 212,
+        "invalid_legacy_isbn": 126,
+        "verified_edition_matches_existing_catalog": 7
+      }
+    },
+    "서울특별시교육청용산도서관": {
+      "counts": {
+        "recheck": 3095,
+        "confirmed": 22205
+      },
+      "reasons": {
+        "baseline_title_author_or_publisher_conflict": 1572,
+        "existing_english_edition_identity": 22173,
+        "source_edition_conflict": 888,
+        "invalid_legacy_isbn": 620,
+        "set_edition": 13,
+        "verified_edition_matches_existing_catalog": 23,
+        "external_title_author_or_publisher_conflict": 2,
+        "verified_evidence_links_catalog_alias": 7,
+        "verified_english_edition": 2
+      }
+    },
+    "용산꿈나무도서관": {
+      "counts": {
+        "confirmed": 2930,
+        "recheck": 93
+      },
+      "reasons": {
+        "existing_english_edition_identity": 2916,
+        "baseline_title_author_or_publisher_conflict": 60,
+        "invalid_legacy_isbn": 19,
+        "source_edition_conflict": 11,
+        "set_edition": 1,
+        "verified_edition_matches_existing_catalog": 14,
+        "external_title_author_or_publisher_conflict": 2
+      }
+    },
+    "용암어린이영어도서관": {
+      "counts": {
+        "confirmed": 5892,
+        "recheck": 5753
+      },
+      "reasons": {
+        "existing_english_edition_identity": 5762,
+        "baseline_title_author_or_publisher_conflict": 5085,
+        "source_edition_conflict": 507,
+        "invalid_legacy_isbn": 161,
+        "verified_edition_matches_existing_catalog": 100,
+        "verified_evidence_links_catalog_alias": 26,
+        "verified_english_edition": 4
+      }
+    },
+    "이촌2동 작은도서관": {
+      "counts": {
+        "confirmed": 2
+      },
+      "reasons": {
+        "verified_edition_matches_existing_catalog": 2
+      }
+    },
+    "청소년 푸르미르 작은도서관": {
+      "counts": {
+        "recheck": 67,
+        "confirmed": 283
+      },
+      "reasons": {
+        "baseline_title_author_or_publisher_conflict": 64,
+        "existing_english_edition_identity": 263,
+        "source_edition_conflict": 1,
+        "verified_edition_matches_existing_catalog": 20,
+        "external_title_author_or_publisher_conflict": 2
+      }
+    },
+    "청파도서관": {
+      "counts": {
+        "recheck": 49,
+        "confirmed": 366
+      },
+      "reasons": {
+        "baseline_title_author_or_publisher_conflict": 38,
+        "existing_english_edition_identity": 364,
+        "isbn_absent_from_snapshot": 2,
+        "source_edition_conflict": 8,
+        "invalid_legacy_isbn": 1,
+        "verified_edition_matches_existing_catalog": 1,
+        "verified_evidence_links_catalog_alias": 1
+      }
+    },
+    "청파어린이영어도서관": {
+      "counts": {
+        "confirmed": 12720,
+        "recheck": 5980
+      },
+      "reasons": {
+        "existing_english_edition_identity": 12560,
+        "source_edition_conflict": 4892,
+        "baseline_title_author_or_publisher_conflict": 441,
+        "invalid_legacy_isbn": 647,
+        "verified_edition_matches_existing_catalog": 135,
+        "verified_evidence_links_catalog_alias": 15,
+        "verified_english_edition": 10
+      }
+    },
+    "한강로동 작은도서관": {
+      "counts": {
+        "confirmed": 2,
+        "recheck": 1
+      },
+      "reasons": {
+        "verified_edition_matches_existing_catalog": 2,
+        "external_title_author_or_publisher_conflict": 1
+      }
+    },
+    "회나무 작은도서관": {
+      "counts": {
+        "recheck": 13,
+        "confirmed": 12
+      },
+      "reasons": {
+        "source_edition_conflict": 1,
+        "baseline_title_author_or_publisher_conflict": 11,
+        "existing_english_edition_identity": 1,
+        "external_title_author_or_publisher_conflict": 1,
+        "verified_edition_matches_existing_catalog": 10,
+        "verified_evidence_links_catalog_alias": 1
+      }
+    },
+    "후암동 작은도서관 북앤캠프": {
+      "counts": {
+        "confirmed": 1,
+        "recheck": 1
+      },
+      "reasons": {
+        "verified_evidence_links_catalog_alias": 1,
+        "external_title_author_or_publisher_conflict": 1
+      }
+    }
+  },
+  "preservation": {
+    "previous_records": 53169,
+    "changed_or_removed_previous_records": 0,
+    "removed_previous_holdings": 0,
+    "previous_actual_ar_records": 20403,
+    "changed_or_removed_actual_ar_records": 0,
+    "all_previous_nonholding_values_preserved": true
+  },
+  "automatic_deletions": 0
+}

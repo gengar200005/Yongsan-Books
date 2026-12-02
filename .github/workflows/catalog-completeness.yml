@@ -1,0 +1,49 @@
+name: Catalog completeness checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  safety:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install beautifulsoup4==4.14.3 httpx==0.28.1 playwright==1.55.0
+      - run: python -m unittest discover -s automation/tests -v
+      - run: python -m unittest discover -s updates/2026-12-completeness -p 'test_*.py' -v
+      - name: Verify retained metadata and proof of every addition
+        run: python automation/verify_repository.py
+      - name: Catalog browser regression
+        if: github.event_name != 'push'
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 > /tmp/catalog-http.log 2>&1 &
+          curl -fsS --retry 8 --retry-connrefused http://127.0.0.1:8765/ -o /dev/null
+          python automation/catalog_browser.py http://127.0.0.1:8765/ --books books.json
+      - name: Verify the deployed GitHub Pages release
+        if: github.event_name == 'push'
+        run: |
+          site='https://gengar200005.github.io/Yongsan-Books/'
+          for attempt in {1..40}; do
+            if curl -fsS "${site}books.json?release=$GITHUB_SHA&attempt=$attempt" -o /tmp/published-books.json && cmp -s books.json /tmp/published-books.json; then
+              python automation/catalog_browser.py "$site" --books books.json
+              exit
+            fi
+            sleep 10
+          done
+          echo 'GitHub Pages still serves a different catalog' >&2
+          exit 1
+      - name: Verify official source discovery
+        if: github.event_name != 'push'
+        run: |
+          python automation/naru_sources.py --output /tmp/source-discovery
+          cat /tmp/source-discovery/discovery.json

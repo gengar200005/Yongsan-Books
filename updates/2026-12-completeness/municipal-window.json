@@ -1,0 +1,13 @@
+{
+  "institution": "YT",
+  "started_at": "2026-12-02T01:32:19.334873+00:00",
+  "complete_window": false,
+  "complete_collection": false,
+  "scope": "new_arrivals_3M",
+  "window_start": "2026.09.03",
+  "expected_total": 6493,
+  "last_completed_page": 115,
+  "observed_rows": 1150,
+  "unique_registration_numbers": 1150,
+  "duplicate_registration_numbers": 0
+}

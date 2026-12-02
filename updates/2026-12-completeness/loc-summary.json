@@ -1,0 +1,220 @@
+{
+  "candidate_isbns": 263,
+  "sources": [
+    {
+      "path": "loc/2001271441.xml",
+      "sha256": "41571e7d55d1c04ea67eda6262f35b3744735c6bb4b8b0c95f463b0fdd02ce0e",
+      "records": 1
+    },
+    {
+      "path": "loc/2002012436.xml",
+      "sha256": "d8676cee9888eccfb6e9b1649537ac0f73b4e4044acacdefde698430c7dffefa",
+      "records": 1
+    },
+    {
+      "path": "loc/2002013922.xml",
+      "sha256": "1176f8e040c7e4ecd99d4ad26eb2e491d09c4ed538ba62ed2b7bf0fd62585e4f",
+      "records": 1
+    },
+    {
+      "path": "loc/2002019062.xml",
+      "sha256": "4719df9ed7b070310c0151e7f938ac3583fc9375d2f90b10d31547a31fbf75af",
+      "records": 1
+    },
+    {
+      "path": "loc/2002585135.xml",
+      "sha256": "15b1bb83ff4f591bb9f83bd612b408c09619f49882adb15893a7473062e09041",
+      "records": 1
+    },
+    {
+      "path": "loc/2004556485.xml",
+      "sha256": "23a5943886e2ee83e706c5929e774a1c09521a3265db29f01bb471eabac0420a",
+      "records": 1
+    },
+    {
+      "path": "loc/2005014966.xml",
+      "sha256": "0b6a1d2af5f421d2a52ae6d4055217e80385eb370d9c7834945f57407be0fefe",
+      "records": 1
+    },
+    {
+      "path": "loc/2005272111.xml",
+      "sha256": "d9febbdaf022db111b776419cedba530c5d5a8932084edc98515c4bfae52892e",
+      "records": 1
+    },
+    {
+      "path": "loc/2005925437.xml",
+      "sha256": "ee1c83d6132d1360d61e03d0d9821702442d623e25e7a08e4c70e1171234027c",
+      "records": 1
+    },
+    {
+      "path": "loc/2006011911.xml",
+      "sha256": "ccb87be554d07592354fff104adde6079b49ac678a0b5172eaa667be5fa9ab22",
+      "records": 1
+    },
+    {
+      "path": "loc/2006032754.xml",
+      "sha256": "9ba03f45b4fa3316a841c2396e0257ffd446454913cbaf47c69d9b552201996d",
+      "records": 1
+    },
+    {
+      "path": "loc/2008022295.xml",
+      "sha256": "07885c6b32925cb0d58b6924d12ba69fb3c33c185301c88bfda719554e263823",
+      "records": 1
+    },
+    {
+      "path": "loc/2009013893.xml",
+      "sha256": "eb366b567ae75188d0e3636a3d67c5a8e675379b7d7954a2e7ac12dbdcd79c68",
+      "records": 1
+    },
+    {
+      "path": "loc/2009029470.xml",
+      "sha256": "56c9aacbd336f8d39869642ddc2c47b1a12e6e7a1ac506e8c7929ade97a82a42",
+      "records": 1
+    },
+    {
+      "path": "loc/2010014781.xml",
+      "sha256": "5889120077c52fb3de529d420060e9552ace52d3f1ccb8e12b381ca1d1dc3f07",
+      "records": 1
+    },
+    {
+      "path": "loc/2010018987.xml",
+      "sha256": "d3dbad99fd399394e3052a6ac68f1c7bed9bda1c90d8ef12b7c955cf1352e04c",
+      "records": 1
+    },
+    {
+      "path": "loc/2010920536.xml",
+      "sha256": "03e3641ceb0cec0a5df8c042f8a16d52126e76f42666604a055a54be895bdc79",
+      "records": 1
+    },
+    {
+      "path": "loc/2010941502.xml",
+      "sha256": "83e0b1d6e157a75021cb2449b38c3139be18348fb34ef79b44ba9894fe206359",
+      "records": 1
+    },
+    {
+      "path": "loc/2011036847.xml",
+      "sha256": "03cc632f584107fc0fd54df0a849a082400c7a31e354d1c9d0028d0889ca72ef",
+      "records": 1
+    },
+    {
+      "path": "loc/2012935080.xml",
+      "sha256": "dca05a529aed67ee83c563629076fe2f0c071e33e340c8fdf54d9e5537577535",
+      "records": 1
+    },
+    {
+      "path": "loc/2013016383.xml",
+      "sha256": "956a0901211f7cebdfbd84e40b0cfa0ff05fe150916b8efd22d956f894c1e8f7",
+      "records": 1
+    },
+    {
+      "path": "loc/2013042633.xml",
+      "sha256": "fa6488194d1b9160817f31f55fc44a82c57dd6d6570afa199ec4ff290b7eace8",
+      "records": 1
+    },
+    {
+      "path": "loc/2013955667.xml",
+      "sha256": "9dd576276fcd114063f40294fcbe4cad28c0d503f7a76d7e63bee9ff6ef2f33f",
+      "records": 1
+    },
+    {
+      "path": "loc/2014013402.xml",
+      "sha256": "ad3fd0756ceae8aeb9a94f9ce32860083075e4c8bd2fa53005b58e2dccd60fd1",
+      "records": 1
+    },
+    {
+      "path": "loc/2014025759.xml",
+      "sha256": "9e68495da0922d2238d33ca9fd3021d214acc369a20f9e85beb05e637cf673f8",
+      "records": 1
+    },
+    {
+      "path": "loc/2014047751.xml",
+      "sha256": "fcb26d4c0417b44be1dad358187960343c0cda5fa4d505a9fd01b310d7ea277d",
+      "records": 1
+    },
+    {
+      "path": "loc/2015018148.xml",
+      "sha256": "d76deb018e3ffef7bb8fc87ff4e28e297fa44ff1a61e880039e1cb69170a67ef",
+      "records": 1
+    },
+    {
+      "path": "loc/2015024963.xml",
+      "sha256": "0a2c4109f2eb73dd71fecf3bea48c7074fff17290ddd79fb13557ed92173d4ff",
+      "records": 1
+    },
+    {
+      "path": "loc/2015025425.xml",
+      "sha256": "89b471cf734d17839b681f70c6c9840ebc79915515d758d14724162b4edc1f6c",
+      "records": 1
+    },
+    {
+      "path": "loc/2015049602.xml",
+      "sha256": "b15f8b9d65e874128084b938b51d167820061b47ca3e87aa1f96da6390ee3ec1",
+      "records": 1
+    },
+    {
+      "path": "loc/2015049766.xml",
+      "sha256": "6d1e5328a0ede6548f29888b156a0c0850b12a586564b14f6597fa1bb7cba166",
+      "records": 1
+    },
+    {
+      "path": "loc/2020931082.xml",
+      "sha256": "756eea7547f322836e4958b548fe035df5503579b7117921173d928050ce9367",
+      "records": 1
+    },
+    {
+      "path": "loc/2025041280.xml",
+      "sha256": "5c70bbecd114cdb0f9e1355103bcca6dfffc840d31a5f01eb3a6878e53d4b525",
+      "records": 1
+    },
+    {
+      "path": "loc/75122803.xml",
+      "sha256": "a7b989e8e9408b6b6fcca6efdc6e530d3bc1ea67180cb305e55b2b1cd62a9769",
+      "records": 1
+    },
+    {
+      "path": "loc/90201472.xml",
+      "sha256": "5216367631604b0e4d6d66e1f2117db3d141dab880b53277d77047ee6206b457",
+      "records": 1
+    },
+    {
+      "path": "loc/94042425.xml",
+      "sha256": "a73a45a1281ee625661667509bac9a41430a4dd133f2752a18647cb29533a264",
+      "records": 1
+    },
+    {
+      "path": "loc/95013234.xml",
+      "sha256": "e1b717651d5de5573d1ec1762e6d5e62f7e5a1bcc35871916f600cc159bc8dd4",
+      "records": 1
+    },
+    {
+      "path": "loc/95033231.xml",
+      "sha256": "7804e95391db00e59fbdc25f04087e321b04a78877ac905776f02b94a3cdff5a",
+      "records": 1
+    },
+    {
+      "path": "loc/98052887.xml",
+      "sha256": "5b0265837869cc480450c9c7068a0ba5ecf053ba8a3a111c266eb2dc06713b20",
+      "records": 1
+    },
+    {
+      "path": "loc/99027021.xml",
+      "sha256": "5ca1c91db41c500e06fc162e3a73d554a6c31d86054624b7be5bae777cc6f559",
+      "records": 1
+    },
+    {
+      "path": "loc/99053528.xml",
+      "sha256": "db7559b9bc40e266fc002106c0a687c3c57bb63172c50d44763326c0ee5211a2",
+      "records": 1
+    },
+    {
+      "path": "loc/99604789.xml",
+      "sha256": "e33cd6e9f788809eb6b76eeda9ed94794fc7cba05d6836f4f3b07c3277d2a454",
+      "records": 1
+    }
+  ],
+  "matched_isbns": 40,
+  "statuses": {
+    "verified": 17,
+    "review": 23
+  }
+}
