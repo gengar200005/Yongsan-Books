@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "confirmed_scope": "source_snapshot_only",
+  "catalog_sha256": "e0c2b23045eaee23d828ca7dbd318f5f42e28dbdd9d7b30bbfd138096900b4aa",
+  "previous_sha256": "e0c2b23045eaee23d828ca7dbd318f5f42e28dbdd9d7b30bbfd138096900b4aa",
+  "snapshot_manifest_sha256": "5e331c1e65dcee9861a5a12c38ca64ca61947c9bfade923410ba972cd3d6eeac",
+  "decisions_sha256": "bda6dcfa265ecab4ccdd1699d3a9cb265ab6bd08abee37e6c9074b5abcda4e31",
+  "catalog_records": 56428,
+  "holding_links": 70173,
+  "totals": {
+    "recheck": 65648,
+    "confirmed": 4525
+  },
+  "institutions": {
+    "동빙고 어린이 영어도서관": {
+      "counts": {
+        "confirmed": 4525,
+        "recheck": 25
+      },
+      "reasons": {
+        "existing_english_edition_identity": 4493,
+        "baseline_title_author_or_publisher_conflict": 23,
+        "source_edition_conflict": 1,
+        "verified_edition_matches_existing_catalog": 32,
+        "external_title_author_or_publisher_conflict": 1
+      }
+    },
+    "별밭 작은도서관": {
+      "counts": {
+        "recheck": 317
+      },
+      "reasons": {
+        "institution_outside_snapshot": 317
+      }
+    },
+    "서빙고동 작은도서관": {
+      "counts": {
+        "recheck": 17
+      },
+      "reasons": {
+        "institution_outside_snapshot": 17
+      }
+    },
+    "서울특별시교육청남산도서관": {
+      "counts": {
+        "recheck": 5823
+      },
+      "reasons": {
+        "institution_outside_snapshot": 5697,
+        "invalid_legacy_isbn": 126
+      }
+    },
+    "서울특별시교육청용산도서관": {
+      "counts": {
+        "recheck": 25300
+      },
+      "reasons": {
+        "institution_outside_snapshot": 24680,
+        "invalid_legacy_isbn": 620
+      }
+    },
+    "용산꿈나무도서관": {
+      "counts": {
+        "recheck": 3023
+      },
+      "reasons": {
+        "institution_outside_snapshot": 3004,
+        "invalid_legacy_isbn": 19
+      }
+    },
+    "용암어린이영어도서관": {
+      "counts": {
+        "recheck": 11645
+      },
+      "reasons": {
+        "institution_outside_snapshot": 11484,
+        "invalid_legacy_isbn": 161
+      }
+    },
+    "이촌2동 작은도서관": {
+      "counts": {
+        "recheck": 2
+      },
+      "reasons": {
+        "institution_outside_snapshot": 2
+      }
+    },
+    "청소년 푸르미르 작은도서관": {
+      "counts": {
+        "recheck": 350
+      },
+      "reasons": {
+        "institution_outside_snapshot": 350
+      }
+    },
+    "청파도서관": {
+      "counts": {
+        "recheck": 415
+      },
+      "reasons": {
+        "institution_outside_snapshot": 414,
+        "invalid_legacy_isbn": 1
+      }
+    },
+    "청파어린이영어도서관": {
+      "counts": {
+        "recheck": 18701
+      },
+      "reasons": {
+        "institution_outside_snapshot": 18054,
+        "invalid_legacy_isbn": 647
+      }
+    },
+    "한강로동 작은도서관": {
+      "counts": {
+        "recheck": 3
+      },
+      "reasons": {
+        "institution_outside_snapshot": 3
+      }
+    },
+    "회나무 작은도서관": {
+      "counts": {
+        "recheck": 25
+      },
+      "reasons": {
+        "institution_outside_snapshot": 25
+      }
+    },
+    "후암동 작은도서관 북앤캠프": {
+      "counts": {
+        "recheck": 2
+      },
+      "reasons": {
+        "institution_outside_snapshot": 2
+      }
+    }
+  },
+  "preservation": {
+    "previous_records": 56428,
+    "changed_or_removed_previous_records": 0,
+    "removed_previous_holdings": 0,
+    "previous_actual_ar_records": 20403,
+    "changed_or_removed_actual_ar_records": 0,
+    "all_previous_nonholding_values_preserved": true
+  },
+  "automatic_deletions": 0
+}
