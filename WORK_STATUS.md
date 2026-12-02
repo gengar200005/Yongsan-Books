@@ -2,9 +2,9 @@
 
 ## 2026-12-02 동빙고 MARC 반영 및 운영 갱신
 
-- 최신 장서 수록은 전체 56,428종, 소장 연결 70,159건, 동빙고 4,536종이다. 기존 AR 확인 20,403종을 보존했다. [장서 반영 PR #5](https://github.com/gengar200005/Yongsan-Books/pull/5) · [공식 상세 이동 및 월간 운영 PR #6](https://github.com/gengar200005/Yongsan-Books/pull/6)
-- 공식 MARC 3,391건과 구립 신착 검색 650쪽 6,493건은 [원본 보존본](https://github.com/gengar200005/Yongsan-Books/releases/tag/dongbingo-source-46788682976-1)을 사용한다. 같은 범위를 다시 모을 필요가 없다. 확보한 유효 고유 ISBN 6,003개 중 1,467개는 근거 추가 확인이 필요하다. 동빙고 링크와 출판사 확인 Lexile은 운영 앱에 반영됐다.
-- [최종 보고서](updates/runs/2026-12-02-dongbingo-recovery/REPORT.md)에 도서관별 수치, 보류 사유, 시험 실행, 배포 커밋을 기록한다. [월간 워크플로](https://github.com/gengar200005/Yongsan-Books/actions/workflows/catalog-monthly.yml)는 원본 백업을 복원하고 검증된 증분을 검토 브랜치에 보존한다.
+- 최신 장서 수록은 전체 56,428종, 소장 연결 70,173건, 동빙고 4,550종이다. 기존 AR 확인 20,403종을 보존했다. [장서 반영 PR #5](https://github.com/gengar200005/Yongsan-Books/pull/5) · [공식 상세 이동 및 월간 운영 PR #6](https://github.com/gengar200005/Yongsan-Books/pull/6)
+- 공식 MARC 3,391건과 구립 신착 검색 650쪽 6,493건은 [원본 보존본](https://github.com/gengar200005/Yongsan-Books/releases/tag/dongbingo-source-46788682976-1)을 사용한다. 같은 범위를 다시 모을 필요가 없다. 확보한 유효 고유 ISBN 6,003개 중 1,453개는 근거 추가 확인이 필요하다. 동빙고 링크와 출판사 확인 Lexile은 운영 앱에 반영됐다.
+- [최종 보고서](updates/runs/2026-12-02-dongbingo-recovery/REPORT.md)에 도서관별 수치, 보류 사유, 시험 실행, 배포 커밋을 기록한다. [월간 워크플로](https://github.com/gengar200005/Yongsan-Books/actions/workflows/catalog-monthly.yml)는 원본 백업을 복원하고 검증된 증분을 검토 브랜치에 보존한다. [재시험](https://github.com/gengar200005/Yongsan-Books/actions/runs/46828661764)은 공식 MARC를 대조한 추가 소장 14건을 검증했다. 자동 PR 생성은 저장소 권한에서 차단되어 [PR #8](https://github.com/gengar200005/Yongsan-Books/pull/8)을 직접 열었다.
 
 ## 2026-12-01 판정 배치
 
