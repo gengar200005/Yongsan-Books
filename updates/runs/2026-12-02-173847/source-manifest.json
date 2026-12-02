@@ -1,0 +1,29 @@
+{
+  "source": "No new Naru monthly snapshots",
+  "files": [
+    {
+      "library_code": "municipal:YT",
+      "library_name": "동빙고 어린이 영어도서관",
+      "data_month": "2026-12",
+      "published_date": "2026-12-02",
+      "source_url": "https://www.yslibrary.or.kr/small/menu/10179/program/30076/searchNewResultList.do?searchType=NEW&searchCategory=ALL&searchLibrary=YT&searchKdc=ALL&searchRoom=&searchPeriod=3M&searchSort=SHELF_DATE&searchOrder=DESC&currentPageNo=1&viewStatus=IMAGE&recKey=&bookKey=&publishFormCode=",
+      "source_page": "https://www.yslibrary.or.kr/small/menu/10179/program/30076/searchNew.do",
+      "archive_path": "dongbingo/holdings.json",
+      "source_rows": 6493,
+      "row_count_excluding_header": 6493,
+      "bytes": 8062979,
+      "sha256": "2988411f5b54727d7ac516db09d07efb2f87e94f55b5d90e1d3ca9ed211994f8",
+      "valid_isbn_rows": 6433,
+      "valid_isbn_mentions": 6433,
+      "rows_without_valid_isbn": 60,
+      "scope": "recent_three_months",
+      "complete_window": true,
+      "expected_window_records": 6493,
+      "captured_pages": 650,
+      "complete_collection": false,
+      "window_start": "2026.09.03"
+    }
+  ],
+  "file_count": 1,
+  "total_rows_excluding_headers": 6493
+}
