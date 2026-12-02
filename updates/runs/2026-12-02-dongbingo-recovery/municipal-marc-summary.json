@@ -1,0 +1,11 @@
+{
+  "candidates": 3391,
+  "requested": 3391,
+  "processed": 3391,
+  "decision_counts": {
+    "verified:eng": 3259,
+    "review:eng": 132
+  },
+  "complete_requested_batch": true,
+  "failures": []
+}
