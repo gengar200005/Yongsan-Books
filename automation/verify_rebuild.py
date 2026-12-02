@@ -23,8 +23,7 @@ RELEASE = ROOT / "updates/2026-12-completeness"
 BASELINE = "50d8c95941a3dcb10e5669e5ebbe40eac5b4ce12"
 
 
-def extract_municipal(archive, work):
-    receipt = json.loads((RELEASE / "source-archive.json").read_bytes())
+def extract_municipal(archive, work, receipt):
     with archive.open("rb") as stream:
         if hashlib.file_digest(stream, "sha256").hexdigest() != receipt["sha256"]:
             raise ValueError("Municipal archive hash differs from the release")
@@ -42,19 +41,31 @@ def extract_municipal(archive, work):
             destination.write_bytes(source.read(item))
 
 
-def verify(work, source_zip, municipal_zip):
+def verify(work, source_zip, municipal_zip, release):
+    receipt = json.loads((release / "source-archive.json").read_bytes())
     baseline = work / "baseline.json"
-    baseline.write_bytes(subprocess.check_output(["git", "show", f"{BASELINE}:books.json"], cwd=ROOT))
-    extract_municipal(municipal_zip, work)
+    commit = receipt.get("baseline_commit", BASELINE)
+    marc_commit = receipt.get("marc_baseline_commit", commit)
+    for value in (commit, marc_commit):
+        if not re.fullmatch(r"[a-f0-9]{40}", value):
+            raise ValueError("Expected a full baseline commit SHA")
+    baseline.write_bytes(subprocess.check_output(["git", "show", f"{commit}:books.json"], cwd=ROOT))
+    marc_baseline = work / "marc-baseline.json"
+    marc_baseline.write_bytes(subprocess.check_output(["git", "show", f"{marc_commit}:books.json"], cwd=ROOT))
+    extract_municipal(municipal_zip, work, receipt)
     municipal = work / "dongbingo"
     marc = work / "marc"
     checkpoint = json.loads((municipal / "checkpoint.json").read_bytes())
-    evidence = list(csv.DictReader((marc / "edition-evidence.csv").open(encoding="utf-8")))
+    proof_snapshot = release / "municipal-marc-evidence.csv"
+    if not proof_snapshot.exists():
+        proof_snapshot = marc / "edition-evidence.csv"
+    with proof_snapshot.open(encoding="utf-8") as stream:
+        evidence = list(csv.DictReader(stream))
     collect_holdings([
         "--output", str(municipal), "--offline", "--expected-total",
         str(checkpoint["expected_total"]), "--max-pages", str(checkpoint["last_completed_page"]),
     ])
-    collect_marc(municipal / "holdings.json", baseline, marc, offline=True)
+    collect_marc(municipal / "holdings.json", marc_baseline, marc, offline=True)
     with (marc / "edition-evidence.csv").open(encoding="utf-8") as stream:
         if list(csv.DictReader(stream)) != evidence:
             raise ValueError("Cached primary MARC does not reproduce the edition evidence")
@@ -67,7 +78,7 @@ def verify(work, source_zip, municipal_zip):
         allow_partial=not checkpoint["complete_window"],
     )
     for name in ("holdings-patch.json", "integrity-report.json", "addition-evidence.json"):
-        if json.loads((proposal / name).read_bytes()) != json.loads((RELEASE / name).read_bytes()):
+        if json.loads((proposal / name).read_bytes()) != json.loads((release / name).read_bytes()):
             raise ValueError("Rebuilt proposal differs from " + name)
     print("Rebuilt release matches reviewed patch and all addition proofs:", result)
 
@@ -76,6 +87,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source-zip", type=Path)
     parser.add_argument("--municipal-zip", type=Path, required=True)
+    parser.add_argument("--release-dir", type=Path, default=RELEASE)
     args = parser.parse_args()
     with tempfile.TemporaryDirectory(prefix="yongsan-completeness-") as temp:
-        verify(Path(temp), args.source_zip, args.municipal_zip)
+        verify(Path(temp), args.source_zip, args.municipal_zip, args.release_dir)

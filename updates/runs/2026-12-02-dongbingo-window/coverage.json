@@ -1,0 +1,11 @@
+{
+  "registered_records": 6493,
+  "valid_unique_isbns": 6003,
+  "missing_or_invalid_isbn_records": 60,
+  "matching_original_catalog_isbns": 2612,
+  "outside_original_catalog_isbns": 3391,
+  "opening_plan_isbns": 4094,
+  "opening_plan_observed": 3974,
+  "opening_plan_not_seen": 120,
+  "original_four_seen": 4
+}

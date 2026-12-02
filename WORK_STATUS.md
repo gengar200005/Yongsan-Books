@@ -35,3 +35,5 @@ python -B updates/2026-12/rebuild.py --source-zip /path/to/Yongsan_Books_Update_
 - [월간 검토 워크플로](.github/workflows/catalog-monthly.yml)는 매월 2일과 5일 오전 7시 17분 한국시간에 정보나루 새 자료를 조회한다. 구립 신착 수집과 MARC 증분 확인을 거쳐 검토용 초안 PR을 만들고, 확인한 원본과 수집 체크포인트를 GitHub Releases에 보존한다. GitHub Actions에 PR 생성 권한이 필요하다.
 
 - 전체 검색 창 수집 실행이 성공하면 [후속 검토 워크플로](.github/workflows/catalog-recovery-review.yml)가 현재 main에 대한 추가분만 판정하고 검증한 뒤 초안 PR을 연다. 기존 소장 보존과 도서관별 출처 보고서를 포함한다.
+
+- [동빙고 신착 검색 전체 대조](updates/runs/2026-12-02-dongbingo-window/REPORT.md)에서 650쪽 6,493건을 보존했다. 유효 고유 ISBN 6,003개 중 앱 수록 1,390종이다. 원본 ZIP을 받아 재현할 때는 `verify_rebuild.py`에 `--release-dir updates/runs/2026-12-02-dongbingo-window`를 추가한다. 동빙고 신규 판본의 MARC 검증은 후속 실행에서 진행한다.
