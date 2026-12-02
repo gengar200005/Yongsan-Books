@@ -1,6 +1,7 @@
 name: Stage the verified Dongbingo MARC additions
 on:
-  workflow_dispatch:
+  push:
+    branches: [work/stage-dongbingo-marc-20261202]
 permissions:
   contents: write
 jobs:
