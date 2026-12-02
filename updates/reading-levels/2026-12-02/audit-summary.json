@@ -1,0 +1,430 @@
+{
+  "legacy_ar_rematching": {
+    "exact_isbn_collisions": 0,
+    "title_author_candidates_total": 1363,
+    "title_author_candidates_in_pilot": 16,
+    "verified_same_text_promotions": 0
+  },
+  "catalog_coverage": {
+    "all": {
+      "total": 56428,
+      "ar_official": 20403,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 32406,
+      "ar_missing": 3619,
+      "lexile_official": 7,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 45085,
+      "lexile_missing": 11336,
+      "ar_legacy_official_without_row_source": 20403,
+      "lexile_without_row_source": 45085
+    },
+    "동빙고 어린이 영어도서관": {
+      "total": 4550,
+      "ar_official": 815,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 459,
+      "ar_missing": 3276,
+      "lexile_official": 3,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 1090,
+      "lexile_missing": 3457,
+      "ar_legacy_official_without_row_source": 815,
+      "lexile_without_row_source": 1090
+    },
+    "별밭 작은도서관": {
+      "total": 317,
+      "ar_official": 186,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 112,
+      "ar_missing": 19,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 265,
+      "lexile_missing": 52,
+      "ar_legacy_official_without_row_source": 186,
+      "lexile_without_row_source": 265
+    },
+    "서빙고동 작은도서관": {
+      "total": 17,
+      "ar_official": 8,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 8,
+      "ar_missing": 1,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 9,
+      "lexile_missing": 8,
+      "ar_legacy_official_without_row_source": 8,
+      "lexile_without_row_source": 9
+    },
+    "서울특별시교육청남산도서관": {
+      "total": 5823,
+      "ar_official": 993,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 4822,
+      "ar_missing": 8,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 5806,
+      "lexile_missing": 17,
+      "ar_legacy_official_without_row_source": 993,
+      "lexile_without_row_source": 5806
+    },
+    "서울특별시교육청용산도서관": {
+      "total": 25300,
+      "ar_official": 10617,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 14649,
+      "ar_missing": 34,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 21509,
+      "lexile_missing": 3791,
+      "ar_legacy_official_without_row_source": 10617,
+      "lexile_without_row_source": 21509
+    },
+    "용산꿈나무도서관": {
+      "total": 3023,
+      "ar_official": 1391,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 1616,
+      "ar_missing": 16,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 2643,
+      "lexile_missing": 380,
+      "ar_legacy_official_without_row_source": 1391,
+      "lexile_without_row_source": 2643
+    },
+    "용암어린이영어도서관": {
+      "total": 11645,
+      "ar_official": 5497,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 6018,
+      "ar_missing": 130,
+      "lexile_official": 3,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 9689,
+      "lexile_missing": 1953,
+      "ar_legacy_official_without_row_source": 5497,
+      "lexile_without_row_source": 9689
+    },
+    "이촌2동 작은도서관": {
+      "total": 2,
+      "ar_official": 0,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 0,
+      "ar_missing": 2,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 0,
+      "lexile_missing": 2,
+      "ar_legacy_official_without_row_source": 0,
+      "lexile_without_row_source": 0
+    },
+    "청소년 푸르미르 작은도서관": {
+      "total": 350,
+      "ar_official": 258,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 70,
+      "ar_missing": 22,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 319,
+      "lexile_missing": 31,
+      "ar_legacy_official_without_row_source": 258,
+      "lexile_without_row_source": 319
+    },
+    "청파도서관": {
+      "total": 415,
+      "ar_official": 156,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 257,
+      "ar_missing": 2,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 385,
+      "lexile_missing": 30,
+      "ar_legacy_official_without_row_source": 156,
+      "lexile_without_row_source": 385
+    },
+    "청파어린이영어도서관": {
+      "total": 18701,
+      "ar_official": 8835,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 9704,
+      "ar_missing": 162,
+      "lexile_official": 1,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 15170,
+      "lexile_missing": 3530,
+      "ar_legacy_official_without_row_source": 8835,
+      "lexile_without_row_source": 15170
+    },
+    "한강로동 작은도서관": {
+      "total": 3,
+      "ar_official": 0,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 0,
+      "ar_missing": 3,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 0,
+      "lexile_missing": 3,
+      "ar_legacy_official_without_row_source": 0,
+      "lexile_without_row_source": 0
+    },
+    "회나무 작은도서관": {
+      "total": 25,
+      "ar_official": 10,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 3,
+      "ar_missing": 12,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 12,
+      "lexile_missing": 13,
+      "ar_legacy_official_without_row_source": 10,
+      "lexile_without_row_source": 12
+    },
+    "후암동 작은도서관 북앤캠프": {
+      "total": 2,
+      "ar_official": 0,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 0,
+      "ar_missing": 2,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 0,
+      "lexile_missing": 2,
+      "ar_legacy_official_without_row_source": 0,
+      "lexile_without_row_source": 0
+    }
+  },
+  "historical_sha256": "3cb3d1102ce9dce6d4da60d74fd367950f6686cf502be403c4951b308793396f",
+  "historical_ar_accuracy": {
+    "excluded": {},
+    "groups": {
+      "1_to_3.5": {
+        "n": 9831,
+        "mae": 0.718,
+        "median_ae": 0.6,
+        "hit_rate_pct": {
+          "0.3": 31.37,
+          "0.5": 47.06,
+          "1.0": 75.5
+        },
+        "signed_bias": -0.31,
+        "overestimated": 3158,
+        "underestimated": 6184,
+        "exact": 489
+      },
+      "above_3.5_to_6": {
+        "n": 8784,
+        "mae": 1.147,
+        "median_ae": 1.0,
+        "hit_rate_pct": {
+          "0.3": 19.32,
+          "0.5": 30.21,
+          "1.0": 53.19
+        },
+        "signed_bias": -0.859,
+        "overestimated": 1726,
+        "underestimated": 6839,
+        "exact": 219
+      },
+      "above_6": {
+        "n": 1295,
+        "mae": 2.153,
+        "median_ae": 2.0,
+        "hit_rate_pct": {
+          "0.3": 5.1,
+          "0.5": 7.8,
+          "1.0": 19.77
+        },
+        "signed_bias": -1.926,
+        "overestimated": 143,
+        "underestimated": 1145,
+        "exact": 7
+      },
+      "all": {
+        "n": 20403,
+        "mae": 0.991,
+        "median_ae": 0.8,
+        "hit_rate_pct": {
+          "0.3": 24.44,
+          "0.5": 37.28,
+          "1.0": 62.6
+        },
+        "signed_bias": -0.627,
+        "overestimated": 5466,
+        "underestimated": 14194,
+        "exact": 743
+      },
+      "below_1": {
+        "n": 493,
+        "mae": 0.623,
+        "median_ae": 0.6,
+        "hit_rate_pct": {
+          "0.3": 28.4,
+          "0.5": 45.84,
+          "1.0": 85.8
+        },
+        "signed_bias": 0.608,
+        "overestimated": 439,
+        "underestimated": 26,
+        "exact": 28
+      },
+      "interest_level_LG": {
+        "n": 13612,
+        "mae": 0.935,
+        "median_ae": 0.8,
+        "hit_rate_pct": {
+          "0.3": 25.31,
+          "0.5": 38.6,
+          "1.0": 64.03
+        },
+        "signed_bias": -0.646,
+        "overestimated": 3393,
+        "underestimated": 9706,
+        "exact": 513
+      },
+      "동빙고 어린이 영어도서관": {
+        "n": 815,
+        "mae": 0.714,
+        "median_ae": 0.5,
+        "hit_rate_pct": {
+          "0.3": 35.21,
+          "0.5": 51.66,
+          "1.0": 77.67
+        },
+        "signed_bias": -0.14,
+        "overestimated": 352,
+        "underestimated": 406,
+        "exact": 57
+      },
+      "용암어린이영어도서관": {
+        "n": 5497,
+        "mae": 1.011,
+        "median_ae": 0.8,
+        "hit_rate_pct": {
+          "0.3": 25.41,
+          "0.5": 37.09,
+          "1.0": 61.25
+        },
+        "signed_bias": -0.718,
+        "overestimated": 1372,
+        "underestimated": 3924,
+        "exact": 201
+      },
+      "청파어린이영어도서관": {
+        "n": 8835,
+        "mae": 0.96,
+        "median_ae": 0.7,
+        "hit_rate_pct": {
+          "0.3": 26.54,
+          "0.5": 39.93,
+          "1.0": 64.87
+        },
+        "signed_bias": -0.62,
+        "overestimated": 2423,
+        "underestimated": 6032,
+        "exact": 380
+      }
+    }
+  },
+  "pilot": {
+    "n": 500,
+    "ar_official_missing": 322,
+    "lexile_official_missing": 499,
+    "strata_overlap": {
+      "용암어린이영어도서관": 189,
+      "chapter_title": 46,
+      "picture_book_title": 55,
+      "estimated": 393,
+      "other_series_or_unclassified": 460,
+      "동빙고 어린이 영어도서관": 130,
+      "dongbingo_missing_both": 103,
+      "without_raw_levels": 107,
+      "청파어린이영어도서관": 155,
+      "early_reading_proxy": 315,
+      "nonfiction_or_subject": 71,
+      "preferred_series": 40,
+      "reader_title": 41
+    },
+    "sources": {
+      "cached_loc": {
+        "cached_records": 42,
+        "cached_521_fields": 11,
+        "cached_526_fields": 0,
+        "exact_isbn_sample_matches": 0,
+        "matched_521_fields": 0,
+        "matched_526_fields": 0,
+        "ar_candidates": [],
+        "lexile_candidates": [],
+        "live_requests": 0
+      },
+      "cached_municipal": {
+        "cached_records": 3391,
+        "cached_521_fields": 0,
+        "cached_526_fields": 0,
+        "exact_isbn_sample_matches": 20,
+        "matched_521_fields": 0,
+        "matched_526_fields": 0,
+        "ar_candidates": [],
+        "lexile_candidates": [],
+        "live_requests": 0
+      }
+    },
+    "published_ar_added": 0,
+    "published_lexile_added": 0
+  },
+  "early_reading": {
+    "official_ar_1_to_3_5": 9831,
+    "legacy_ar_estimate_1_to_3_5": 18792,
+    "official_lexile_200_to_500": 2,
+    "legacy_lexile_conversion_200_to_500": 10404,
+    "pilot_early_proxy": 315
+  },
+  "monthly_reading_offline_replay": {
+    "new_isbns": 3146,
+    "exact_reviewed_cache_matches": 2,
+    "edition_check_candidates": 16,
+    "official_ar_available": 0,
+    "official_lexile_available": 2,
+    "live_lookup_requests": 0,
+    "live_lookup_status": "no_approved_score_provider",
+    "model_status": "no_validated_licensed_model"
+  }
+}

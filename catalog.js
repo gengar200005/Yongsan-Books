@@ -1,6 +1,6 @@
 // Coverage dates refer to saved holdings. Loan responses are displayed separately.
 const CATALOG = {
-  release: '2026-12-02-155710',
+  release: '2026-12-02-reading-levels',
   checked: '2026-12-02',
   dongbingo: '동빙고 어린이 영어도서관',
   municipalSearch: 'https://www.yslibrary.or.kr/small/menu/10178/program/30075/searchSimple.do',
@@ -109,9 +109,60 @@ async function checkLoan(isbn) {
   area.append(time);
 }
 
-// Publisher-confirmed Lexile is keyed by exact edition ISBN. The overlay leaves
-// the preserved raw catalog and its AR verification flags intact.
-async function loadPublisherLexile(books) {
+
+const LEVEL_LABELS = {
+  official: '공식 확인',
+  reference: '동일 본문 판본 참조',
+  model: '모델 추정',
+  legacy_estimate: '기존 AI 추정',
+  missing: '미확인',
+};
+
+function readingLevelKind(book, metric) {
+  if (metric === 'ar' && book.arE === true) return 'official';
+  const value = metric === 'ar' ? book.ar : book.lx;
+  return book[metric + 'Evidence']?.kind || (value > 0 ? 'legacy_estimate' : 'missing');
+}
+
+function lexileBadge(book) {
+  if (!book.lxLabel) return book.lx > 0 ? '환산 ' + book.lx + 'L' : '';
+  const kind = readingLevelKind(book, 'lexile');
+  const prefix = { official: '공식', reference: '참조', model: '추정' }[kind];
+  return prefix ? prefix + ' ' + book.lxLabel : book.lxLabel;
+}
+
+function lexileSortValue(book) {
+  return book.lxLabel || book.lx > 0 ? book.lx : -10000;
+}
+
+function readingSourceUrl(source) {
+  try {
+    const url = new URL(source);
+    if (url.protocol === 'https:' && !url.username && !url.password) return url.href;
+  } catch {
+    return null;
+  }
+  return null;
+}
+
+function lexileNumber(label) {
+  const parts = /^(?:(BR)([0-9]{1,4})|(?:AD|HL|IG|NC|GN)?(0|[1-9][0-9]{0,3}))L$/.exec(label);
+  if (!parts) return null;
+  return parts[1] ? -Number(parts[2]) : Number(parts[3]);
+}
+
+function readingLevelIsbn(raw) {
+  const isbn = String(raw).replace(/[-\s]/g, '').toUpperCase();
+  if (validLoanIsbn(isbn)) return isbn;
+  if (!/^\d{9}[0-9X]$/.test(isbn)) return null;
+  const values = [...isbn].map(c => c === 'X' ? 10 : Number(c));
+  if (values.reduce((sum, digit, i) => sum + digit * (10 - i), 0) % 11) return null;
+  const prefix = '978' + isbn.slice(0, 9);
+  const sum = [...prefix].reduce((total, digit, i) => total + Number(digit) * (i % 2 ? 3 : 1), 0);
+  return prefix + ((10 - sum % 10) % 10);
+}
+
+async function loadReadingLevels(books) {
   let levels;
   try {
     const response = await fetch('./reading-levels.json?v=' + CATALOG.release, {
@@ -123,15 +174,28 @@ async function loadPublisherLexile(books) {
     return;
   }
   for (const book of books) {
-    if (book.lx > 0 || !validLoanIsbn(book.isbn)) continue;
-    const entry = levels?.[book.isbn];
-    const match = /^(?:AD|HL|IG|NC|GN)?([1-9]\d{1,3})L$/.exec(entry?.lexile);
-    if (!match || typeof entry.source !== 'string') continue;
-    let url;
-    try { url = new URL(entry.source); } catch { continue; }
-    if (url.protocol !== 'https:' || url.username || url.password) continue;
-    book.lx = Number(match[1]);
-    book.lxLabel = entry.lexile;
-    book.lxSource = url.href;
+    const entry = levels?.[readingLevelIsbn(book.isbn)];
+    if (!entry) continue;
+    if (book.arE !== true) {
+      const ar = entry.arEvidence;
+      if (ar && ['official', 'reference', 'model'].includes(ar.kind)
+          && readingSourceUrl(ar.source) && Number.isFinite(ar.value) && ar.value > 0
+          && (ar.kind !== 'model' || !(book.ar > 0))) {
+        book.ar = ar.value;
+        book.arE = ar.kind === 'official';
+        book.arEvidence = ar;
+      }
+    }
+    const lx = entry.lexileEvidence || {
+      kind: 'official', value: entry.lexile, source: entry.source, checked: entry.checked, publisher: true,
+    };
+    const source = readingSourceUrl(lx.source);
+    const value = lexileNumber(lx.value);
+    if (source && value !== null && ['official', 'reference', 'model'].includes(lx.kind)
+        && (lx.kind !== 'model' || !(book.lx > 0))) {
+      book.lx = value;
+      book.lxLabel = lx.value;
+      book.lexileEvidence = { ...lx, source };
+    }
   }
 }
