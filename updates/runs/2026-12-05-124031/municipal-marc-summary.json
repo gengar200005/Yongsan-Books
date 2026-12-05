@@ -1,0 +1,12 @@
+{
+  "candidates": 3097,
+  "requested": 405,
+  "processed": 405,
+  "deferred_by_batch_limit": 2692,
+  "decision_counts": {
+    "verified:eng": 265,
+    "review:eng": 140
+  },
+  "complete_requested_batch": true,
+  "failures": []
+}

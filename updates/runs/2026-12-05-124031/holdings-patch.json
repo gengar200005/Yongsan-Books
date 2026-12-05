@@ -1,0 +1,2054 @@
+{
+  "baseline_sha256": "e0c2b23045eaee23d828ca7dbd318f5f42e28dbdd9d7b30bbfd138096900b4aa",
+  "baseline_records": 56428,
+  "existing_holdings_additions": {
+    "9780141439471": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780439622486": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780451526816": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780451529756": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780451530042": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780451530820": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780516246413": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780516249711": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780516255064": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780590466639": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780689710681": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780689866210": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780736817165": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780736817189": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780736817240": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780736828680": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780736852692": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780823981021": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780823981038": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780823981045": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780823981052": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780823981755": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9780823982035": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404266865": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404267541": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404267954": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404268234": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404268272": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404268319": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404268357": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404268395": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404268555": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404269866": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404269989": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404270022": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404270145": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404270220": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404270268": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404270466": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404270541": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404271289": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404271609": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404271685": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404272002": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404272088": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404272248": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404272323": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781404272644": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781406352481": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781416903369": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781416951315": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781481425704": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781586537968": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781586539696": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781604729467": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781606945377": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781606945384": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781619637245": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781619638907": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781665927055": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781665928472": [
+      "동빙고 어린이 영어도서관"
+    ],
+    "9781665933520": [
+      "동빙고 어린이 영어도서관"
+    ]
+  },
+  "new_books": [
+    {
+      "t": "Total winner!",
+      "a": "Smith, James",
+      "isbn": "9780008497217",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Action hero!",
+      "a": "Smith, James",
+      "isbn": "9780008497248",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Double trouble!",
+      "a": "Smith, James",
+      "isbn": "9780008610135",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) wind in the willows",
+      "a": "Grahame, Kenneth",
+      "isbn": "9780008726614",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "All my sons: a drama in three acts",
+      "a": "Miller, Arthur",
+      "isbn": "9780141185460",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Who wants to be a poodle, I don't",
+      "a": "Child, Lauren",
+      "isbn": "9780141502465",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Let's go!",
+      "a": "Irving, Dianne",
+      "isbn": "9780153503375",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Where are you max?",
+      "a": "Noonan, Diana",
+      "isbn": "9780153503382",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Dad can tap!",
+      "a": "Williams, Nick",
+      "isbn": "9780153503399",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Look out, Mack!",
+      "a": "Meharry, Dot",
+      "isbn": "9780153503405",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Tom and Jill",
+      "a": "Cartwright, Pauline",
+      "isbn": "9780153503412",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "My home map",
+      "a": "Mcgregor, Stuart",
+      "isbn": "9780153503429",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Fox gets help",
+      "a": "Young, Helen",
+      "isbn": "9780153503436",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Jim's job",
+      "a": "Fitzgerald, Maggie",
+      "isbn": "9780153503443",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Dogs can't kick",
+      "a": "Mark, Aiden",
+      "isbn": "9780153503450",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Use your feet!",
+      "a": "Pert, Di",
+      "isbn": "9780153503467",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) pond",
+      "a": "McMillan, Dawn",
+      "isbn": "9780153503474",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) gold eggs",
+      "a": "Simons, Mark",
+      "isbn": "9780153503481",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "From chick to hen",
+      "a": "King, Emmett",
+      "isbn": "9780153503498",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Carl can run",
+      "a": "Dean, Warwick",
+      "isbn": "9780153503597",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Susan L. Roth",
+      "a": "Morgan, Margaret",
+      "isbn": "9780153503603",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Room for a friend",
+      "a": "Webb, Paul",
+      "isbn": "9780153503825",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) animal painter",
+      "a": "Parks, Josephine",
+      "isbn": "9780153503832",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Muffin surprise",
+      "a": "Lewis, Jack",
+      "isbn": "9780153503849",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Duck starts a story",
+      "a": "Hensley, Ryan",
+      "isbn": "9780153503856",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "In the desert",
+      "a": "Forest, Penny Lee",
+      "isbn": "9780153503863",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Kate's missing frog",
+      "a": "Moore, Sarah",
+      "isbn": "9780153503870",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "We're going to make a hut",
+      "a": "Lily, Marie",
+      "isbn": "9780153503887",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "On my street",
+      "a": "James, Mitchell",
+      "isbn": "9780153503894",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) mystery of the green apples",
+      "a": "McMillan, Dawn",
+      "isbn": "9780153503900",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Let's look at animals",
+      "a": "Rattenbury, Emma",
+      "isbn": "9780153503917",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Dog goes to the sea",
+      "a": "Edward, Robin",
+      "isbn": "9780153503924",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) family and the baby whale",
+      "a": "Hales, Isaac",
+      "isbn": "9780153503931",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "I am a pot",
+      "a": "Wills, Linda",
+      "isbn": "9780153503948",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) greet house",
+      "a": "Browne, Lily",
+      "isbn": "9780153503955",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Better than AJ",
+      "a": "Cartwright, Pauline",
+      "isbn": "9780153503979",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(A) surprise for sqirrel and rabbit",
+      "a": "Meharry, Dot",
+      "isbn": "9780153503986",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Ben and sooty",
+      "a": "Cartwright, Pauline",
+      "isbn": "9780153503993",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Cats",
+      "a": "Noonan, Diana",
+      "isbn": "9780153504006",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "News from the market",
+      "a": "Scott, Derek",
+      "isbn": "9780153504013",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Nancy lopez super golfer",
+      "a": "Woodward, Janet",
+      "isbn": "9780153504044",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Grandma's rain song",
+      "a": "McMillan, Dawn",
+      "isbn": "9780153504051",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Why Raven is black",
+      "a": "Parker, Jay",
+      "isbn": "9780153504068",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Apples for sheep and goat",
+      "a": "Johns, Rachel",
+      "isbn": "9780153504075",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "At the police station",
+      "a": "Noonan, Diana",
+      "isbn": "9780153504082",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Lucia's gift",
+      "a": "Douglas, Quinn",
+      "isbn": "9780153504099",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Having fun",
+      "a": "Douglas, Quinn",
+      "isbn": "9780153504174",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) hamster escape",
+      "a": "Mclntyre, Conor",
+      "isbn": "9780153504181",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Mountain babies",
+      "a": "Petrie, Elise",
+      "isbn": "9780153504198",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(A) going away present",
+      "a": "Conway, Jack",
+      "isbn": "9780153504273",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(A) new painting",
+      "a": "Coulter, Lynne",
+      "isbn": "9780153504280",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Hannah's dance",
+      "a": "Mead, Kate",
+      "isbn": "9780153504297",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Music is about sounds",
+      "a": "Shaw, Lauris",
+      "isbn": "9780153504372",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Thomas alva edison",
+      "a": "Maxwell, Jordan",
+      "isbn": "9780153504389",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "What's my pet?",
+      "a": "Beuck, Maria",
+      "isbn": "9780153504396",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) books sale",
+      "a": "Webster, Al",
+      "isbn": "9780153504402",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "No more fish!",
+      "a": "McMillan, Dawn",
+      "isbn": "9780153504419",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) penguin",
+      "a": "Tanner, Jesse",
+      "isbn": "9780153504426",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Mountain gorillas",
+      "a": "Raymond, Dean",
+      "isbn": "9780153504433",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "At the library",
+      "a": "Johns, Rachel",
+      "isbn": "9780153504440",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Just like the moon",
+      "a": "McMillan, Dawn",
+      "isbn": "9780153504457",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Let's look at gems",
+      "a": "Mitchell, Ainslie",
+      "isbn": "9780153504471",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Abalone and the sea",
+      "a": "Harris, Jake",
+      "isbn": "9780153504488",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Family trip",
+      "a": "Margaret, Jamie",
+      "isbn": "9780153504495",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) princess bride",
+      "a": "Goldman, William",
+      "isbn": "9780156035217",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) trial",
+      "a": "Kafka, Franz",
+      "isbn": "9780199238293",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Long day's journey into nigth",
+      "a": "O'Neill, Eugene",
+      "isbn": "9780224610735",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Black brother, Black brother",
+      "a": "Rhodes, Jewell Parker",
+      "isbn": "9780316493796",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "My Ántonia: and related readings",
+      "a": "Cather, Willa",
+      "isbn": "9780395775394",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) souls of black folk: and related readings",
+      "a": "Du Bois, W. E. B",
+      "isbn": "9780395901076",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "1, 2, 3 in the box",
+      "a": "Tarlow, Ellen",
+      "isbn": "9780439676601",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "We read",
+      "a": "Blevins, Wiley",
+      "isbn": "9780439680004",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Mouse's hide-and-seek words: a phonics reader",
+      "a": "Heling, Kathryn",
+      "isbn": "9780439680646",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Twenty years at Hull-House: with autobiographical notes",
+      "a": "Addams, Jane",
+      "isbn": "9780451527394",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(A) connecticut yankee in King Arthur's court",
+      "a": "Twain, Mark",
+      "isbn": "9780451529589",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Rob roy",
+      "a": "Scott, Walter",
+      "isbn": "9780451530516",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Robinson crusoe",
+      "a": "Defoe, Daniel",
+      "isbn": "9780451530776",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) mayor df casterbridge",
+      "a": "Hardy, Thomas",
+      "isbn": "9780451530929",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Paradise lost & paradise regained",
+      "a": "Milton, John",
+      "isbn": "9780451531643",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "20,000 leagues under the sea",
+      "a": "Verne, Jules",
+      "isbn": "9780451531698",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Who lives in the Arctic?",
+      "a": "Canizares, Susan",
+      "isbn": "9780545565424",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Reaching out",
+      "a": "Jiménez, Francisco",
+      "isbn": "9780547250304",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Crime and punishment",
+      "a": "Dostoevsky, Fyodor",
+      "isbn": "9780553211757",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Heart of darkness: and the secret sharer",
+      "a": "Conrad, Joseph",
+      "isbn": "9780553212143",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Bobo and pup-pup. 2, Let's make cake!",
+      "a": "Madan, Vikram",
+      "isbn": "9780593120682",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Bobo and pup-pup. 3, The funny book",
+      "a": "Madan, Vikram",
+      "isbn": "9780593562802",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Bobo and pup-pup. 4, Hatch an egg",
+      "a": "Madan, Vikram",
+      "isbn": "9780593562840",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Pencil & eraser. 1, We Have a Dull-Emma!",
+      "a": "Alvarado, Jenny",
+      "isbn": "9780593699768",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) art of cross-examination",
+      "a": "Wellman, Francis L",
+      "isbn": "9780684843049",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Watership down",
+      "a": "Adams, Richard",
+      "isbn": "9780743277709",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Hamlet",
+      "a": "Shakespeare, William",
+      "isbn": "9780743477123",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "MacBeth",
+      "a": "Shakespeare, William",
+      "isbn": "9780743482790",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Richard III",
+      "a": "Shakespeare, William",
+      "isbn": "9780743482844",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) great car clean-out",
+      "a": "Mahy, Margaret",
+      "isbn": "9780790317809",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Journey to the center of the earth",
+      "a": "Verne, Jules",
+      "isbn": "9780812504712",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "White Fang",
+      "a": "London, Jack",
+      "isbn": "9780812505122",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Owl and penguin",
+      "a": "Madan, Vikram",
+      "isbn": "9780823456062",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Owl and penguin best day ever",
+      "a": "Madan, Vikram",
+      "isbn": "9780823456789",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Owl and penguin here and there",
+      "a": "Madan, Vikram",
+      "isbn": "9780823461738",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(A) secret in time",
+      "a": "Nicholls, Sally",
+      "isbn": "9780857639141",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Baby-sitters little sister. 8, Karen's sleepover",
+      "a": "Martin, Ann M",
+      "isbn": "9781338762549",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Baby-sitters little sister. 9, Karen's grandmothers",
+      "a": "Martin, Ann M",
+      "isbn": "9781339005034",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Baby-sitters little sister. 10, Karen's prize",
+      "a": "Martin, Ann M",
+      "isbn": "9781339005072",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Baby-sitters little sister. 11, Karen's ghost",
+      "a": "Martin, Ann M",
+      "isbn": "9781339005102",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Baby-sitters little sister. 12, Karen's surprise",
+      "a": "Martin, Ann M",
+      "isbn": "9781339005133",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Pick a pine tree",
+      "a": "Toht, Patricia",
+      "isbn": "9781406379778",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Beware of the storybook wolves",
+      "a": "Child, Lauren",
+      "isbn": "9781408314807",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Steve jobs: Thinking differently",
+      "a": "Lakin, Patricia",
+      "isbn": "9781442453937",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Two problems for Sophia",
+      "a": "Averbeck, Jim",
+      "isbn": "9781481477888",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Rising: a Shabbat baking story",
+      "a": "Ludwig, Sidura",
+      "isbn": "9781529522624",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Ice dragon",
+      "a": "Quinn, Jordan",
+      "isbn": "9781534484801",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Tater tales. 2, (The) king of the world!",
+      "a": "Clanton, Ben",
+      "isbn": "9781534493223",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "That's my book! and other stories",
+      "a": "Yoon, Salina",
+      "isbn": "9781619638945",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) dead of light",
+      "a": "Quinn, Jordan",
+      "isbn": "9781665940337",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Tater tales. 3, (The) sneakiest in the world!",
+      "a": "Clanton, Ben",
+      "isbn": "9781665964302",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Restless ruins",
+      "a": "Quinn, Jordan",
+      "isbn": "9781665966177",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Scaredy squirrel in a nutshell",
+      "a": "Watt, Melanie",
+      "isbn": "9781774880432",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Scaredy squirrel gets a surprise",
+      "a": "Watt, Melanie",
+      "isbn": "9781774883334",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Scaredy squirrel gets festive",
+      "a": "Watt, Melanie",
+      "isbn": "9781774886434",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(A) Christmas in time",
+      "a": "Nicholls, Sally",
+      "isbn": "9781788007337",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(A) chase in time",
+      "a": "Nicholls, Sally",
+      "isbn": "9781788008662",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Little seed",
+      "a": "Dexet, Hector",
+      "isbn": "9781836270140",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "You're my little sunshine",
+      "a": "Edwards, Nicola",
+      "isbn": "9781838914417",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "You're my little baby boo",
+      "a": "Edwards, Nicola",
+      "isbn": "9781838915537",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "You're my little Christmas cookie",
+      "a": "Edwards, Nicola",
+      "isbn": "9781838915896",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "You're my little mama bear",
+      "a": "Edwards, Nicola",
+      "isbn": "9781838916695",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "You're my little sweet pea",
+      "a": "Edwards, Nicola",
+      "isbn": "9781838917685",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "You're my little papa bear",
+      "a": "Edwards, Nicola",
+      "isbn": "9781838919498",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "You're my little pumpkin pie",
+      "a": "Edwards, Nicola",
+      "isbn": "9781848577152",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "You're my little snuggle bear",
+      "a": "Edwards, Nicola",
+      "isbn": "9781848579729",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Wishy-washy ice cream",
+      "a": "Cowley, Joy",
+      "isbn": "9781927185278",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Joe's run",
+      "a": "Cowley, Joy",
+      "isbn": "9781927185445",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Race",
+      "a": "Cowley, Joy",
+      "isbn": "9781927186220",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Story",
+      "a": "Cowley, Joy",
+      "isbn": "9781927186237",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Chocolate",
+      "a": "Cowley, Joy",
+      "isbn": "9781927186244",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Singing",
+      "a": "Cowley, Joy",
+      "isbn": "9781927186251",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Jackets",
+      "a": "Cowley, Joy",
+      "isbn": "9781927186268",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Lemonade",
+      "a": "Cowley, Joy",
+      "isbn": "9781927186282",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Cookie",
+      "a": "Cowley, Joy",
+      "isbn": "9781927186299",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Lollipop",
+      "a": "Cowley, Joy",
+      "isbn": "9781927186305",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Cornflakes",
+      "a": "Cowley, Joy",
+      "isbn": "9781927186312",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Egg",
+      "a": "Cowley, Joy",
+      "isbn": "9781927186329",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Buttons",
+      "a": "Cowley, Joy",
+      "isbn": "9781927186336",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Puddle",
+      "a": "Cowley, Joy",
+      "isbn": "9781927186343",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) boy billionaire: Mark Zuckerberg in his own words",
+      "a": "Zuckerberg, Mark",
+      "isbn": "9781932841763",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Cool cars!",
+      "a": "Lyunch, Emma",
+      "isbn": "9788945097897",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "Cat on the run. 3, in hidden layers!",
+      "a": "Blabey, Aaron",
+      "isbn": "9789813435193",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) robot makers. book 3, Coding camp chaos",
+      "a": "Podoal Friend",
+      "isbn": "9798765623442",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) robot makers. book 4, Next-level competition",
+      "a": "Podoal Friend",
+      "isbn": "9798765623459",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) robot makers. book 5, Robots can dance?",
+      "a": "Podoal Friend",
+      "isbn": "9798765628058",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) robot makers. book 6, Robot dance fever",
+      "a": "Podoal Friend",
+      "isbn": "9798765628065",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) robot makers. book 7, the shocking internet broadcast",
+      "a": "Podoal Friend",
+      "isbn": "9798765661178",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) robot makers. book 8, we are robot makers",
+      "a": "Podoal Friend",
+      "isbn": "9798765661185",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) robot makers. book 9, United as one",
+      "a": "Podoal Friend",
+      "isbn": "9798765671399",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    },
+    {
+      "t": "(The) robot makers. book 10, The final showdown",
+      "a": "Podoal Friend",
+      "isbn": "9798765671405",
+      "lb": [
+        "동빙고 어린이 영어도서관"
+      ],
+      "ar": 0,
+      "arE": false,
+      "tp": "Other",
+      "lx": 0
+    }
+  ]
+}

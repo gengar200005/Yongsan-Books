@@ -1,0 +1,1634 @@
+{
+  "new_isbns": 155,
+  "exact_reviewed_cache_matches": 0,
+  "edition_check_candidates": 0,
+  "official_ar_available": 0,
+  "official_lexile_available": 0,
+  "live_lookup_requests": 0,
+  "live_lookup_status": "no_approved_score_provider",
+  "model_status": "no_validated_licensed_model",
+  "coverage": {
+    "all": {
+      "total": 56583,
+      "ar_official": 20403,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 32406,
+      "ar_missing": 3774,
+      "lexile_official": 7,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 45085,
+      "lexile_missing": 11491,
+      "ar_legacy_official_without_row_source": 20403,
+      "lexile_without_row_source": 45085
+    },
+    "동빙고 어린이 영어도서관": {
+      "total": 4767,
+      "ar_official": 853,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 483,
+      "ar_missing": 3431,
+      "lexile_official": 3,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 1140,
+      "lexile_missing": 3624,
+      "ar_legacy_official_without_row_source": 853,
+      "lexile_without_row_source": 1140
+    },
+    "별밭 작은도서관": {
+      "total": 317,
+      "ar_official": 186,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 112,
+      "ar_missing": 19,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 265,
+      "lexile_missing": 52,
+      "ar_legacy_official_without_row_source": 186,
+      "lexile_without_row_source": 265
+    },
+    "서빙고동 작은도서관": {
+      "total": 17,
+      "ar_official": 8,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 8,
+      "ar_missing": 1,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 9,
+      "lexile_missing": 8,
+      "ar_legacy_official_without_row_source": 8,
+      "lexile_without_row_source": 9
+    },
+    "서울특별시교육청남산도서관": {
+      "total": 5823,
+      "ar_official": 993,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 4822,
+      "ar_missing": 8,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 5806,
+      "lexile_missing": 17,
+      "ar_legacy_official_without_row_source": 993,
+      "lexile_without_row_source": 5806
+    },
+    "서울특별시교육청용산도서관": {
+      "total": 25300,
+      "ar_official": 10617,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 14649,
+      "ar_missing": 34,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 21509,
+      "lexile_missing": 3791,
+      "ar_legacy_official_without_row_source": 10617,
+      "lexile_without_row_source": 21509
+    },
+    "용산꿈나무도서관": {
+      "total": 3023,
+      "ar_official": 1391,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 1616,
+      "ar_missing": 16,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 2643,
+      "lexile_missing": 380,
+      "ar_legacy_official_without_row_source": 1391,
+      "lexile_without_row_source": 2643
+    },
+    "용암어린이영어도서관": {
+      "total": 11645,
+      "ar_official": 5497,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 6018,
+      "ar_missing": 130,
+      "lexile_official": 3,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 9689,
+      "lexile_missing": 1953,
+      "ar_legacy_official_without_row_source": 5497,
+      "lexile_without_row_source": 9689
+    },
+    "이촌2동 작은도서관": {
+      "total": 2,
+      "ar_official": 0,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 0,
+      "ar_missing": 2,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 0,
+      "lexile_missing": 2,
+      "ar_legacy_official_without_row_source": 0,
+      "lexile_without_row_source": 0
+    },
+    "청소년 푸르미르 작은도서관": {
+      "total": 350,
+      "ar_official": 258,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 70,
+      "ar_missing": 22,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 319,
+      "lexile_missing": 31,
+      "ar_legacy_official_without_row_source": 258,
+      "lexile_without_row_source": 319
+    },
+    "청파도서관": {
+      "total": 415,
+      "ar_official": 156,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 257,
+      "ar_missing": 2,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 385,
+      "lexile_missing": 30,
+      "ar_legacy_official_without_row_source": 156,
+      "lexile_without_row_source": 385
+    },
+    "청파어린이영어도서관": {
+      "total": 18701,
+      "ar_official": 8835,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 9704,
+      "ar_missing": 162,
+      "lexile_official": 1,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 15170,
+      "lexile_missing": 3530,
+      "ar_legacy_official_without_row_source": 8835,
+      "lexile_without_row_source": 15170
+    },
+    "한강로동 작은도서관": {
+      "total": 3,
+      "ar_official": 0,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 0,
+      "ar_missing": 3,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 0,
+      "lexile_missing": 3,
+      "ar_legacy_official_without_row_source": 0,
+      "lexile_without_row_source": 0
+    },
+    "회나무 작은도서관": {
+      "total": 25,
+      "ar_official": 10,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 3,
+      "ar_missing": 12,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 12,
+      "lexile_missing": 13,
+      "ar_legacy_official_without_row_source": 10,
+      "lexile_without_row_source": 12
+    },
+    "후암동 작은도서관 북앤캠프": {
+      "total": 2,
+      "ar_official": 0,
+      "ar_reference": 0,
+      "ar_model": 0,
+      "ar_legacy_estimate": 0,
+      "ar_missing": 2,
+      "lexile_official": 0,
+      "lexile_reference": 0,
+      "lexile_model": 0,
+      "lexile_legacy_estimate": 0,
+      "lexile_missing": 2,
+      "ar_legacy_official_without_row_source": 0,
+      "lexile_without_row_source": 0
+    }
+  },
+  "entries": [
+    {
+      "isbn": "9780008497217",
+      "title": "Total winner!",
+      "author": "Smith, James",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780008497248",
+      "title": "Action hero!",
+      "author": "Smith, James",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780008610135",
+      "title": "Double trouble!",
+      "author": "Smith, James",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780008726614",
+      "title": "(The) wind in the willows",
+      "author": "Grahame, Kenneth",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780141185460",
+      "title": "All my sons: a drama in three acts",
+      "author": "Miller, Arthur",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780141502465",
+      "title": "Who wants to be a poodle, I don't",
+      "author": "Child, Lauren",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503375",
+      "title": "Let's go!",
+      "author": "Irving, Dianne",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503382",
+      "title": "Where are you max?",
+      "author": "Noonan, Diana",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503399",
+      "title": "Dad can tap!",
+      "author": "Williams, Nick",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503405",
+      "title": "Look out, Mack!",
+      "author": "Meharry, Dot",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503412",
+      "title": "Tom and Jill",
+      "author": "Cartwright, Pauline",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503429",
+      "title": "My home map",
+      "author": "Mcgregor, Stuart",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503436",
+      "title": "Fox gets help",
+      "author": "Young, Helen",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503443",
+      "title": "Jim's job",
+      "author": "Fitzgerald, Maggie",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503450",
+      "title": "Dogs can't kick",
+      "author": "Mark, Aiden",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503467",
+      "title": "Use your feet!",
+      "author": "Pert, Di",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503474",
+      "title": "(The) pond",
+      "author": "McMillan, Dawn",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503481",
+      "title": "(The) gold eggs",
+      "author": "Simons, Mark",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503498",
+      "title": "From chick to hen",
+      "author": "King, Emmett",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503597",
+      "title": "Carl can run",
+      "author": "Dean, Warwick",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503603",
+      "title": "Susan L. Roth",
+      "author": "Morgan, Margaret",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503825",
+      "title": "Room for a friend",
+      "author": "Webb, Paul",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503832",
+      "title": "(The) animal painter",
+      "author": "Parks, Josephine",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503849",
+      "title": "Muffin surprise",
+      "author": "Lewis, Jack",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503856",
+      "title": "Duck starts a story",
+      "author": "Hensley, Ryan",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503863",
+      "title": "In the desert",
+      "author": "Forest, Penny Lee",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503870",
+      "title": "Kate's missing frog",
+      "author": "Moore, Sarah",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503887",
+      "title": "We're going to make a hut",
+      "author": "Lily, Marie",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503894",
+      "title": "On my street",
+      "author": "James, Mitchell",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503900",
+      "title": "(The) mystery of the green apples",
+      "author": "McMillan, Dawn",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503917",
+      "title": "Let's look at animals",
+      "author": "Rattenbury, Emma",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503924",
+      "title": "Dog goes to the sea",
+      "author": "Edward, Robin",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503931",
+      "title": "(The) family and the baby whale",
+      "author": "Hales, Isaac",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503948",
+      "title": "I am a pot",
+      "author": "Wills, Linda",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503955",
+      "title": "(The) greet house",
+      "author": "Browne, Lily",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503979",
+      "title": "Better than AJ",
+      "author": "Cartwright, Pauline",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503986",
+      "title": "(A) surprise for sqirrel and rabbit",
+      "author": "Meharry, Dot",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153503993",
+      "title": "Ben and sooty",
+      "author": "Cartwright, Pauline",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504006",
+      "title": "Cats",
+      "author": "Noonan, Diana",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504013",
+      "title": "News from the market",
+      "author": "Scott, Derek",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504044",
+      "title": "Nancy lopez super golfer",
+      "author": "Woodward, Janet",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504051",
+      "title": "Grandma's rain song",
+      "author": "McMillan, Dawn",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504068",
+      "title": "Why Raven is black",
+      "author": "Parker, Jay",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504075",
+      "title": "Apples for sheep and goat",
+      "author": "Johns, Rachel",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504082",
+      "title": "At the police station",
+      "author": "Noonan, Diana",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504099",
+      "title": "Lucia's gift",
+      "author": "Douglas, Quinn",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504174",
+      "title": "Having fun",
+      "author": "Douglas, Quinn",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504181",
+      "title": "(The) hamster escape",
+      "author": "Mclntyre, Conor",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504198",
+      "title": "Mountain babies",
+      "author": "Petrie, Elise",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504273",
+      "title": "(A) going away present",
+      "author": "Conway, Jack",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504280",
+      "title": "(A) new painting",
+      "author": "Coulter, Lynne",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504297",
+      "title": "Hannah's dance",
+      "author": "Mead, Kate",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504372",
+      "title": "Music is about sounds",
+      "author": "Shaw, Lauris",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504389",
+      "title": "Thomas alva edison",
+      "author": "Maxwell, Jordan",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504396",
+      "title": "What's my pet?",
+      "author": "Beuck, Maria",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504402",
+      "title": "(The) books sale",
+      "author": "Webster, Al",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504419",
+      "title": "No more fish!",
+      "author": "McMillan, Dawn",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504426",
+      "title": "(The) penguin",
+      "author": "Tanner, Jesse",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504433",
+      "title": "Mountain gorillas",
+      "author": "Raymond, Dean",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504440",
+      "title": "At the library",
+      "author": "Johns, Rachel",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504457",
+      "title": "Just like the moon",
+      "author": "McMillan, Dawn",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504471",
+      "title": "Let's look at gems",
+      "author": "Mitchell, Ainslie",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504488",
+      "title": "Abalone and the sea",
+      "author": "Harris, Jake",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780153504495",
+      "title": "Family trip",
+      "author": "Margaret, Jamie",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780156035217",
+      "title": "(The) princess bride",
+      "author": "Goldman, William",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780199238293",
+      "title": "(The) trial",
+      "author": "Kafka, Franz",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780224610735",
+      "title": "Long day's journey into nigth",
+      "author": "O'Neill, Eugene",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780316493796",
+      "title": "Black brother, Black brother",
+      "author": "Rhodes, Jewell Parker",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780395775394",
+      "title": "My Ántonia: and related readings",
+      "author": "Cather, Willa",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780395901076",
+      "title": "(The) souls of black folk: and related readings",
+      "author": "Du Bois, W. E. B",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780439676601",
+      "title": "1, 2, 3 in the box",
+      "author": "Tarlow, Ellen",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780439680004",
+      "title": "We read",
+      "author": "Blevins, Wiley",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780439680646",
+      "title": "Mouse's hide-and-seek words: a phonics reader",
+      "author": "Heling, Kathryn",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780451527394",
+      "title": "Twenty years at Hull-House: with autobiographical notes",
+      "author": "Addams, Jane",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780451529589",
+      "title": "(A) connecticut yankee in King Arthur's court",
+      "author": "Twain, Mark",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780451530516",
+      "title": "Rob roy",
+      "author": "Scott, Walter",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780451530776",
+      "title": "Robinson crusoe",
+      "author": "Defoe, Daniel",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780451530929",
+      "title": "(The) mayor df casterbridge",
+      "author": "Hardy, Thomas",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780451531643",
+      "title": "Paradise lost & paradise regained",
+      "author": "Milton, John",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780451531698",
+      "title": "20,000 leagues under the sea",
+      "author": "Verne, Jules",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780545565424",
+      "title": "Who lives in the Arctic?",
+      "author": "Canizares, Susan",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780547250304",
+      "title": "Reaching out",
+      "author": "Jiménez, Francisco",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780553211757",
+      "title": "Crime and punishment",
+      "author": "Dostoevsky, Fyodor",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780553212143",
+      "title": "Heart of darkness: and the secret sharer",
+      "author": "Conrad, Joseph",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780593120682",
+      "title": "Bobo and pup-pup. 2, Let's make cake!",
+      "author": "Madan, Vikram",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780593562802",
+      "title": "Bobo and pup-pup. 3, The funny book",
+      "author": "Madan, Vikram",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780593562840",
+      "title": "Bobo and pup-pup. 4, Hatch an egg",
+      "author": "Madan, Vikram",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780593699768",
+      "title": "Pencil & eraser. 1, We Have a Dull-Emma!",
+      "author": "Alvarado, Jenny",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780684843049",
+      "title": "(The) art of cross-examination",
+      "author": "Wellman, Francis L",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780743277709",
+      "title": "Watership down",
+      "author": "Adams, Richard",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780743477123",
+      "title": "Hamlet",
+      "author": "Shakespeare, William",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780743482790",
+      "title": "MacBeth",
+      "author": "Shakespeare, William",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780743482844",
+      "title": "Richard III",
+      "author": "Shakespeare, William",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780790317809",
+      "title": "(The) great car clean-out",
+      "author": "Mahy, Margaret",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780812504712",
+      "title": "Journey to the center of the earth",
+      "author": "Verne, Jules",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780812505122",
+      "title": "White Fang",
+      "author": "London, Jack",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780823456062",
+      "title": "Owl and penguin",
+      "author": "Madan, Vikram",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780823456789",
+      "title": "Owl and penguin best day ever",
+      "author": "Madan, Vikram",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780823461738",
+      "title": "Owl and penguin here and there",
+      "author": "Madan, Vikram",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9780857639141",
+      "title": "(A) secret in time",
+      "author": "Nicholls, Sally",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781338762549",
+      "title": "Baby-sitters little sister. 8, Karen's sleepover",
+      "author": "Martin, Ann M",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781339005034",
+      "title": "Baby-sitters little sister. 9, Karen's grandmothers",
+      "author": "Martin, Ann M",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781339005072",
+      "title": "Baby-sitters little sister. 10, Karen's prize",
+      "author": "Martin, Ann M",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781339005102",
+      "title": "Baby-sitters little sister. 11, Karen's ghost",
+      "author": "Martin, Ann M",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781339005133",
+      "title": "Baby-sitters little sister. 12, Karen's surprise",
+      "author": "Martin, Ann M",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781406379778",
+      "title": "Pick a pine tree",
+      "author": "Toht, Patricia",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781408314807",
+      "title": "Beware of the storybook wolves",
+      "author": "Child, Lauren",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781442453937",
+      "title": "Steve jobs: Thinking differently",
+      "author": "Lakin, Patricia",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781481477888",
+      "title": "Two problems for Sophia",
+      "author": "Averbeck, Jim",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781529522624",
+      "title": "Rising: a Shabbat baking story",
+      "author": "Ludwig, Sidura",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781534484801",
+      "title": "Ice dragon",
+      "author": "Quinn, Jordan",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781534493223",
+      "title": "Tater tales. 2, (The) king of the world!",
+      "author": "Clanton, Ben",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781619638945",
+      "title": "That's my book! and other stories",
+      "author": "Yoon, Salina",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781665940337",
+      "title": "(The) dead of light",
+      "author": "Quinn, Jordan",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781665964302",
+      "title": "Tater tales. 3, (The) sneakiest in the world!",
+      "author": "Clanton, Ben",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781665966177",
+      "title": "Restless ruins",
+      "author": "Quinn, Jordan",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781774880432",
+      "title": "Scaredy squirrel in a nutshell",
+      "author": "Watt, Melanie",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781774883334",
+      "title": "Scaredy squirrel gets a surprise",
+      "author": "Watt, Melanie",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781774886434",
+      "title": "Scaredy squirrel gets festive",
+      "author": "Watt, Melanie",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781788007337",
+      "title": "(A) Christmas in time",
+      "author": "Nicholls, Sally",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781788008662",
+      "title": "(A) chase in time",
+      "author": "Nicholls, Sally",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781836270140",
+      "title": "Little seed",
+      "author": "Dexet, Hector",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781838914417",
+      "title": "You're my little sunshine",
+      "author": "Edwards, Nicola",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781838915537",
+      "title": "You're my little baby boo",
+      "author": "Edwards, Nicola",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781838915896",
+      "title": "You're my little Christmas cookie",
+      "author": "Edwards, Nicola",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781838916695",
+      "title": "You're my little mama bear",
+      "author": "Edwards, Nicola",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781838917685",
+      "title": "You're my little sweet pea",
+      "author": "Edwards, Nicola",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781838919498",
+      "title": "You're my little papa bear",
+      "author": "Edwards, Nicola",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781848577152",
+      "title": "You're my little pumpkin pie",
+      "author": "Edwards, Nicola",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781848579729",
+      "title": "You're my little snuggle bear",
+      "author": "Edwards, Nicola",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781927185278",
+      "title": "Wishy-washy ice cream",
+      "author": "Cowley, Joy",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781927185445",
+      "title": "Joe's run",
+      "author": "Cowley, Joy",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781927186220",
+      "title": "Race",
+      "author": "Cowley, Joy",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781927186237",
+      "title": "Story",
+      "author": "Cowley, Joy",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781927186244",
+      "title": "Chocolate",
+      "author": "Cowley, Joy",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781927186251",
+      "title": "Singing",
+      "author": "Cowley, Joy",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781927186268",
+      "title": "Jackets",
+      "author": "Cowley, Joy",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781927186282",
+      "title": "Lemonade",
+      "author": "Cowley, Joy",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781927186299",
+      "title": "Cookie",
+      "author": "Cowley, Joy",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781927186305",
+      "title": "Lollipop",
+      "author": "Cowley, Joy",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781927186312",
+      "title": "Cornflakes",
+      "author": "Cowley, Joy",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781927186329",
+      "title": "Egg",
+      "author": "Cowley, Joy",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781927186336",
+      "title": "Buttons",
+      "author": "Cowley, Joy",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781927186343",
+      "title": "Puddle",
+      "author": "Cowley, Joy",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9781932841763",
+      "title": "(The) boy billionaire: Mark Zuckerberg in his own words",
+      "author": "Zuckerberg, Mark",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9788945097897",
+      "title": "Cool cars!",
+      "author": "Lyunch, Emma",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9789813435193",
+      "title": "Cat on the run. 3, in hidden layers!",
+      "author": "Blabey, Aaron",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9798765623442",
+      "title": "(The) robot makers. book 3, Coding camp chaos",
+      "author": "Podoal Friend",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9798765623459",
+      "title": "(The) robot makers. book 4, Next-level competition",
+      "author": "Podoal Friend",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9798765628058",
+      "title": "(The) robot makers. book 5, Robots can dance?",
+      "author": "Podoal Friend",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9798765628065",
+      "title": "(The) robot makers. book 6, Robot dance fever",
+      "author": "Podoal Friend",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9798765661178",
+      "title": "(The) robot makers. book 7, the shocking internet broadcast",
+      "author": "Podoal Friend",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9798765661185",
+      "title": "(The) robot makers. book 8, we are robot makers",
+      "author": "Podoal Friend",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9798765671399",
+      "title": "(The) robot makers. book 9, United as one",
+      "author": "Podoal Friend",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    },
+    {
+      "isbn": "9798765671405",
+      "title": "(The) robot makers. book 10, The final showdown",
+      "author": "Podoal Friend",
+      "ar": "missing",
+      "lexile": "missing",
+      "exact_reviewed_cache": false,
+      "edition_check_only": []
+    }
+  ]
+}
